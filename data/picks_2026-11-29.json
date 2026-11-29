@@ -1,0 +1,62 @@
+{
+ "owner": "Low-risk (last week's recipe)",
+ "slate_date": "2026-11-29",
+ "picks": [
+  {
+   "player": "Jalen Brunson",
+   "game": "ATL @ NYK",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "ATL @ NYK",
+   "stat": "reb",
+   "line": 8,
+   "label": "8+ Rebounds"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "game": "ATL @ NYK",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Nikola Jokic",
+   "game": "DEN @ TOR",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Jamal Murray",
+   "game": "DEN @ TOR",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "DEN @ TOR",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Darius Garland",
+   "game": "LAC @ GSW",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Yaxel Lendeborg",
+   "game": "LAC @ GSW",
+   "stat": "reb",
+   "line": 4,
+   "label": "4+ Rebounds"
+  }
+ ]
+}
