@@ -1,34 +1,34 @@
 {
- "owner": "Big (threes angle)",
+ "owner": "Big (threes angle, Ladbrokes)",
  "slate_date": "2026-12-01",
  "picks": [
-  {
-   "player": "Jalen Brunson",
-   "game": "NYK @ CHI",
-   "stat": "pts",
-   "line": 20,
-   "label": "20+ Points"
-  },
-  {
-   "player": "Karl-Anthony Towns",
-   "game": "NYK @ CHI",
-   "stat": "pts",
-   "line": 15,
-   "label": "15+ Points"
-  },
-  {
-   "player": "Josh Giddey",
-   "game": "NYK @ CHI",
-   "stat": "ast",
-   "line": 7,
-   "label": "7+ Assists"
-  },
   {
    "player": "Scottie Barnes",
    "game": "TOR @ HOU",
    "stat": "pts",
    "line": 20,
    "label": "20+ Points"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "game": "TOR @ HOU",
+   "stat": "ast",
+   "line": 5,
+   "label": "5+ Assists"
+  },
+  {
+   "player": "Devin Booker",
+   "game": "LAC @ PHX",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Rui Hachimura",
+   "game": "LAC @ PHX",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
   },
   {
    "player": "Keyonte George",

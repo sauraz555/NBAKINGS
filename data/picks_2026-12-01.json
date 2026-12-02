@@ -1,28 +1,7 @@
 {
- "owner": "Safe (low-risk)",
+ "owner": "Safe (Ladbrokes)",
  "slate_date": "2026-12-01",
  "picks": [
-  {
-   "player": "Jalen Brunson",
-   "game": "NYK @ CHI",
-   "stat": "pts",
-   "line": 15,
-   "label": "15+ Points"
-  },
-  {
-   "player": "Karl-Anthony Towns",
-   "game": "NYK @ CHI",
-   "stat": "reb",
-   "line": 8,
-   "label": "8+ Rebounds"
-  },
-  {
-   "player": "Josh Giddey",
-   "game": "NYK @ CHI",
-   "stat": "ast",
-   "line": 5,
-   "label": "5+ Assists"
-  },
   {
    "player": "Scottie Barnes",
    "game": "TOR @ HOU",
@@ -45,7 +24,21 @@
    "label": "15+ Points"
   },
   {
+   "player": "Darius Garland",
+   "game": "LAC @ PHX",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
    "player": "Keyonte George",
+   "game": "UTA @ GSW",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Darryn Peterson",
    "game": "UTA @ GSW",
    "stat": "pts",
    "line": 10,
@@ -57,6 +50,13 @@
    "stat": "reb",
    "line": 8,
    "label": "8+ Rebounds"
+  },
+  {
+   "player": "Jrue Holiday",
+   "game": "MIN @ POR",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
   }
  ]
 }

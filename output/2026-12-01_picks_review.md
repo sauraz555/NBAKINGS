@@ -1,15 +1,15 @@
-# Safe (low-risk)'s picks — 2026-12-01 (US ET) slate
+# Safe (Ladbrokes)'s picks — 2026-12-01 (US ET) slate
 
 | Verdict | Player | Pick | L10 hits | L10 low | Min range | Status | Reason |
 |---|---|---|---|---|---|---|---|
-| Keep | Jalen Brunson | 15+ Points | 10/10 | 19 | 31-41 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Karl-Anthony Towns | 8+ Rebounds | 10/10 | 10 | 27-43 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Josh Giddey | 5+ Assists | 10/10 | 5 | 22-41 | Available | Steady minutes and a strong recent hit rate. |
+| Borderline | Darius Garland | 10+ Points | 10/10 | 10 | 25-37 | Available | Falling shot attempts: last game 10, last-5 average 13.6 vs last-10 14.7. |
 | Keep | Scottie Barnes | 15+ Points | 10/10 | 17 | 32-39 | Available | Steady minutes and a strong recent hit rate. |
 | Keep | Immanuel Quickley | 10+ Points | 10/10 | 11 | 28-38 | Available | Steady minutes and a strong recent hit rate. |
 | Keep | Devin Booker | 15+ Points | 10/10 | 17 | 28-42 | Available | Steady minutes and a strong recent hit rate. |
 | Keep | Keyonte George | 10+ Points | 10/10 | 13 | 26-39 | Available | Steady minutes and a strong recent hit rate. |
+| Keep | Darryn Peterson | 10+ Points | 9/10 | 6 | 19-34 | Available | Steady minutes and a strong recent hit rate. Misses: 11-22: 6 in 25 min. |
 | Keep | Donovan Clingan | 8+ Rebounds | 10/10 | 8 | 21-36 | Available | Steady minutes and a strong recent hit rate. |
+| Keep | Jrue Holiday | 10+ Points | 9/10 | 6 | 25-34 | Available | Steady minutes and a strong recent hit rate. Misses: 11-13: 6 in 27 min. |
 
 (applied in order)
   Remove      player is Out/Doubtful/Questionable/Day-To-Day on the latest official report,
