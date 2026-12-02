@@ -1,0 +1,55 @@
+{
+ "owner": "Big (threes angle)",
+ "slate_date": "2026-12-01",
+ "picks": [
+  {
+   "player": "Jalen Brunson",
+   "game": "NYK @ CHI",
+   "stat": "pts",
+   "line": 20,
+   "label": "20+ Points"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "NYK @ CHI",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Josh Giddey",
+   "game": "NYK @ CHI",
+   "stat": "ast",
+   "line": 7,
+   "label": "7+ Assists"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "TOR @ HOU",
+   "stat": "pts",
+   "line": 20,
+   "label": "20+ Points"
+  },
+  {
+   "player": "Keyonte George",
+   "game": "UTA @ GSW",
+   "stat": "tpm",
+   "line": 2,
+   "label": "2+ Threes"
+  },
+  {
+   "player": "Ayo Dosunmu",
+   "game": "MIN @ POR",
+   "stat": "tpm",
+   "line": 2,
+   "label": "2+ Threes"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "game": "MIN @ POR",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  }
+ ]
+}
