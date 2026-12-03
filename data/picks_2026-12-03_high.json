@@ -1,0 +1,111 @@
+{
+ "owner": "High risk",
+ "slate_date": "2026-12-03",
+ "picks": [
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "WAS @ MIA",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "WAS @ MIA",
+   "stat": "reb",
+   "line": 6,
+   "label": "6+ Rebounds"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "WAS @ MIA",
+   "stat": "pra",
+   "line": 25,
+   "label": "25+ PRA"
+  },
+  {
+   "player": "Anthony Davis",
+   "game": "WAS @ MIA",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Anthony Davis",
+   "game": "WAS @ MIA",
+   "stat": "reb",
+   "line": 4,
+   "label": "4+ Rebounds"
+  },
+  {
+   "player": "Anthony Davis",
+   "game": "WAS @ MIA",
+   "stat": "pra",
+   "line": 20,
+   "label": "20+ PRA"
+  },
+  {
+   "player": "Trae Young",
+   "game": "WAS @ MIA",
+   "stat": "ast",
+   "line": 4,
+   "label": "4+ Assists"
+  },
+  {
+   "player": "Davion Mitchell",
+   "game": "WAS @ MIA",
+   "stat": "ast",
+   "line": 2,
+   "label": "2+ Assists"
+  },
+  {
+   "player": "AJ Dybantsa",
+   "game": "WAS @ MIA",
+   "stat": "reb",
+   "line": 4,
+   "label": "4+ Rebounds"
+  },
+  {
+   "player": "Donovan Mitchell",
+   "game": "CLE @ CHI",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Donovan Mitchell",
+   "game": "CLE @ CHI",
+   "stat": "ast",
+   "line": 2,
+   "label": "2+ Assists"
+  },
+  {
+   "player": "Josh Giddey",
+   "game": "CLE @ CHI",
+   "stat": "ast",
+   "line": 5,
+   "label": "5+ Assists"
+  },
+  {
+   "player": "Donovan Clingan",
+   "game": "UTA @ POR",
+   "stat": "reb",
+   "line": 6,
+   "label": "6+ Rebounds"
+  },
+  {
+   "player": "Keyonte George",
+   "game": "UTA @ POR",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Keyonte George",
+   "game": "UTA @ POR",
+   "stat": "ast",
+   "line": 2,
+   "label": "2+ Assists"
+  }
+ ]
+}

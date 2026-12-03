@@ -1,6 +1,6 @@
 # NBA Elite Analyst Report — 2026-12-03 (US ET) slate / 2026-12-04 Sydney
 
-*Data fetched 2026-12-03T22:56:53.915851+00:00 UTC. Sources: ESPN scoreboard/box scores/odds (DraftKings)/BPI, Basketball Reference team & player tables, Official NBA Injury Report (official.nba.com). All times shown in Australia/Sydney (AEDT) with US Eastern in brackets.*
+*Data fetched 2026-12-03T23:01:28.104631+00:00 UTC. Sources: ESPN scoreboard/box scores/odds (DraftKings)/BPI, Basketball Reference team & player tables, Official NBA Injury Report (official.nba.com). All times shown in Australia/Sydney (AEDT) with US Eastern in brackets.*
 
 > Historical figures are facts from completed games. Projections are model outputs (method at the end) and are not guarantees. An 8/10 hit rate is an observed frequency, not an 80% probability.
 
