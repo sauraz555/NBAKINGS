@@ -1,0 +1,118 @@
+{
+ "owner": "Bigger (16 legs)",
+ "slate_date": "2026-11-29",
+ "picks": [
+  {
+   "player": "Jalen Brunson",
+   "game": "",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Jalen Brunson",
+   "game": "",
+   "stat": "pra",
+   "line": 25,
+   "label": "25+ PRA"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "",
+   "stat": "reb",
+   "line": 8,
+   "label": "8+ Rebounds"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "",
+   "stat": "pra",
+   "line": 25,
+   "label": "25+ PRA"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "game": "",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Jalen Johnson",
+   "game": "",
+   "stat": "pra",
+   "line": 20,
+   "label": "20+ PRA"
+  },
+  {
+   "player": "Dyson Daniels",
+   "game": "",
+   "stat": "reb",
+   "line": 5,
+   "label": "5+ Rebounds"
+  },
+  {
+   "player": "Nikola Jokic",
+   "game": "",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Nikola Jokic",
+   "game": "",
+   "stat": "reb",
+   "line": 6,
+   "label": "6+ Rebounds"
+  },
+  {
+   "player": "Nikola Jokic",
+   "game": "",
+   "stat": "pra",
+   "line": 30,
+   "label": "30+ PRA"
+  },
+  {
+   "player": "Jamal Murray",
+   "game": "",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Jamal Murray",
+   "game": "",
+   "stat": "pra",
+   "line": 20,
+   "label": "20+ PRA"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "",
+   "stat": "pts",
+   "line": 15,
+   "label": "15+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "",
+   "stat": "pra",
+   "line": 20,
+   "label": "20+ PRA"
+  },
+  {
+   "player": "Darius Garland",
+   "game": "",
+   "stat": "pts",
+   "line": 10,
+   "label": "10+ Points"
+  },
+  {
+   "player": "Yaxel Lendeborg",
+   "game": "",
+   "stat": "reb",
+   "line": 4,
+   "label": "4+ Rebounds"
+  }
+ ]
+}

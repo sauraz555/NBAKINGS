@@ -1,15 +1,17 @@
 # Low-risk (last week's recipe)'s picks — 2026-11-29 (US ET) slate
 
-| Verdict | Player | Pick | L10 hits | L10 low | Min range | Status | Reason |
-|---|---|---|---|---|---|---|---|
-| Keep | Jalen Brunson | 15+ Points | 10/10 | 19 | 28-41 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Karl-Anthony Towns | 8+ Rebounds | 10/10 | 10 | 27-43 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Nickeil Alexander-Walker | 10+ Points | 10/10 | 16 | 28-41 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Nikola Jokic | 15+ Points | 10/10 | 17 | 33-42 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Jamal Murray | 10+ Points | 10/10 | 14 | 32-45 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Scottie Barnes | 15+ Points | 10/10 | 17 | 31-39 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Darius Garland | 10+ Points | 10/10 | 12 | 25-37 | Available | Steady minutes and a strong recent hit rate. |
-| Keep | Yaxel Lendeborg | 4+ Rebounds | 10/10 | 5 | 24-37 | Available | Steady minutes and a strong recent hit rate. |
+Estimated chance the whole slip lands: 53% (A legs 97%, B 94%, C 89%, from the backtest).
+
+| Verdict | Grade | Player | Pick | L10 hits | L10 low | Min range | Status | Reason |
+|---|---|---|---|---|---|---|---|---|
+| Keep | C | Jalen Brunson | 15+ Points | 10/10 | 19 | 28-41 | Available | Steady minutes and a strong recent hit rate. Grade C: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
+| Keep | C | Karl-Anthony Towns | 8+ Rebounds | 10/10 | 10 | 27-43 | Available | Steady minutes and a strong recent hit rate. Grade C: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
+| Keep | A | Nickeil Alexander-Walker | 10+ Points | 10/10 | 16 | 28-41 | Available | Steady minutes and a strong recent hit rate. |
+| Keep | C | Nikola Jokic | 15+ Points | 10/10 | 17 | 33-42 | Available | Steady minutes and a strong recent hit rate. Grade C: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
+| Keep | B | Jamal Murray | 10+ Points | 10/10 | 14 | 32-45 | Available | Steady minutes and a strong recent hit rate. Grade B: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
+| Keep | B | Scottie Barnes | 15+ Points | 10/10 | 17 | 31-39 | Available | Steady minutes and a strong recent hit rate. Grade B: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
+| Keep | B | Darius Garland | 10+ Points | 10/10 | 12 | 25-37 | Available | Steady minutes and a strong recent hit rate. Grade B: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
+| Keep | B | Yaxel Lendeborg | 4+ Rebounds | 10/10 | 5 | 24-37 | Available | Steady minutes and a strong recent hit rate. Grade B: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest. |
 
 (applied in order)
   Remove      player is Out/Doubtful/Questionable/Day-To-Day on the latest official report,
@@ -34,4 +36,6 @@
               or the cushion is thin: the last-10 average is less than 25% above the line
               (Jokic 8+ assists, 16 Nov ET: averaged 9.5, got 7).
   Keep        everything else.
+  Grade       A/B/C from src/leg_grade.py; every pick shows it, and the slip's estimated chance is
+              the product of its legs' grade hit rates.
 A hit rate is what happened in past games, not a probability for the next one.

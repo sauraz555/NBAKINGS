@@ -28,6 +28,8 @@ RULES (applied in order)
               or the cushion is thin: the last-10 average is less than 25% above the line
               (Jokic 8+ assists, 16 Nov ET: averaged 9.5, got 7).
   Keep        everything else.
+  Grade       A/B/C from src/leg_grade.py; every pick shows it, and the slip's estimated chance is
+              the product of its legs' grade hit rates.
 A hit rate is what happened in past games, not a probability for the next one.
 
 Usage: python -m src.review_picks --date 2026-11-13
@@ -39,6 +41,7 @@ import os
 import statistics
 
 from src.bref_parser import norm_team
+from src.leg_grade import grade_leg, slip_chance
 
 STAT_NAMES = {"pra": "points + rebounds + assists", "pts": "points", "reb": "rebounds", "ast": "assists", "tpm": "threes", "blk": "blocks", "stl": "steals"}
 
@@ -144,7 +147,11 @@ def review_picks(target_date: str, data_dir: str, output_dir: str) -> list[dict]
         if misses and verdict != "Remove":
             reason += " Misses: " + "; ".join(misses) + "."
 
+        leg_grade, _ = grade_leg(p["games"], stat, line) if stat in ("pts", "reb", "ast", "pra") else ("C", {})
+        if verdict == "Keep" and leg_grade != "A":
+            reason += f" Grade {leg_grade}: only A legs (every game this season, average 2x the line) hit 97%+ in the backtest."
         row.update({
+            "grade": leg_grade,
             "team": team, "opp": (g.get("home") if g.get("away") == team else g.get("away")) or "",
             "syd_time": g.get("syd_time", ""), "game_id": g.get("game_id", ""),
             "status": st, "l10_hits": hits, "l10_games": len(l10),
@@ -176,10 +183,12 @@ def _write(rows, spec, C, output_dir, target_date):
         json.dump({"rows": rows, "meta": meta}, f, separators=(",", ":"))
 
     lines = [f"# {spec.get('owner', '')}'s picks — {target_date} (US ET) slate\n",
-             "| Verdict | Player | Pick | L10 hits | L10 low | Min range | Status | Reason |", "|---|---|---|---|---|---|---|---|"]
+             f"Estimated chance the whole slip lands: {slip_chance([r.get('grade', 'C') for r in rows]):.0%} "
+             "(A legs 97%, B 94%, C 89%, from the backtest).\n",
+             "| Verdict | Grade | Player | Pick | L10 hits | L10 low | Min range | Status | Reason |", "|---|---|---|---|---|---|---|---|---|"]
     order = {"Remove": 0, "Borderline": 1, "Keep": 2}
     for r in sorted(rows, key=lambda r: (order[r["verdict"]], r["pick_id"])):
-        lines.append(f"| {r['verdict']} | {r['player']} | {r['pick']} | {r.get('l10_hits', '-')}/{r.get('l10_games', '-')} | "
+        lines.append(f"| {r['verdict']} | {r.get('grade', '-')} | {r['player']} | {r['pick']} | {r.get('l10_hits', '-')}/{r.get('l10_games', '-')} | "
                      f"{r.get('l10_low', '-')} | {r.get('min_low', '-')}-{r.get('min_high', '-')} | {r.get('status', '-')} | {r['reason']} |")
     lines.append("\n" + __doc__.split("RULES", 1)[1].split("Usage:", 1)[0].strip())
     with open(os.path.join(output_dir, f"{target_date}_picks_review.md"), "w", encoding="utf-8") as f:
@@ -195,4 +204,5 @@ if __name__ == "__main__":
     a = ap.parse_args()
     out = review_picks(a.date, a.data_dir, a.output_dir)
     from collections import Counter
-    print(Counter(r["verdict"] for r in out))
+    print(Counter(r["verdict"] for r in out), "grades:", Counter(r.get("grade", "C") for r in out))
+    print(f"Estimated chance the whole slip lands: {slip_chance([r.get('grade', 'C') for r in out]):.0%}")

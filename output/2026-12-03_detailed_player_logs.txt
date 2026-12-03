@@ -1,0 +1,488 @@
+==========================================================
+TEAM WAS DETAILED KEY PLAYERS (WAS @ MIA)
+==========================================================
+
+>>> Anthony Davis (WAS - F) | Roles: Primary Scorer #1, Primary Rebound Leader | Status: Available
+  Sample: L10 Window N=10 (Season 18/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=26.8 / L5=27.2 / Sea=25.3 | AST L10=2.4 / L5=2.8 / Sea=2.3 | REB L10=10.8 / L5=11.0 / Sea=10.1 (OREB=3.5/DREB=7.3)
+  Prior-Season Context (Separate): 20.4 PPG, 2.8 APG, 11.1 RPG, 31.3 MPG (20 GP w/ DAL)
+  Minutes: Mean=35.4 (L5=35.2), Med=34.0, Min=31.0, Max=44.0, SD=3.41 | 30+m=10/10, 35+m=4/10 | CloseMin=36.8, BlowoutMin=34.0
+  Consistency: PTS[Med=24.0, Min=14, Max=44, SD=8.45] | AST[Med=1.5, Min=0, Max=7, SD=2.2] | REB[Med=12.0, Min=4, Max=15, SD=3.34]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 9/10 (90.0%, L5:5/5) | 20+: 9/10 (90.0%, L5:5/5) | 25+: 5/10 (50.0%, L5:3/5) | 30+: 4/10 (40.0%, L5:2/5) | 35+: 2/10 (20.0%, L5:1/5) --> Floor80=20, Floor90=20, Floor100=10
+  AST Thresholds: 3+: 4/10 (40.0%, L5:2/5) | 5+: 2/10 (20.0%, L5:1/5) | 7+: 1/10 (10.0%, L5:1/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 9/10 (90.0%, L5:5/5) | 7+: 9/10 (90.0%, L5:5/5) | 8+: 8/10 (80.0%, L5:4/5) | 10+: 7/10 (70.0%, L5:4/5) | 12+: 5/10 (50.0%, L5:2/5) | 15+: 1/10 (10.0%, L5:0/5) --> Floor80=8, Floor90=7, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-09 | @ DET | L 111-122 | Start | MIN:34 | PTS:44 | AST:1 | REB:13(5o/8d) | FG:16-21 | 3PT:2-4 | FT:10-11 | TO:3 PF:4 +/-:-10 | FoulTrbl(4PF)
+    G2 | 2026-11-11 | @ IND | L 101-114 | Start | MIN:34 | PTS:21 | AST:0 | REB:13(7o/6d) | FG:7-20 | 3PT:0-3 | FT:7-9 | TO:1 PF:2 +/-:-11 | Normal
+    G3 | 2026-11-12 | vs DET | L 140-144 (2OT) | Start | MIN:44 | PTS:30 | AST:4 | REB:15(2o/13d) | FG:13-21 | 3PT:0-1 | FT:4-4 | TO:2 PF:6 +/-:+3 | 2OT, FoulTrbl(6PF)
+    G4 | 2026-11-15 | vs HOU | L 119-147 | Start | MIN:31 | PTS:14 | AST:5 | REB:8(3o/5d) | FG:4-11 | 3PT:0-0 | FT:6-6 | TO:2 PF:2 +/-:-21 | Blowout(-28)
+    G5 | 2026-11-16 | vs MEM | L 120-136 | Start | MIN:35 | PTS:23 | AST:0 | REB:4(3o/1d) | FG:8-15 | 3PT:0-1 | FT:7-8 | TO:1 PF:1 +/-:-13 | Blowout(-16)
+    G6 | 2026-11-18 | @ TOR | W 103-99 | Start | MIN:34 | PTS:25 | AST:2 | REB:14(3o/11d) | FG:9-16 | 3PT:2-3 | FT:5-7 | TO:3 PF:2 +/-:-2 | Normal
+    G7 | 2026-11-20 | @ CHI | W 98-94 | Start | MIN:34 | PTS:36 | AST:3 | REB:11(5o/6d) | FG:16-26 | 3PT:0-0 | FT:4-9 | TO:3 PF:2 +/-:+10 | Normal
+    G8 | 2026-11-22 | vs ORL | W 116-96 | Start | MIN:33 | PTS:22 | AST:1 | REB:7(1o/6d) | FG:8-13 | 3PT:2-5 | FT:4-4 | TO:2 PF:1 +/-:+20 | Blowout(+20)
+    G9 | 2026-11-24 | vs BOS | L 116-131 | Start | MIN:37 | PTS:33 | AST:1 | REB:13(5o/8d) | FG:12-21 | 3PT:1-3 | FT:8-10 | TO:2 PF:3 +/-:-13 | Blowout(-15)
+    G10 | 2026-11-30 | @ CHA | L 103-115 | Start | MIN:38 | PTS:20 | AST:7 | REB:10(1o/9d) | FG:7-16 | 3PT:0-2 | FT:6-6 | TO:0 PF:2 +/-:-10 | Normal
+
+>>> Kyshawn George (WAS - F) | Roles: Primary Scorer #2 | Status: Available
+  Sample: L10 Window N=10 (Season 21/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=17.3 / L5=17.0 / Sea=17.6 | AST L10=3.8 / L5=4.2 / Sea=4.4 | REB L10=4.8 / L5=5.6 / Sea=4.6 (OREB=0.7/DREB=4.1)
+  Prior-Season Context (Separate): 14.8 PPG, 4.5 APG, 5.1 RPG, 29.0 MPG (48 GP w/ WAS)
+  Minutes: Mean=34.5 (L5=34.4), Med=35.5, Min=26.0, Max=40.0, SD=4.39 | 30+m=9/10, 35+m=6/10 | CloseMin=33.5, BlowoutMin=34.4
+  Consistency: PTS[Med=16.0, Min=11, Max=25, SD=5.33] | AST[Med=4.0, Min=1, Max=5, SD=1.17] | REB[Med=4.5, Min=1, Max=9, SD=2.75]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 5/10 (50.0%, L5:2/5) | 20+: 4/10 (40.0%, L5:2/5) | 25+: 1/10 (10.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=10
+  AST Thresholds: 3+: 9/10 (90.0%, L5:5/5) | 5+: 3/10 (30.0%, L5:2/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=None
+  REB Thresholds: 5+: 5/10 (50.0%, L5:3/5) | 7+: 3/10 (30.0%, L5:2/5) | 8+: 2/10 (20.0%, L5:1/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-11 | @ IND | L 101-114 | Start | MIN:39 | PTS:25 | AST:3 | REB:9(1o/8d) | FG:9-20 | 3PT:5-8 | FT:2-2 | TO:6 PF:1 +/-:-12 | Normal
+    G2 | 2026-11-12 | vs DET | L 140-144 (2OT) | Start | MIN:26 | PTS:14 | AST:5 | REB:1(0o/1d) | FG:5-7 | 3PT:3-3 | FT:1-2 | TO:1 PF:6 +/-:+11 | 2OT, FoulTrbl(6PF)
+    G3 | 2026-11-15 | vs HOU | L 119-147 | Start | MIN:30 | PTS:11 | AST:4 | REB:2(1o/1d) | FG:4-13 | 3PT:1-4 | FT:2-4 | TO:0 PF:4 +/-:-17 | Blowout(-28), FoulTrbl(4PF)
+    G4 | 2026-11-16 | vs MEM | L 120-136 | Start | MIN:38 | PTS:18 | AST:1 | REB:6(0o/6d) | FG:7-10 | 3PT:2-3 | FT:2-2 | TO:3 PF:5 +/-:-14 | Blowout(-16), FoulTrbl(5PF)
+    G5 | 2026-11-18 | @ TOR | W 103-99 | Start | MIN:40 | PTS:20 | AST:4 | REB:2(0o/2d) | FG:7-16 | 3PT:4-9 | FT:2-2 | TO:1 PF:2 +/-:+3 | Normal
+    G6 | 2026-11-20 | @ CHI | W 98-94 | Start | MIN:35 | PTS:11 | AST:5 | REB:7(3o/4d) | FG:5-17 | 3PT:1-8 | FT:0-0 | TO:3 PF:5 +/-:+2 | FoulTrbl(5PF)
+    G7 | 2026-11-22 | vs ORL | W 116-96 | Start | MIN:36 | PTS:24 | AST:4 | REB:3(0o/3d) | FG:9-17 | 3PT:6-11 | FT:0-1 | TO:2 PF:0 +/-:+21 | Blowout(+20)
+    G8 | 2026-11-24 | vs BOS | L 116-131 | Start | MIN:38 | PTS:24 | AST:3 | REB:9(0o/9d) | FG:9-20 | 3PT:4-12 | FT:2-2 | TO:1 PF:1 +/-:-11 | Blowout(-15)
+    G9 | 2026-11-28 | vs ORL | L 91-116 | Start | MIN:30 | PTS:13 | AST:4 | REB:5(1o/4d) | FG:2-8 | 3PT:0-3 | FT:9-10 | TO:1 PF:3 +/-:-18 | Blowout(-25)
+    G10 | 2026-11-30 | @ CHA | L 103-115 | Start | MIN:33 | PTS:13 | AST:5 | REB:4(1o/3d) | FG:6-12 | 3PT:1-4 | FT:0-0 | TO:3 PF:5 +/-:-4 | FoulTrbl(5PF)
+
+>>> Trae Young (WAS - G) | Roles: Primary Assist Leader | Status: Available
+  Sample: L10 Window N=10 (Season 21/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=16.5 / L5=17.8 / Sea=17.6 | AST L10=8.8 / L5=8.4 / Sea=8.8 | REB L10=2.0 / L5=2.2 / Sea=2.6 (OREB=0.3/DREB=1.7)
+  Prior-Season Context (Separate): 17.9 PPG, 8.0 APG, 2.0 RPG, 25.6 MPG (15 GP w/ 2TM)
+  Minutes: Mean=33.0 (L5=32.0), Med=32.5, Min=26.0, Max=45.0, SD=4.86 | 30+m=8/10, 35+m=3/10 | CloseMin=35.8, BlowoutMin=30.6
+  Consistency: PTS[Med=15.5, Min=0, Max=37, SD=9.3] | AST[Med=8.0, Min=4, Max=14, SD=3.12] | REB[Med=2.0, Min=0, Max=4, SD=1.1]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:5/5) | 15+: 6/10 (60.0%, L5:4/5) | 20+: 2/10 (20.0%, L5:1/5) | 25+: 2/10 (20.0%, L5:1/5) | 30+: 1/10 (10.0%, L5:0/5) | 35+: 1/10 (10.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=None
+  AST Thresholds: 3+: 10/10 (100.0%, L5:5/5) | 5+: 9/10 (90.0%, L5:5/5) | 7+: 8/10 (80.0%, L5:4/5) | 8+: 6/10 (60.0%, L5:2/5) | 10+: 4/10 (40.0%, L5:2/5) | 12+: 3/10 (30.0%, L5:1/5) --> Floor80=7, Floor90=5, Floor100=3
+  REB Thresholds: 5+: 0/10 (0.0%, L5:0/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-11 | @ IND | L 101-114 | Start | MIN:34 | PTS:15 | AST:4 | REB:3(0o/3d) | FG:5-10 | 3PT:3-8 | FT:2-2 | TO:0 PF:2 +/-:-11 | Normal
+    G2 | 2026-11-12 | vs DET | L 140-144 (2OT) | Start | MIN:45 | PTS:37 | AST:14 | REB:2(1o/1d) | FG:8-23 | 3PT:4-8 | FT:17-17 | TO:4 PF:2 +/-:+7 | 2OT
+    G3 | 2026-11-15 | vs HOU | L 119-147 | Start | MIN:26 | PTS:0 | AST:8 | REB:1(0o/1d) | FG:0-5 | 3PT:0-3 | FT:0-0 | TO:3 PF:3 +/-:-28 | Blowout(-28)
+    G4 | 2026-11-16 | vs MEM | L 120-136 | Start | MIN:33 | PTS:13 | AST:12 | REB:2(0o/2d) | FG:3-10 | 3PT:2-6 | FT:5-6 | TO:2 PF:2 +/-:-13 | Blowout(-16)
+    G5 | 2026-11-18 | @ TOR | W 103-99 | Start | MIN:32 | PTS:11 | AST:8 | REB:1(0o/1d) | FG:2-9 | 3PT:1-4 | FT:6-7 | TO:3 PF:0 +/-:-1 | Normal
+    G6 | 2026-11-20 | @ CHI | W 98-94 | Start | MIN:35 | PTS:16 | AST:5 | REB:2(0o/2d) | FG:4-13 | 3PT:4-8 | FT:4-4 | TO:1 PF:4 +/-:+23 | FoulTrbl(4PF)
+    G7 | 2026-11-22 | vs ORL | W 116-96 | Start | MIN:28 | PTS:11 | AST:11 | REB:4(0o/4d) | FG:3-10 | 3PT:3-7 | FT:2-2 | TO:3 PF:2 +/-:+5 | Blowout(+20)
+    G8 | 2026-11-24 | vs BOS | L 116-131 | Start | MIN:35 | PTS:17 | AST:12 | REB:0(0o/0d) | FG:4-9 | 3PT:1-2 | FT:8-9 | TO:1 PF:3 +/-:-2 | Blowout(-15)
+    G9 | 2026-11-28 | vs ORL | L 91-116 | Start | MIN:31 | PTS:19 | AST:7 | REB:3(2o/1d) | FG:6-12 | 3PT:4-6 | FT:3-3 | TO:3 PF:1 +/-:-20 | Blowout(-25)
+    G10 | 2026-11-30 | @ CHA | L 103-115 | Start | MIN:31 | PTS:26 | AST:7 | REB:2(0o/2d) | FG:9-15 | 3PT:5-9 | FT:3-5 | TO:2 PF:2 +/-:+2 | Normal
+==========================================================
+TEAM MIA DETAILED KEY PLAYERS (WAS @ MIA)
+==========================================================
+
+>>> Giannis Antetokounmpo (MIA - F) | Roles: Primary Scorer #1, Primary Rebound Leader | Status: Available (Left Posterior Tibialis Tightness)
+  Sample: L10 Window N=10 (Season 19/20 GP, 9 Starts) | DNPs: []
+  Averages: PTS L10=29.4 / L5=28.8 / Sea=28.4 | AST L10=4.8 / L5=5.0 / Sea=5.2 | REB L10=13.0 / L5=13.8 / Sea=12.8 (OREB=2.6/DREB=10.4)
+  Prior-Season Context (Separate): 27.6 PPG, 5.4 APG, 9.8 RPG, 28.9 MPG (36 GP w/ MIL)
+  Minutes: Mean=32.0 (L5=32.8), Med=32.0, Min=29.0, Max=36.0, SD=1.79 | 30+m=9/10, 35+m=1/10 | CloseMin=32.5, BlowoutMin=30.0
+  Consistency: PTS[Med=29.5, Min=20, Max=37, SD=5.33] | AST[Med=4.0, Min=2, Max=9, SD=2.14] | REB[Med=13.5, Min=9, Max=23, SD=3.95]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 10/10 (100.0%, L5:5/5) | 20+: 10/10 (100.0%, L5:5/5) | 25+: 8/10 (80.0%, L5:4/5) | 30+: 5/10 (50.0%, L5:2/5) | 35+: 2/10 (20.0%, L5:1/5) --> Floor80=25, Floor90=20, Floor100=20
+  AST Thresholds: 3+: 9/10 (90.0%, L5:5/5) | 5+: 4/10 (40.0%, L5:2/5) | 7+: 2/10 (20.0%, L5:1/5) | 8+: 2/10 (20.0%, L5:1/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=None
+  REB Thresholds: 5+: 10/10 (100.0%, L5:5/5) | 7+: 10/10 (100.0%, L5:5/5) | 8+: 10/10 (100.0%, L5:5/5) | 10+: 7/10 (70.0%, L5:3/5) | 12+: 6/10 (60.0%, L5:3/5) | 15+: 1/10 (10.0%, L5:1/5) --> Floor80=8, Floor90=8, Floor100=8
+  Chronological Game Log:
+    G1 | 2026-11-08 | @ SAC | W 114-108 | Start | MIN:34 | PTS:29 | AST:3 | REB:14(3o/11d) | FG:14-23 | 3PT:0-1 | FT:1-7 | TO:5 PF:2 +/-:+19 | Normal
+    G2 | 2026-11-10 | @ UTAH | W 115-109 | Start | MIN:31 | PTS:30 | AST:4 | REB:11(2o/9d) | FG:12-21 | 3PT:1-2 | FT:5-9 | TO:1 PF:3 +/-:+11 | Normal
+    G3 | 2026-11-13 | vs CLE | W 133-121 | Start | MIN:31 | PTS:37 | AST:2 | REB:9(2o/7d) | FG:15-20 | 3PT:1-2 | FT:6-11 | TO:4 PF:0 +/-:+2 | Normal
+    G4 | 2026-11-14 | vs DET | W 137-117 | Start | MIN:31 | PTS:34 | AST:8 | REB:14(3o/11d) | FG:13-17 | 3PT:1-2 | FT:7-9 | TO:3 PF:1 +/-:+17 | Blowout(+20)
+    G5 | 2026-11-16 | vs HOU | W 128-110 | Start | MIN:29 | PTS:20 | AST:6 | REB:13(2o/11d) | FG:8-11 | 3PT:0-1 | FT:4-6 | TO:1 PF:2 +/-:+21 | Blowout(+18)
+    G6 | 2026-11-18 | vs MIL | W 137-130 | Start | MIN:32 | PTS:27 | AST:9 | REB:14(3o/11d) | FG:7-11 | 3PT:0-1 | FT:13-16 | TO:2 PF:4 +/-:+12 | FoulTrbl(4PF)
+    G7 | 2026-11-25 | @ PHI | L 104-111 | Start | MIN:36 | PTS:32 | AST:4 | REB:14(1o/13d) | FG:11-18 | 3PT:0-1 | FT:10-13 | TO:5 PF:3 +/-:+4 | Normal
+    G8 | 2026-11-27 | @ NY | W 108-105 | Start | MIN:32 | PTS:22 | AST:3 | REB:23(4o/19d) | FG:10-19 | 3PT:0-4 | FT:2-6 | TO:2 PF:4 +/-:+3 | FoulTrbl(4PF)
+    G9 | 2026-11-29 | @ CLE | W 124-119 | Bench | MIN:32 | PTS:36 | AST:4 | REB:9(4o/5d) | FG:13-23 | 3PT:0-0 | FT:10-11 | TO:4 PF:6 +/-:+18 | FoulTrbl(6PF)
+    G10 | 2026-12-01 | vs ATL | W 105-100 | Start | MIN:32 | PTS:27 | AST:5 | REB:9(2o/7d) | FG:11-15 | 3PT:2-2 | FT:3-9 | TO:1 PF:2 +/-:+7 | Normal
+
+>>> Bam Adebayo (MIA - C) | Roles: Primary Scorer #2 | Status: Available
+  Sample: L10 Window N=10 (Season 20/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=19.1 / L5=18.6 / Sea=18.8 | AST L10=3.8 / L5=4.6 / Sea=3.5 | REB L10=8.4 / L5=10.4 / Sea=8.4 (OREB=2.6/DREB=5.8)
+  Prior-Season Context (Separate): 20.1 PPG, 3.2 APG, 10.0 RPG, 32.4 MPG (73 GP w/ MIA)
+  Minutes: Mean=34.0 (L5=36.6), Med=36.5, Min=16.0, Max=38.0, SD=6.39 | 30+m=9/10, 35+m=8/10 | CloseMin=36.0, BlowoutMin=26.0
+  Consistency: PTS[Med=19.5, Min=4, Max=37, SD=9.21] | AST[Med=3.0, Min=0, Max=12, SD=3.03] | REB[Med=8.5, Min=1, Max=15, SD=4.15]
+  PTS Thresholds: 10+: 8/10 (80.0%, L5:4/5) | 15+: 7/10 (70.0%, L5:4/5) | 20+: 5/10 (50.0%, L5:2/5) | 25+: 3/10 (30.0%, L5:1/5) | 30+: 1/10 (10.0%, L5:0/5) | 35+: 1/10 (10.0%, L5:0/5) --> Floor80=10, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 7/10 (70.0%, L5:4/5) | 5+: 2/10 (20.0%, L5:2/5) | 7+: 1/10 (10.0%, L5:1/5) | 8+: 1/10 (10.0%, L5:1/5) | 10+: 1/10 (10.0%, L5:1/5) | 12+: 1/10 (10.0%, L5:1/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 8/10 (80.0%, L5:5/5) | 7+: 7/10 (70.0%, L5:5/5) | 8+: 6/10 (60.0%, L5:4/5) | 10+: 4/10 (40.0%, L5:3/5) | 12+: 2/10 (20.0%, L5:1/5) | 15+: 1/10 (10.0%, L5:1/5) --> Floor80=5, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-10 | @ UTAH | W 115-109 | Start | MIN:37 | PTS:11 | AST:4 | REB:8(0o/8d) | FG:1-8 | 3PT:0-2 | FT:9-12 | TO:0 PF:4 +/-:0 | FoulTrbl(4PF)
+    G2 | 2026-11-13 | vs CLE | W 133-121 | Start | MIN:38 | PTS:37 | AST:3 | REB:14(4o/10d) | FG:13-19 | 3PT:2-3 | FT:9-10 | TO:0 PF:2 +/-:+23 | Normal
+    G3 | 2026-11-14 | vs DET | W 137-117 | Start | MIN:36 | PTS:20 | AST:4 | REB:5(2o/3d) | FG:5-8 | 3PT:1-2 | FT:9-13 | TO:1 PF:4 +/-:+20 | Blowout(+20), FoulTrbl(4PF)
+    G4 | 2026-11-16 | vs HOU | W 128-110 | Start | MIN:16 | PTS:4 | AST:2 | REB:1(1o/0d) | FG:1-3 | 3PT:0-1 | FT:2-4 | TO:1 PF:2 +/-:+9 | Blowout(+18), ShortMin(16)
+    G5 | 2026-11-18 | vs MIL | W 137-130 | Start | MIN:30 | PTS:26 | AST:2 | REB:4(2o/2d) | FG:7-15 | 3PT:3-8 | FT:9-13 | TO:3 PF:1 +/-:+17 | Normal
+    G6 | 2026-11-22 | vs OKC | W 123-113 | Start | MIN:37 | PTS:24 | AST:12 | REB:15(5o/10d) | FG:8-11 | 3PT:0-0 | FT:8-9 | TO:0 PF:2 +/-:+15 | Normal
+    G7 | 2026-11-25 | @ PHI | L 104-111 | Start | MIN:35 | PTS:17 | AST:3 | REB:11(4o/7d) | FG:6-16 | 3PT:1-3 | FT:4-5 | TO:2 PF:2 +/-:-4 | Normal
+    G8 | 2026-11-27 | @ NY | W 108-105 | Start | MIN:37 | PTS:25 | AST:0 | REB:7(3o/4d) | FG:10-16 | 3PT:1-4 | FT:4-7 | TO:0 PF:4 +/-:+3 | FoulTrbl(4PF)
+    G9 | 2026-11-29 | @ CLE | W 124-119 | Start | MIN:38 | PTS:19 | AST:3 | REB:9(2o/7d) | FG:6-13 | 3PT:2-4 | FT:5-6 | TO:4 PF:0 +/-:-2 | Normal
+    G10 | 2026-12-01 | vs ATL | W 105-100 | Start | MIN:36 | PTS:8 | AST:5 | REB:10(3o/7d) | FG:2-7 | 3PT:0-2 | FT:4-6 | TO:2 PF:1 +/-:+17 | Normal
+
+>>> Davion Mitchell (MIA - G) | Roles: Primary Assist Leader | Status: Available
+  Sample: L10 Window N=10 (Season 20/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=17.2 / L5=15.2 / Sea=16.7 | AST L10=9.0 / L5=8.0 / Sea=8.8 | REB L10=3.1 / L5=2.4 / Sea=2.4 (OREB=0.7/DREB=2.4)
+  Prior-Season Context (Separate): 9.3 PPG, 6.5 APG, 2.7 RPG, 28.6 MPG (70 GP w/ MIA)
+  Minutes: Mean=36.2 (L5=36.8), Med=36.5, Min=32.0, Max=40.0, SD=2.44 | 30+m=10/10, 35+m=7/10 | CloseMin=37.1, BlowoutMin=32.5
+  Consistency: PTS[Med=16.0, Min=12, Max=24, SD=3.68] | AST[Med=9.0, Min=3, Max=17, SD=3.35] | REB[Med=3.5, Min=1, Max=5, SD=1.45]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 7/10 (70.0%, L5:2/5) | 20+: 3/10 (30.0%, L5:1/5) | 25+: 0/10 (0.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=10
+  AST Thresholds: 3+: 10/10 (100.0%, L5:5/5) | 5+: 9/10 (90.0%, L5:4/5) | 7+: 8/10 (80.0%, L5:4/5) | 8+: 8/10 (80.0%, L5:4/5) | 10+: 3/10 (30.0%, L5:1/5) | 12+: 1/10 (10.0%, L5:0/5) --> Floor80=8, Floor90=5, Floor100=3
+  REB Thresholds: 5+: 2/10 (20.0%, L5:0/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-10 | @ UTAH | W 115-109 | Start | MIN:38 | PTS:19 | AST:8 | REB:5(1o/4d) | FG:5-13 | 3PT:3-7 | FT:6-8 | TO:2 PF:3 +/-:-6 | Normal
+    G2 | 2026-11-13 | vs CLE | W 133-121 | Start | MIN:39 | PTS:22 | AST:17 | REB:5(1o/4d) | FG:7-14 | 3PT:3-7 | FT:5-6 | TO:1 PF:3 +/-:+22 | Normal
+    G3 | 2026-11-14 | vs DET | W 137-117 | Start | MIN:32 | PTS:15 | AST:9 | REB:4(1o/3d) | FG:4-7 | 3PT:3-5 | FT:4-4 | TO:4 PF:4 +/-:+16 | Blowout(+20), FoulTrbl(4PF)
+    G4 | 2026-11-16 | vs HOU | W 128-110 | Start | MIN:33 | PTS:16 | AST:10 | REB:3(0o/3d) | FG:7-15 | 3PT:1-6 | FT:1-1 | TO:0 PF:2 +/-:+9 | Blowout(+18)
+    G5 | 2026-11-18 | vs MIL | W 137-130 | Start | MIN:36 | PTS:24 | AST:6 | REB:2(0o/2d) | FG:8-11 | 3PT:6-7 | FT:2-2 | TO:4 PF:3 +/-:+22 | Normal
+    G6 | 2026-11-22 | vs OKC | W 123-113 | Start | MIN:34 | PTS:14 | AST:3 | REB:4(1o/3d) | FG:5-10 | 3PT:1-3 | FT:3-4 | TO:4 PF:3 +/-:+17 | Normal
+    G7 | 2026-11-25 | @ PHI | L 104-111 | Start | MIN:40 | PTS:20 | AST:10 | REB:4(1o/3d) | FG:7-14 | 3PT:3-5 | FT:3-6 | TO:3 PF:0 +/-:-3 | Normal
+    G8 | 2026-11-27 | @ NY | W 108-105 | Start | MIN:36 | PTS:12 | AST:9 | REB:1(1o/0d) | FG:4-10 | 3PT:1-5 | FT:3-4 | TO:3 PF:2 +/-:-2 | Normal
+    G9 | 2026-11-29 | @ CLE | W 124-119 | Start | MIN:37 | PTS:14 | AST:9 | REB:1(1o/0d) | FG:6-8 | 3PT:1-1 | FT:1-2 | TO:5 PF:3 +/-:-5 | Normal
+    G10 | 2026-12-01 | vs ATL | W 105-100 | Start | MIN:37 | PTS:16 | AST:9 | REB:2(0o/2d) | FG:6-12 | 3PT:3-5 | FT:1-1 | TO:2 PF:2 +/-:+23 | Normal
+==========================================================
+TEAM CLE DETAILED KEY PLAYERS (CLE @ CHI)
+==========================================================
+
+>>> Donovan Mitchell (CLE - G) | Roles: Primary Scorer #1, Co-Primary/Replacement Playmaker | Status: Available
+  Sample: L10 Window N=10 (Season 20/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=26.4 / L5=26.4 / Sea=25.2 | AST L10=4.8 / L5=4.8 / Sea=5.2 | REB L10=3.6 / L5=3.0 / Sea=4.3 (OREB=0.6/DREB=3.0)
+  Prior-Season Context (Separate): 27.9 PPG, 5.7 APG, 4.5 RPG, 33.5 MPG (70 GP w/ CLE)
+  Minutes: Mean=33.4 (L5=34.2), Med=35.0, Min=23.0, Max=37.0, SD=4.08 | 30+m=8/10, 35+m=6/10 | CloseMin=32.4, BlowoutMin=35.0
+  Consistency: PTS[Med=27.0, Min=11, Max=39, SD=7.24] | AST[Med=4.0, Min=3, Max=9, SD=1.89] | REB[Med=4.0, Min=1, Max=7, SD=1.5]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 9/10 (90.0%, L5:5/5) | 20+: 9/10 (90.0%, L5:5/5) | 25+: 7/10 (70.0%, L5:4/5) | 30+: 3/10 (30.0%, L5:1/5) | 35+: 1/10 (10.0%, L5:0/5) --> Floor80=20, Floor90=20, Floor100=10
+  AST Thresholds: 3+: 10/10 (100.0%, L5:5/5) | 5+: 4/10 (40.0%, L5:2/5) | 7+: 2/10 (20.0%, L5:1/5) | 8+: 1/10 (10.0%, L5:1/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=3
+  REB Thresholds: 5+: 1/10 (10.0%, L5:0/5) | 7+: 1/10 (10.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-09 | @ CHA | L 112-124 | Start | MIN:23 | PTS:11 | AST:4 | REB:2(0o/2d) | FG:4-11 | 3PT:1-3 | FT:2-2 | TO:0 PF:1 +/-:-3 | Normal
+    G2 | 2026-11-11 | @ NY | W 115-107 | Start | MIN:36 | PTS:23 | AST:6 | REB:7(0o/7d) | FG:8-15 | 3PT:2-7 | FT:5-5 | TO:4 PF:2 +/-:+15 | Normal
+    G3 | 2026-11-13 | @ MIA | L 121-133 | Start | MIN:33 | PTS:25 | AST:7 | REB:4(0o/4d) | FG:9-21 | 3PT:5-12 | FT:2-4 | TO:3 PF:5 +/-:-20 | FoulTrbl(5PF)
+    G4 | 2026-11-16 | vs CHI | W 126-115 | Start | MIN:36 | PTS:39 | AST:4 | REB:4(1o/3d) | FG:16-25 | 3PT:2-5 | FT:5-5 | TO:3 PF:1 +/-:+6 | Normal
+    G5 | 2026-11-18 | vs MEM | L 121-124 | Start | MIN:35 | PTS:34 | AST:3 | REB:4(2o/2d) | FG:14-27 | 3PT:2-9 | FT:4-4 | TO:3 PF:3 +/-:-8 | Normal
+    G6 | 2026-11-20 | vs IND | W 128-119 | Start | MIN:29 | PTS:20 | AST:3 | REB:3(1o/2d) | FG:8-17 | 3PT:2-7 | FT:2-4 | TO:2 PF:4 +/-:-15 | FoulTrbl(4PF)
+    G7 | 2026-11-23 | @ CHI | L 108-122 | Start | MIN:37 | PTS:28 | AST:5 | REB:3(1o/2d) | FG:8-17 | 3PT:1-6 | FT:11-12 | TO:2 PF:2 +/-:-13 | Normal
+    G8 | 2026-11-25 | @ NY | L 102-121 | Start | MIN:34 | PTS:30 | AST:4 | REB:4(0o/4d) | FG:12-24 | 3PT:1-7 | FT:5-8 | TO:2 PF:0 +/-:-17 | Blowout(-19)
+    G9 | 2026-11-29 | vs MIA | L 119-124 | Start | MIN:35 | PTS:27 | AST:9 | REB:4(1o/3d) | FG:9-21 | 3PT:2-5 | FT:7-9 | TO:6 PF:4 +/-:-3 | FoulTrbl(4PF)
+    G10 | 2026-12-01 | vs IND | L 107-124 | Start | MIN:36 | PTS:27 | AST:3 | REB:1(0o/1d) | FG:11-25 | 3PT:1-6 | FT:4-5 | TO:2 PF:1 +/-:-23 | Blowout(-17)
+
+>>> James Harden (CLE - G) | Roles: Primary Scorer #2, Primary Assist Leader | Status: Questionable (Illness)
+  Sample: L10 Window N=10 (Season 19/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=21.3 / L5=26.8 / Sea=19.1 | AST L10=6.6 / L5=6.8 / Sea=6.3 | REB L10=4.0 / L5=4.6 / Sea=4.6 (OREB=0.2/DREB=3.8)
+  Prior-Season Context (Separate): 23.6 PPG, 8.0 APG, 4.8 RPG, 34.8 MPG (70 GP w/ 2TM)
+  Minutes: Mean=34.4 (L5=36.6), Med=34.5, Min=25.0, Max=40.0, SD=3.67 | 30+m=9/10, 35+m=5/10 | CloseMin=33.9, BlowoutMin=36.0
+  Consistency: PTS[Med=20.0, Min=7, Max=51, SD=12.49] | AST[Med=5.5, Min=4, Max=10, SD=2.06] | REB[Med=4.0, Min=1, Max=6, SD=1.84]
+  PTS Thresholds: 10+: 8/10 (80.0%, L5:5/5) | 15+: 6/10 (60.0%, L5:4/5) | 20+: 6/10 (60.0%, L5:4/5) | 25+: 3/10 (30.0%, L5:2/5) | 30+: 2/10 (20.0%, L5:1/5) | 35+: 1/10 (10.0%, L5:1/5) --> Floor80=10, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 10/10 (100.0%, L5:5/5) | 5+: 9/10 (90.0%, L5:5/5) | 7+: 4/10 (40.0%, L5:2/5) | 8+: 4/10 (40.0%, L5:2/5) | 10+: 1/10 (10.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=5, Floor90=5, Floor100=3
+  REB Thresholds: 5+: 4/10 (40.0%, L5:3/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-07 | vs NY | L 97-109 | Start | MIN:34 | PTS:7 | AST:5 | REB:2(0o/2d) | FG:2-9 | 3PT:1-4 | FT:2-2 | TO:2 PF:1 +/-:-15 | Normal
+    G2 | 2026-11-09 | @ CHA | L 112-124 | Start | MIN:25 | PTS:11 | AST:5 | REB:3(0o/3d) | FG:3-9 | 3PT:2-7 | FT:3-3 | TO:4 PF:2 +/-:-22 | Normal
+    G3 | 2026-11-11 | @ NY | W 115-107 | Start | MIN:33 | PTS:32 | AST:4 | REB:2(0o/2d) | FG:9-14 | 3PT:5-7 | FT:9-11 | TO:2 PF:1 +/-:+8 | Normal
+    G4 | 2026-11-13 | @ MIA | L 121-133 | Start | MIN:35 | PTS:20 | AST:8 | REB:6(0o/6d) | FG:5-13 | 3PT:2-8 | FT:8-8 | TO:2 PF:2 +/-:-7 | Normal
+    G5 | 2026-11-16 | vs CHI | W 126-115 | Start | MIN:34 | PTS:9 | AST:10 | REB:4(0o/4d) | FG:3-10 | 3PT:2-6 | FT:1-2 | TO:2 PF:2 +/-:+15 | Normal
+    G6 | 2026-11-18 | vs MEM | L 121-124 | Start | MIN:36 | PTS:14 | AST:9 | REB:6(1o/5d) | FG:4-10 | 3PT:3-7 | FT:3-3 | TO:3 PF:2 +/-:-2 | Normal
+    G7 | 2026-11-20 | vs IND | W 128-119 | Start | MIN:40 | PTS:51 | AST:6 | REB:6(0o/6d) | FG:15-26 | 3PT:7-11 | FT:14-14 | TO:2 PF:3 +/-:+22 | Normal
+    G8 | 2026-11-23 | @ CHI | L 108-122 | Start | MIN:37 | PTS:21 | AST:5 | REB:6(1o/5d) | FG:5-14 | 3PT:3-8 | FT:8-8 | TO:7 PF:2 +/-:+2 | Normal
+    G9 | 2026-11-25 | @ NY | L 102-121 | Start | MIN:36 | PTS:28 | AST:5 | REB:1(0o/1d) | FG:7-19 | 3PT:1-8 | FT:13-14 | TO:4 PF:2 +/-:-6 | Blowout(-19)
+    G10 | 2026-11-29 | vs MIA | L 119-124 | Start | MIN:34 | PTS:20 | AST:9 | REB:4(0o/4d) | FG:6-15 | 3PT:2-6 | FT:6-7 | TO:2 PF:3 +/-:-11 | Normal
+
+>>> Evan Mobley (CLE - C) | Roles: Replacement/Active Scorer | Status: Out (Left Great Toe Sprain)
+  Sample: L10 Window N=10 (Season 12/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=16.5 / L5=13.8 / Sea=16.9 | AST L10=3.7 / L5=3.6 / Sea=3.6 | REB L10=7.0 / L5=6.4 / Sea=7.3 (OREB=2.2/DREB=4.8)
+  Prior-Season Context (Separate): 18.2 PPG, 3.6 APG, 9.0 RPG, 31.9 MPG (65 GP w/ CLE)
+  Minutes: Mean=31.6 (L5=31.0), Med=33.0, Min=24.0, Max=38.0, SD=3.9 | 30+m=8/10, 35+m=1/10 | CloseMin=32.4, BlowoutMin=28.5
+  Consistency: PTS[Med=16.0, Min=9, Max=27, SD=5.9] | AST[Med=3.0, Min=2, Max=7, SD=1.35] | REB[Med=6.5, Min=2, Max=12, SD=3.0]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:4/5) | 15+: 6/10 (60.0%, L5:2/5) | 20+: 3/10 (30.0%, L5:1/5) | 25+: 1/10 (10.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=None
+  AST Thresholds: 3+: 9/10 (90.0%, L5:5/5) | 5+: 2/10 (20.0%, L5:1/5) | 7+: 1/10 (10.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=None
+  REB Thresholds: 5+: 8/10 (80.0%, L5:4/5) | 7+: 5/10 (50.0%, L5:2/5) | 8+: 4/10 (40.0%, L5:2/5) | 10+: 3/10 (30.0%, L5:1/5) | 12+: 1/10 (10.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=5, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-10-26 | vs MIN | W 127-125 (OT) | Start | MIN:38 | PTS:18 | AST:3 | REB:10(4o/6d) | FG:6-12 | 3PT:4-5 | FT:2-6 | TO:1 PF:3 +/-:-1 | OT
+    G2 | 2026-10-28 | vs WSH | W 121-111 | Start | MIN:32 | PTS:24 | AST:2 | REB:12(3o/9d) | FG:8-12 | 3PT:5-6 | FT:3-4 | TO:3 PF:1 +/-:-1 | Normal
+    G3 | 2026-10-29 | @ ATL | L 111-114 | Start | MIN:33 | PTS:11 | AST:7 | REB:4(1o/3d) | FG:4-9 | 3PT:0-3 | FT:3-4 | TO:1 PF:0 +/-:-2 | Normal
+    G4 | 2026-10-31 | @ MIL | W 136-111 | Start | MIN:25 | PTS:27 | AST:3 | REB:5(1o/4d) | FG:11-16 | 3PT:3-5 | FT:2-3 | TO:0 PF:1 +/-:+6 | Blowout(+25)
+    G5 | 2026-11-02 | vs OKC | L 112-117 | Start | MIN:33 | PTS:16 | AST:4 | REB:7(2o/5d) | FG:6-11 | 3PT:1-4 | FT:3-4 | TO:2 PF:1 +/-:-3 | Normal
+    G6 | 2026-11-04 | @ OKC | L 116-124 | Start | MIN:33 | PTS:16 | AST:3 | REB:10(3o/7d) | FG:7-15 | 3PT:1-5 | FT:1-2 | TO:2 PF:3 +/-:-1 | Normal
+    G7 | 2026-11-06 | vs PHI | W 119-95 | Start | MIN:32 | PTS:22 | AST:4 | REB:6(2o/4d) | FG:8-13 | 3PT:3-4 | FT:3-4 | TO:0 PF:1 +/-:+17 | Blowout(+24)
+    G8 | 2026-11-07 | vs NY | L 97-109 | Start | MIN:33 | PTS:12 | AST:5 | REB:9(3o/6d) | FG:5-11 | 3PT:1-5 | FT:1-2 | TO:3 PF:3 +/-:+7 | Normal
+    G9 | 2026-11-09 | @ CHA | L 112-124 | Start | MIN:24 | PTS:9 | AST:3 | REB:2(0o/2d) | FG:3-5 | 3PT:2-2 | FT:1-2 | TO:4 PF:0 +/-:-24 | Normal
+    G10 | 2026-11-11 | @ NY | W 115-107 | Start | MIN:33 | PTS:10 | AST:3 | REB:5(3o/2d) | FG:4-8 | 3PT:0-2 | FT:2-4 | TO:0 PF:2 +/-:+5 | Normal
+
+>>> Jarrett Allen (CLE - C) | Roles: Primary Rebound Leader | Status: Available
+  Sample: L10 Window N=10 (Season 18/21 GP, 10 Starts) | DNPs: [('2026-11-14', 'DAL', 'RIGHT KNEE INJURY')]
+  Averages: PTS L10=12.6 / L5=12.4 / Sea=12.9 | AST L10=2.2 / L5=2.0 / Sea=1.8 | REB L10=9.2 / L5=8.0 / Sea=8.6 (OREB=3.4/DREB=5.8)
+  Prior-Season Context (Separate): 15.4 PPG, 1.8 APG, 8.5 RPG, 27.1 MPG (56 GP w/ CLE)
+  Minutes: Mean=30.0 (L5=31.4), Med=31.5, Min=19.0, Max=33.0, SD=3.85 | 30+m=8/10, 35+m=0/10 | CloseMin=29.6, BlowoutMin=32.0
+  Consistency: PTS[Med=11.5, Min=6, Max=21, SD=4.5] | AST[Med=2.5, Min=0, Max=4, SD=1.33] | REB[Med=8.5, Min=4, Max=14, SD=3.31]
+  PTS Thresholds: 10+: 7/10 (70.0%, L5:3/5) | 15+: 3/10 (30.0%, L5:2/5) | 20+: 1/10 (10.0%, L5:1/5) | 25+: 0/10 (0.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 5/10 (50.0%, L5:2/5) | 5+: 0/10 (0.0%, L5:0/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 9/10 (90.0%, L5:4/5) | 7+: 8/10 (80.0%, L5:3/5) | 8+: 7/10 (70.0%, L5:3/5) | 10+: 4/10 (40.0%, L5:2/5) | 12+: 3/10 (30.0%, L5:1/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=7, Floor90=5, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-09 | @ CHA | L 112-124 | Start | MIN:19 | PTS:12 | AST:1 | REB:7(0o/7d) | FG:5-5 | 3PT:1-1 | FT:1-2 | TO:1 PF:0 +/-:-9 | ShortMin(19)
+    G2 | 2026-11-11 | @ NY | W 115-107 | Start | MIN:32 | PTS:11 | AST:3 | REB:14(4o/10d) | FG:4-7 | 3PT:0-0 | FT:3-3 | TO:0 PF:2 +/-:+9 | Normal
+    G3 | 2026-11-13 | @ MIA | L 121-133 | Start | MIN:32 | PTS:9 | AST:1 | REB:8(3o/5d) | FG:3-4 | 3PT:0-0 | FT:3-4 | TO:1 PF:3 +/-:-8 | Normal
+    G4 | 2026-11-16 | vs CHI | W 126-115 | Start | MIN:30 | PTS:13 | AST:3 | REB:14(6o/8d) | FG:6-9 | 3PT:0-0 | FT:1-2 | TO:4 PF:5 +/-:+6 | FoulTrbl(5PF)
+    G5 | 2026-11-18 | vs MEM | L 121-124 | Start | MIN:30 | PTS:19 | AST:4 | REB:9(5o/4d) | FG:7-15 | 3PT:0-1 | FT:5-5 | TO:4 PF:2 +/-:-7 | Normal
+    G6 | 2026-11-20 | vs IND | W 128-119 | Start | MIN:31 | PTS:6 | AST:4 | REB:8(0o/8d) | FG:3-7 | 3PT:0-0 | FT:0-0 | TO:1 PF:0 +/-:-18 | Normal
+    G7 | 2026-11-23 | @ CHI | L 108-122 | Start | MIN:29 | PTS:16 | AST:0 | REB:4(1o/3d) | FG:6-7 | 3PT:0-0 | FT:4-5 | TO:3 PF:1 +/-:0 | Normal
+    G8 | 2026-11-25 | @ NY | L 102-121 | Start | MIN:32 | PTS:10 | AST:1 | REB:5(3o/2d) | FG:5-7 | 3PT:0-0 | FT:0-0 | TO:1 PF:3 +/-:-32 | Blowout(-19)
+    G9 | 2026-11-29 | vs MIA | L 119-124 | Start | MIN:33 | PTS:21 | AST:2 | REB:11(7o/4d) | FG:8-10 | 3PT:0-0 | FT:5-6 | TO:2 PF:2 +/-:-6 | Normal
+    G10 | 2026-12-01 | vs IND | L 107-124 | Start | MIN:32 | PTS:9 | AST:3 | REB:12(5o/7d) | FG:3-6 | 3PT:0-0 | FT:3-6 | TO:2 PF:2 +/-:-23 | Blowout(-17)
+==========================================================
+TEAM CHI DETAILED KEY PLAYERS (CLE @ CHI)
+==========================================================
+
+>>> Norman Powell (CHI - G) | Roles: Primary Scorer #1 | Status: Out (Right Hamstring Strain)
+  Sample: L10 Window N=10 (Season 13/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=21.3 / L5=23.4 / Sea=20.8 | AST L10=2.6 / L5=3.6 / Sea=2.4 | REB L10=2.6 / L5=3.4 / Sea=2.8 (OREB=0.2/DREB=2.4)
+  Prior-Season Context (Separate): 21.7 PPG, 2.5 APG, 3.5 RPG, 29.6 MPG (58 GP w/ MIA)
+  Minutes: Mean=29.6 (L5=30.6), Med=30.5, Min=22.0, Max=37.0, SD=4.29 | 30+m=6/10, 35+m=1/10 | CloseMin=32.8, BlowoutMin=25.2
+  Consistency: PTS[Med=19.0, Min=12, Max=33, SD=6.53] | AST[Med=2.0, Min=0, Max=6, SD=1.69] | REB[Med=2.0, Min=1, Max=5, SD=1.36]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 9/10 (90.0%, L5:5/5) | 20+: 5/10 (50.0%, L5:3/5) | 25+: 3/10 (30.0%, L5:2/5) | 30+: 2/10 (20.0%, L5:1/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=15, Floor90=15, Floor100=10
+  AST Thresholds: 3+: 4/10 (40.0%, L5:3/5) | 5+: 2/10 (20.0%, L5:2/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 2/10 (20.0%, L5:2/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-10-26 | @ BOS | L 99-134 | Start | MIN:24 | PTS:20 | AST:2 | REB:1(0o/1d) | FG:5-11 | 3PT:4-7 | FT:6-7 | TO:2 PF:3 +/-:-3 | Blowout(-35)
+    G2 | 2026-10-28 | vs NY | L 127-133 | Start | MIN:37 | PTS:30 | AST:2 | REB:2(0o/2d) | FG:10-15 | 3PT:4-9 | FT:6-9 | TO:4 PF:1 +/-:+13 | Normal
+    G3 | 2026-10-30 | @ BOS | L 111-125 | Start | MIN:31 | PTS:16 | AST:3 | REB:2(1o/1d) | FG:4-11 | 3PT:1-5 | FT:7-8 | TO:0 PF:4 +/-:-4 | FoulTrbl(4PF)
+    G4 | 2026-11-02 | @ PHI | L 107-126 | Start | MIN:29 | PTS:18 | AST:0 | REB:3(0o/3d) | FG:5-13 | 3PT:1-4 | FT:7-11 | TO:0 PF:2 +/-:-24 | Blowout(-19)
+    G5 | 2026-11-04 | @ NY | L 105-135 | Start | MIN:22 | PTS:12 | AST:1 | REB:1(0o/1d) | FG:3-12 | 3PT:0-5 | FT:6-7 | TO:2 PF:2 +/-:-34 | Blowout(-30)
+    G6 | 2026-11-13 | vs ATL | W 125-117 (OT) | Start | MIN:31 | PTS:33 | AST:2 | REB:5(0o/5d) | FG:12-19 | 3PT:4-8 | FT:5-6 | TO:3 PF:5 +/-:+13 | OT, FoulTrbl(5PF)
+    G7 | 2026-11-14 | @ MIN | W 117-106 | Start | MIN:30 | PTS:24 | AST:3 | REB:5(0o/5d) | FG:10-19 | 3PT:3-5 | FT:1-2 | TO:4 PF:1 +/-:+5 | Normal
+    G8 | 2026-11-16 | @ CLE | L 115-126 | Start | MIN:33 | PTS:27 | AST:6 | REB:2(0o/2d) | FG:10-18 | 3PT:0-6 | FT:7-11 | TO:4 PF:3 +/-:-11 | Normal
+    G9 | 2026-11-18 | @ BKN | W 137-107 | Start | MIN:26 | PTS:17 | AST:5 | REB:2(1o/1d) | FG:6-16 | 3PT:5-9 | FT:0-0 | TO:0 PF:4 +/-:+18 | Blowout(+30), FoulTrbl(4PF)
+    G10 | 2026-11-20 | vs WSH | L 94-98 | Start | MIN:33 | PTS:16 | AST:2 | REB:3(0o/3d) | FG:7-18 | 3PT:1-5 | FT:1-2 | TO:1 PF:2 +/-:-7 | Normal
+
+>>> Caleb Wilson (CHI - F) | Roles: Primary Scorer #2 | Status: Out (Right Metacarpal Fracture)
+  Sample: L10 Window N=10 (Season 10/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=18.9 / L5=17.0 / Sea=18.9 | AST L10=1.9 / L5=1.6 / Sea=1.9 | REB L10=6.2 / L5=5.4 / Sea=6.2 (OREB=1.7/DREB=4.5)
+  Prior-Season Context (Separate): Rookie / No Prior NBA Regular-Season GP
+  Minutes: Mean=30.7 (L5=26.8), Med=32.0, Min=15.0, Max=38.0, SD=6.71 | 30+m=8/10, 35+m=2/10 | CloseMin=31.2, BlowoutMin=30.0
+  Consistency: PTS[Med=19.0, Min=5, Max=30, SD=6.27] | AST[Med=2.0, Min=0, Max=4, SD=1.76] | REB[Med=5.0, Min=4, Max=14, SD=2.71]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:4/5) | 15+: 9/10 (90.0%, L5:4/5) | 20+: 5/10 (50.0%, L5:2/5) | 25+: 1/10 (10.0%, L5:0/5) | 30+: 1/10 (10.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=15, Floor90=15, Floor100=None
+  AST Thresholds: 3+: 5/10 (50.0%, L5:2/5) | 5+: 0/10 (0.0%, L5:0/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 9/10 (90.0%, L5:5/5) | 7+: 2/10 (20.0%, L5:1/5) | 8+: 1/10 (10.0%, L5:0/5) | 10+: 1/10 (10.0%, L5:0/5) | 12+: 1/10 (10.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=5, Floor90=5, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-10-21 | @ TOR | L 92-135 | Start | MIN:32 | PTS:16 | AST:0 | REB:4(3o/1d) | FG:7-21 | 3PT:1-8 | FT:1-2 | TO:9 PF:4 +/-:-45 | Blowout(-43), FoulTrbl(4PF)
+    G2 | 2026-10-23 | @ MIL | W 132-125 | Start | MIN:33 | PTS:21 | AST:1 | REB:6(2o/4d) | FG:7-14 | 3PT:2-6 | FT:5-6 | TO:3 PF:2 +/-:-3 | Normal
+    G3 | 2026-10-24 | vs WSH | L 120-124 | Start | MIN:38 | PTS:30 | AST:3 | REB:14(4o/10d) | FG:10-24 | 3PT:1-9 | FT:9-11 | TO:0 PF:2 +/-:+14 | Normal
+    G4 | 2026-10-26 | @ BOS | L 99-134 | Start | MIN:32 | PTS:17 | AST:3 | REB:5(0o/5d) | FG:7-15 | 3PT:1-5 | FT:2-4 | TO:3 PF:3 +/-:-3 | Blowout(-35)
+    G5 | 2026-10-28 | vs NY | L 127-133 | Start | MIN:38 | PTS:20 | AST:4 | REB:6(2o/4d) | FG:7-18 | 3PT:3-8 | FT:3-4 | TO:1 PF:3 +/-:-1 | Normal
+    G6 | 2026-10-30 | @ BOS | L 111-125 | Start | MIN:31 | PTS:23 | AST:4 | REB:5(1o/4d) | FG:7-16 | 3PT:6-11 | FT:3-6 | TO:1 PF:5 +/-:-3 | FoulTrbl(5PF)
+    G7 | 2026-11-02 | @ PHI | L 107-126 | Start | MIN:34 | PTS:24 | AST:4 | REB:7(1o/6d) | FG:9-17 | 3PT:4-9 | FT:2-3 | TO:2 PF:2 +/-:-20 | Blowout(-19)
+    G8 | 2026-11-04 | @ NY | L 105-135 | Start | MIN:22 | PTS:5 | AST:0 | REB:5(2o/3d) | FG:2-12 | 3PT:1-7 | FT:0-0 | TO:3 PF:1 +/-:-22 | Blowout(-30)
+    G9 | 2026-11-08 | vs PHI | L 121-127 | Start | MIN:32 | PTS:18 | AST:0 | REB:5(1o/4d) | FG:7-18 | 3PT:2-6 | FT:2-2 | TO:3 PF:2 +/-:-1 | Normal
+    G10 | 2026-11-11 | vs SA | L 119-124 | Start | MIN:15 | PTS:15 | AST:0 | REB:5(1o/4d) | FG:5-7 | 3PT:2-2 | FT:3-3 | TO:2 PF:0 +/-:-12 | ShortMin(15)
+
+>>> Matas Buzelis (CHI - F) | Roles: Replacement/Active Scorer | Status: Available
+  Sample: L10 Window N=10 (Season 20/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=19.4 / L5=21.6 / Sea=16.4 | AST L10=1.5 / L5=1.2 / Sea=1.8 | REB L10=5.6 / L5=5.6 / Sea=5.0 (OREB=0.7/DREB=4.9)
+  Prior-Season Context (Separate): 16.3 PPG, 2.1 APG, 5.8 RPG, 29.2 MPG (77 GP w/ CHI)
+  Minutes: Mean=31.1 (L5=33.2), Med=30.5, Min=25.0, Max=38.0, SD=3.65 | 30+m=7/10, 35+m=2/10 | CloseMin=31.8, BlowoutMin=30.0
+  Consistency: PTS[Med=21.5, Min=9, Max=26, SD=5.64] | AST[Med=1.5, Min=0, Max=4, SD=1.43] | REB[Med=5.0, Min=3, Max=9, SD=1.5]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:5/5) | 15+: 8/10 (80.0%, L5:5/5) | 20+: 6/10 (60.0%, L5:4/5) | 25+: 2/10 (20.0%, L5:1/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=15, Floor90=10, Floor100=None
+  AST Thresholds: 3+: 3/10 (30.0%, L5:2/5) | 5+: 0/10 (0.0%, L5:0/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 9/10 (90.0%, L5:5/5) | 7+: 2/10 (20.0%, L5:1/5) | 8+: 1/10 (10.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=5, Floor90=5, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-13 | vs ATL | W 125-117 (OT) | Start | MIN:29 | PTS:11 | AST:2 | REB:6(0o/6d) | FG:3-8 | 3PT:3-7 | FT:2-2 | TO:2 PF:2 +/-:+20 | OT
+    G2 | 2026-11-14 | @ MIN | W 117-106 | Start | MIN:30 | PTS:18 | AST:2 | REB:9(2o/7d) | FG:5-9 | 3PT:2-4 | FT:6-6 | TO:2 PF:4 +/-:+3 | FoulTrbl(4PF)
+    G3 | 2026-11-16 | @ CLE | L 115-126 | Start | MIN:31 | PTS:23 | AST:0 | REB:3(0o/3d) | FG:8-14 | 3PT:3-6 | FT:4-4 | TO:2 PF:2 +/-:-9 | Normal
+    G4 | 2026-11-18 | @ BKN | W 137-107 | Start | MIN:30 | PTS:25 | AST:4 | REB:5(1o/4d) | FG:9-16 | 3PT:5-9 | FT:2-2 | TO:2 PF:3 +/-:+21 | Blowout(+30)
+    G5 | 2026-11-20 | vs WSH | L 94-98 | Start | MIN:25 | PTS:9 | AST:1 | REB:5(0o/5d) | FG:4-10 | 3PT:1-5 | FT:0-0 | TO:3 PF:4 +/-:-14 | FoulTrbl(4PF)
+    G6 | 2026-11-22 | vs DEN | L 145-151 (OT) | Start | MIN:38 | PTS:21 | AST:3 | REB:5(1o/4d) | FG:7-17 | 3PT:4-12 | FT:3-4 | TO:1 PF:1 +/-:+1 | OT
+    G7 | 2026-11-23 | vs CLE | W 122-108 | Start | MIN:27 | PTS:15 | AST:0 | REB:6(0o/6d) | FG:5-10 | 3PT:4-6 | FT:1-2 | TO:1 PF:4 +/-:+8 | FoulTrbl(4PF)
+    G8 | 2026-11-25 | @ CHA | W 107-105 | Start | MIN:34 | PTS:24 | AST:0 | REB:5(2o/3d) | FG:8-15 | 3PT:0-5 | FT:8-9 | TO:0 PF:5 +/-:+1 | FoulTrbl(5PF)
+    G9 | 2026-11-28 | vs IND | W 108-107 | Start | MIN:35 | PTS:22 | AST:0 | REB:7(0o/7d) | FG:8-18 | 3PT:2-7 | FT:4-4 | TO:1 PF:0 +/-:+2 | Normal
+    G10 | 2026-12-01 | vs NY | W 123-117 | Start | MIN:32 | PTS:26 | AST:3 | REB:5(1o/4d) | FG:9-15 | 3PT:3-5 | FT:5-5 | TO:0 PF:1 +/-:-8 | Normal
+
+>>> Jalen Smith (CHI - F) | Roles: Replacement/Active Scorer, Primary Rebound Leader | Status: Available
+  Sample: L10 Window N=10 (Season 17/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=16.1 / L5=17.2 / Sea=14.5 | AST L10=2.6 / L5=3.0 / Sea=2.4 | REB L10=6.6 / L5=5.8 / Sea=7.4 (OREB=2.8/DREB=3.8)
+  Prior-Season Context (Separate): 10.2 PPG, 1.2 APG, 6.7 RPG, 20.7 MPG (53 GP w/ CHI)
+  Minutes: Mean=26.8 (L5=28.2), Med=30.0, Min=7.0, Max=34.0, SD=7.47 | 30+m=6/10, 35+m=0/10 | CloseMin=30.7, BlowoutMin=14.0
+  Consistency: PTS[Med=16.0, Min=3, Max=26, SD=7.06] | AST[Med=3.0, Min=0, Max=4, SD=1.2] | REB[Med=6.0, Min=1, Max=12, SD=3.83]
+  PTS Thresholds: 10+: 8/10 (80.0%, L5:4/5) | 15+: 6/10 (60.0%, L5:2/5) | 20+: 3/10 (30.0%, L5:2/5) | 25+: 2/10 (20.0%, L5:2/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 7/10 (70.0%, L5:4/5) | 5+: 0/10 (0.0%, L5:0/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 6/10 (60.0%, L5:3/5) | 7+: 4/10 (40.0%, L5:1/5) | 8+: 4/10 (40.0%, L5:1/5) | 10+: 3/10 (30.0%, L5:1/5) | 12+: 2/10 (20.0%, L5:1/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-04 | @ NY | L 105-135 | Start | MIN:7 | PTS:3 | AST:0 | REB:2(1o/1d) | FG:1-3 | 3PT:1-3 | FT:0-0 | TO:0 PF:1 +/-:-15 | Blowout(-30), ShortMin(7)
+    G2 | 2026-11-08 | vs PHI | L 121-127 | Start | MIN:30 | PTS:17 | AST:2 | REB:8(0o/8d) | FG:7-11 | 3PT:2-5 | FT:1-2 | TO:0 PF:4 +/-:+3 | FoulTrbl(4PF)
+    G3 | 2026-11-11 | vs SA | L 119-124 | Start | MIN:30 | PTS:23 | AST:3 | REB:4(3o/1d) | FG:8-9 | 3PT:5-5 | FT:2-2 | TO:0 PF:4 +/-:-31 | FoulTrbl(4PF)
+    G4 | 2026-11-13 | vs ATL | W 125-117 (OT) | Start | MIN:32 | PTS:15 | AST:3 | REB:12(3o/9d) | FG:6-15 | 3PT:1-6 | FT:2-2 | TO:4 PF:3 +/-:+9 | OT
+    G5 | 2026-11-16 | @ CLE | L 115-126 | Start | MIN:28 | PTS:17 | AST:3 | REB:11(6o/5d) | FG:6-9 | 3PT:3-6 | FT:2-3 | TO:1 PF:2 +/-:-14 | Normal
+    G6 | 2026-11-18 | @ BKN | W 137-107 | Start | MIN:21 | PTS:14 | AST:3 | REB:6(5o/1d) | FG:6-11 | 3PT:2-5 | FT:0-0 | TO:2 PF:5 +/-:+8 | Blowout(+30), FoulTrbl(5PF), ShortMin(21)
+    G7 | 2026-11-22 | vs DEN | L 145-151 (OT) | Start | MIN:34 | PTS:26 | AST:1 | REB:4(3o/1d) | FG:10-14 | 3PT:6-7 | FT:0-0 | TO:1 PF:6 +/-:+6 | OT, FoulTrbl(6PF)
+    G8 | 2026-11-23 | vs CLE | W 122-108 | Start | MIN:25 | PTS:11 | AST:4 | REB:6(4o/2d) | FG:4-7 | 3PT:1-4 | FT:2-2 | TO:0 PF:1 +/-:+2 | Normal
+    G9 | 2026-11-28 | vs IND | W 108-107 | Start | MIN:30 | PTS:9 | AST:3 | REB:12(3o/9d) | FG:2-9 | 3PT:2-7 | FT:3-4 | TO:3 PF:3 +/-:-3 | Normal
+    G10 | 2026-12-01 | vs NY | W 123-117 | Start | MIN:31 | PTS:26 | AST:4 | REB:1(0o/1d) | FG:10-15 | 3PT:6-10 | FT:0-0 | TO:3 PF:2 +/-:-3 | Normal
+
+>>> Josh Giddey (CHI - G) | Roles: Primary Assist Leader | Status: Available
+  Sample: L10 Window N=10 (Season 19/20 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=10.1 / L5=9.4 / Sea=10.2 | AST L10=10.2 / L5=11.8 / Sea=9.4 | REB L10=7.5 / L5=7.4 / Sea=6.3 (OREB=1.4/DREB=6.1)
+  Prior-Season Context (Separate): 17.0 PPG, 9.1 APG, 8.3 RPG, 32.1 MPG (54 GP w/ CHI)
+  Minutes: Mean=29.3 (L5=30.2), Med=27.0, Min=22.0, Max=41.0, SD=6.39 | 30+m=4/10, 35+m=2/10 | CloseMin=30.4, BlowoutMin=28.0
+  Consistency: PTS[Med=8.5, Min=2, Max=23, SD=6.47] | AST[Med=8.5, Min=5, Max=22, SD=4.71] | REB[Med=7.0, Min=2, Max=14, SD=4.36]
+  PTS Thresholds: 10+: 4/10 (40.0%, L5:2/5) | 15+: 3/10 (30.0%, L5:1/5) | 20+: 1/10 (10.0%, L5:1/5) | 25+: 0/10 (0.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 10/10 (100.0%, L5:5/5) | 5+: 10/10 (100.0%, L5:5/5) | 7+: 9/10 (90.0%, L5:5/5) | 8+: 6/10 (60.0%, L5:3/5) | 10+: 4/10 (40.0%, L5:3/5) | 12+: 3/10 (30.0%, L5:2/5) --> Floor80=7, Floor90=7, Floor100=5
+  REB Thresholds: 5+: 6/10 (60.0%, L5:3/5) | 7+: 5/10 (50.0%, L5:2/5) | 8+: 5/10 (50.0%, L5:2/5) | 10+: 4/10 (40.0%, L5:2/5) | 12+: 2/10 (20.0%, L5:1/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-11 | vs SA | L 119-124 | Start | MIN:25 | PTS:9 | AST:7 | REB:2(0o/2d) | FG:4-9 | 3PT:1-3 | FT:0-0 | TO:7 PF:3 +/-:-19 | Normal
+    G2 | 2026-11-13 | vs ATL | W 125-117 (OT) | Start | MIN:39 | PTS:15 | AST:14 | REB:10(2o/8d) | FG:5-10 | 3PT:3-7 | FT:2-5 | TO:4 PF:0 +/-:+19 | OT
+    G3 | 2026-11-14 | @ MIN | W 117-106 | Start | MIN:26 | PTS:8 | AST:5 | REB:8(1o/7d) | FG:3-10 | 3PT:2-4 | FT:0-0 | TO:1 PF:0 +/-:+4 | Normal
+    G4 | 2026-11-16 | @ CLE | L 115-126 | Start | MIN:24 | PTS:4 | AST:8 | REB:4(0o/4d) | FG:1-5 | 3PT:1-4 | FT:1-2 | TO:6 PF:2 +/-:-11 | Normal
+    G5 | 2026-11-18 | @ BKN | W 137-107 | Start | MIN:28 | PTS:18 | AST:9 | REB:14(4o/10d) | FG:8-12 | 3PT:1-4 | FT:1-1 | TO:4 PF:0 +/-:+17 | Blowout(+30)
+    G6 | 2026-11-20 | vs WSH | L 94-98 | Start | MIN:23 | PTS:2 | AST:7 | REB:6(2o/4d) | FG:1-6 | 3PT:0-1 | FT:0-0 | TO:2 PF:0 +/-:-15 | Normal
+    G7 | 2026-11-22 | vs DEN | L 145-151 (OT) | Start | MIN:41 | PTS:23 | AST:22 | REB:14(1o/13d) | FG:10-17 | 3PT:2-5 | FT:1-2 | TO:5 PF:4 +/-:+2 | OT, FoulTrbl(4PF)
+    G8 | 2026-11-23 | vs CLE | W 122-108 | Start | MIN:22 | PTS:4 | AST:11 | REB:2(1o/1d) | FG:2-11 | 3PT:0-3 | FT:0-0 | TO:3 PF:1 +/-:0 | Normal
+    G9 | 2026-11-25 | @ CHA | W 107-105 | Start | MIN:34 | PTS:12 | AST:7 | REB:11(3o/8d) | FG:5-11 | 3PT:0-4 | FT:2-2 | TO:1 PF:1 +/-:+1 | Normal
+    G10 | 2026-12-01 | vs NY | W 123-117 | Start | MIN:31 | PTS:6 | AST:12 | REB:4(0o/4d) | FG:2-9 | 3PT:0-3 | FT:2-4 | TO:2 PF:1 +/-:-6 | Normal
+==========================================================
+TEAM UTA DETAILED KEY PLAYERS (UTA @ POR)
+==========================================================
+
+>>> Keyonte George (UTA - G) | Roles: Primary Scorer #1, Co-Primary/Replacement Playmaker | Status: Available
+  Sample: L10 Window N=10 (Season 21/22 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=21.8 / L5=20.8 / Sea=21.0 | AST L10=6.5 / L5=4.6 / Sea=6.5 | REB L10=3.3 / L5=4.0 / Sea=4.0 (OREB=0.5/DREB=2.8)
+  Prior-Season Context (Separate): 23.6 PPG, 6.1 APG, 3.7 RPG, 33.1 MPG (54 GP w/ UTA)
+  Minutes: Mean=35.8 (L5=35.2), Med=37.0, Min=26.0, Max=40.0, SD=3.94 | 30+m=9/10, 35+m=7/10 | CloseMin=36.0, BlowoutMin=34.0
+  Consistency: PTS[Med=21.5, Min=13, Max=32, SD=7.32] | AST[Med=6.5, Min=2, Max=11, SD=2.58] | REB[Med=4.0, Min=1, Max=5, SD=1.19]
+  PTS Thresholds: 10+: 10/10 (100.0%, L5:5/5) | 15+: 7/10 (70.0%, L5:4/5) | 20+: 5/10 (50.0%, L5:2/5) | 25+: 5/10 (50.0%, L5:2/5) | 30+: 3/10 (30.0%, L5:1/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=10
+  AST Thresholds: 3+: 9/10 (90.0%, L5:4/5) | 5+: 8/10 (80.0%, L5:3/5) | 7+: 5/10 (50.0%, L5:1/5) | 8+: 3/10 (30.0%, L5:0/5) | 10+: 2/10 (20.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=5, Floor90=3, Floor100=None
+  REB Thresholds: 5+: 1/10 (10.0%, L5:1/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-13 | @ HOU | L 118-125 | Start | MIN:38 | PTS:27 | AST:7 | REB:4(1o/3d) | FG:8-18 | 3PT:4-7 | FT:7-8 | TO:3 PF:4 +/-:+7 | FoulTrbl(4PF)
+    G2 | 2026-11-15 | vs SA | L 102-110 | Start | MIN:34 | PTS:13 | AST:8 | REB:4(0o/4d) | FG:5-17 | 3PT:1-6 | FT:2-2 | TO:4 PF:4 +/-:-11 | FoulTrbl(4PF)
+    G3 | 2026-11-17 | @ LAC | W 132-107 | Start | MIN:35 | PTS:30 | AST:11 | REB:2(0o/2d) | FG:10-17 | 3PT:4-8 | FT:6-6 | TO:2 PF:2 +/-:+10 | Blowout(+25)
+    G4 | 2026-11-18 | @ LAL | W 109-97 | Start | MIN:39 | PTS:30 | AST:10 | REB:1(0o/1d) | FG:9-17 | 3PT:5-10 | FT:7-9 | TO:4 PF:1 +/-:+16 | Normal
+    G5 | 2026-11-20 | vs PHX | L 101-111 | Start | MIN:36 | PTS:14 | AST:6 | REB:2(0o/2d) | FG:4-17 | 3PT:0-7 | FT:6-7 | TO:4 PF:1 +/-:-9 | Normal
+    G6 | 2026-11-22 | vs DAL | L 114-116 | Start | MIN:26 | PTS:15 | AST:7 | REB:5(0o/5d) | FG:4-9 | 3PT:2-6 | FT:5-5 | TO:1 PF:0 +/-:-11 | Normal
+    G7 | 2026-11-23 | @ LAL | L 94-109 | Start | MIN:33 | PTS:14 | AST:2 | REB:4(0o/4d) | FG:4-10 | 3PT:2-7 | FT:4-6 | TO:3 PF:3 +/-:-5 | Blowout(-15)
+    G8 | 2026-11-27 | vs DEN | L 107-120 | Start | MIN:38 | PTS:25 | AST:4 | REB:4(1o/3d) | FG:9-14 | 3PT:5-9 | FT:2-3 | TO:6 PF:3 +/-:-14 | Normal
+    G9 | 2026-11-29 | vs PHX | W 112-105 | Start | MIN:39 | PTS:32 | AST:5 | REB:3(2o/1d) | FG:12-21 | 3PT:7-12 | FT:1-2 | TO:3 PF:2 +/-:+9 | Normal
+    G10 | 2026-12-01 | @ GS | W 114-110 | Start | MIN:40 | PTS:18 | AST:5 | REB:4(1o/3d) | FG:6-13 | 3PT:2-5 | FT:4-5 | TO:6 PF:2 +/-:+5 | Normal
+
+>>> Lauri Markkanen (UTA - F) | Roles: Primary Scorer #2, Co-Primary/Replacement Rebounder | Status: Out (Right Hand Fracture)
+  Sample: L10 Window N=8 (Season 8/22 GP, 8 Starts) | DNPs: []
+  Averages: PTS L10=18.0 / L5=16.4 / Sea=18.0 | AST L10=2.0 / L5=1.8 / Sea=2.0 | REB L10=6.8 / L5=6.4 / Sea=6.8 (OREB=1.5/DREB=5.2)
+  Prior-Season Context (Separate): 26.7 PPG, 2.1 APG, 6.9 RPG, 34.4 MPG (42 GP w/ UTA)
+  Minutes: Mean=30.9 (L5=27.8), Med=34.0, Min=6.0, Max=39.0, SD=9.91 | 30+m=6/8, 35+m=3/8 | CloseMin=30.2, BlowoutMin=32.0
+  Consistency: PTS[Med=19.5, Min=2, Max=28, SD=7.47] | AST[Med=2.0, Min=0, Max=4, SD=1.32] | REB[Med=7.5, Min=0, Max=10, SD=2.86]
+  PTS Thresholds: 10+: 7/8 (87.5%, L5:4/5) | 15+: 6/8 (75.0%, L5:3/5) | 20+: 4/8 (50.0%, L5:3/5) | 25+: 1/8 (12.5%, L5:0/5) | 30+: 0/8 (0.0%, L5:0/5) | 35+: 0/8 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=None
+  AST Thresholds: 3+: 4/8 (50.0%, L5:2/5) | 5+: 0/8 (0.0%, L5:0/5) | 7+: 0/8 (0.0%, L5:0/5) | 8+: 0/8 (0.0%, L5:0/5) | 10+: 0/8 (0.0%, L5:0/5) | 12+: 0/8 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 7/8 (87.5%, L5:4/5) | 7+: 5/8 (62.5%, L5:3/5) | 8+: 4/8 (50.0%, L5:3/5) | 10+: 1/8 (12.5%, L5:1/5) | 12+: 0/8 (0.0%, L5:0/5) | 15+: 0/8 (0.0%, L5:0/5) --> Floor80=5, Floor90=5, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-10-21 | @ MEM | L 103-123 | Start | MIN:36 | PTS:18 | AST:3 | REB:9(0o/9d) | FG:4-13 | 3PT:1-7 | FT:9-10 | TO:3 PF:1 +/-:-2 | Blowout(-20)
+    G2 | 2026-10-23 | vs NO | W 120-119 | Start | MIN:34 | PTS:16 | AST:3 | REB:6(2o/4d) | FG:6-13 | 3PT:4-9 | FT:0-0 | TO:1 PF:0 +/-:-6 | Normal
+    G3 | 2026-10-25 | vs LAL | L 123-132 | Start | MIN:38 | PTS:28 | AST:1 | REB:7(4o/3d) | FG:9-20 | 3PT:5-11 | FT:5-6 | TO:1 PF:2 +/-:-6 | Normal
+    G4 | 2026-10-26 | vs MEM | L 105-110 | Start | MIN:6 | PTS:2 | AST:0 | REB:0(0o/0d) | FG:0-2 | 3PT:0-1 | FT:2-2 | TO:0 PF:0 +/-:+2 | ShortMin(6)
+    G5 | 2026-10-31 | vs POR | L 90-112 | Start | MIN:29 | PTS:13 | AST:1 | REB:6(0o/6d) | FG:3-14 | 3PT:2-11 | FT:5-6 | TO:2 PF:6 +/-:-17 | Blowout(-22), FoulTrbl(6PF)
+    G6 | 2026-11-02 | @ SA | L 97-119 | Start | MIN:31 | PTS:22 | AST:3 | REB:8(3o/5d) | FG:8-16 | 3PT:4-7 | FT:2-2 | TO:0 PF:2 +/-:-23 | Blowout(-22)
+    G7 | 2026-11-04 | @ NO | L 113-120 (OT) | Start | MIN:39 | PTS:21 | AST:4 | REB:10(2o/8d) | FG:6-15 | 3PT:5-12 | FT:4-6 | TO:3 PF:4 +/-:-11 | OT, FoulTrbl(4PF)
+    G8 | 2026-11-06 | @ DAL | L 100-112 | Start | MIN:34 | PTS:24 | AST:1 | REB:8(1o/7d) | FG:8-20 | 3PT:8-15 | FT:0-0 | TO:2 PF:3 +/-:-15 | Normal
+
+>>> Darryn Peterson (UTA - G) | Roles: Replacement/Active Scorer | Status: Available
+  Sample: L10 Window N=10 (Season 22/22 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=16.6 / L5=15.4 / Sea=16.4 | AST L10=3.8 / L5=3.8 / Sea=3.9 | REB L10=5.0 / L5=4.4 / Sea=4.5 (OREB=1.3/DREB=3.7)
+  Prior-Season Context (Separate): Rookie / No Prior NBA Regular-Season GP
+  Minutes: Mean=31.1 (L5=32.2), Med=32.5, Min=19.0, Max=40.0, SD=5.45 | 30+m=7/10, 35+m=1/10 | CloseMin=31.0, BlowoutMin=30.0
+  Consistency: PTS[Med=18.0, Min=6, Max=28, SD=5.78] | AST[Med=3.5, Min=2, Max=8, SD=1.78] | REB[Med=5.0, Min=1, Max=10, SD=2.32]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:4/5) | 15+: 6/10 (60.0%, L5:3/5) | 20+: 3/10 (30.0%, L5:1/5) | 25+: 1/10 (10.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=None
+  AST Thresholds: 3+: 7/10 (70.0%, L5:4/5) | 5+: 3/10 (30.0%, L5:2/5) | 7+: 1/10 (10.0%, L5:0/5) | 8+: 1/10 (10.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 7/10 (70.0%, L5:3/5) | 7+: 2/10 (20.0%, L5:0/5) | 8+: 1/10 (10.0%, L5:0/5) | 10+: 1/10 (10.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-13 | @ HOU | L 118-125 | Start | MIN:34 | PTS:28 | AST:2 | REB:7(0o/7d) | FG:9-20 | 3PT:4-11 | FT:6-7 | TO:2 PF:1 +/-:-7 | Normal
+    G2 | 2026-11-15 | vs SA | L 102-110 | Start | MIN:34 | PTS:17 | AST:4 | REB:5(1o/4d) | FG:7-20 | 3PT:3-9 | FT:0-0 | TO:2 PF:3 +/-:-13 | Normal
+    G3 | 2026-11-17 | @ LAC | W 132-107 | Start | MIN:31 | PTS:13 | AST:2 | REB:5(2o/3d) | FG:3-10 | 3PT:2-4 | FT:5-7 | TO:3 PF:0 +/-:+14 | Blowout(+25)
+    G4 | 2026-11-18 | @ LAL | W 109-97 | Start | MIN:19 | PTS:11 | AST:3 | REB:1(0o/1d) | FG:3-5 | 3PT:1-3 | FT:4-6 | TO:2 PF:4 +/-:+3 | FoulTrbl(4PF), ShortMin(19)
+    G5 | 2026-11-20 | vs PHX | L 101-111 | Start | MIN:32 | PTS:20 | AST:8 | REB:10(5o/5d) | FG:7-20 | 3PT:0-7 | FT:6-8 | TO:1 PF:3 +/-:+3 | Normal
+    G6 | 2026-11-22 | vs DAL | L 114-116 | Start | MIN:25 | PTS:6 | AST:5 | REB:3(0o/3d) | FG:3-9 | 3PT:0-5 | FT:0-0 | TO:4 PF:1 +/-:-14 | Normal
+    G7 | 2026-11-23 | @ LAL | L 94-109 | Start | MIN:29 | PTS:13 | AST:5 | REB:6(3o/3d) | FG:6-13 | 3PT:0-4 | FT:1-2 | TO:2 PF:3 +/-:-16 | Blowout(-15)
+    G8 | 2026-11-27 | vs DEN | L 107-120 | Start | MIN:34 | PTS:20 | AST:3 | REB:5(0o/5d) | FG:7-15 | 3PT:1-6 | FT:5-6 | TO:2 PF:3 +/-:-20 | Normal
+    G9 | 2026-11-29 | vs PHX | W 112-105 | Start | MIN:33 | PTS:19 | AST:2 | REB:3(2o/1d) | FG:6-14 | 3PT:2-3 | FT:5-9 | TO:3 PF:0 +/-:+2 | Normal
+    G10 | 2026-12-01 | @ GS | W 114-110 | Start | MIN:40 | PTS:19 | AST:4 | REB:5(0o/5d) | FG:5-8 | 3PT:2-4 | FT:7-9 | TO:2 PF:1 +/-:+8 | Normal
+
+>>> Jusuf Nurkic (UTA - C) | Roles: Primary Assist Leader, Primary Rebound Leader | Status: Available
+  Sample: L10 Window N=3 (Season 3/22 GP, 3 Starts) | DNPs: []
+  Averages: PTS L10=8.0 / L5=8.0 / Sea=8.0 | AST L10=11.0 / L5=11.0 / Sea=11.0 | REB L10=8.7 / L5=8.7 / Sea=8.7 (OREB=1.0/DREB=7.7)
+  Prior-Season Context (Separate): 10.9 PPG, 4.8 APG, 10.4 RPG, 26.4 MPG (41 GP w/ UTA)
+  Minutes: Mean=19.7 (L5=19.7), Med=20.0, Min=18.0, Max=21.0, SD=1.25 | 30+m=0/3, 35+m=0/3 | CloseMin=20.5, BlowoutMin=None
+  Consistency: PTS[Med=9, Min=5, Max=10, SD=2.16] | AST[Med=11, Min=9, Max=13, SD=1.63] | REB[Med=7, Min=6, Max=13, SD=3.09]
+  PTS Thresholds: 10+: 1/3 (33.3%, L5:1/3) | 15+: 0/3 (0.0%, L5:0/3) | 20+: 0/3 (0.0%, L5:0/3) | 25+: 0/3 (0.0%, L5:0/3) | 30+: 0/3 (0.0%, L5:0/3) | 35+: 0/3 (0.0%, L5:0/3) --> Floor80=None, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 3/3 (100.0%, L5:3/3) | 5+: 3/3 (100.0%, L5:3/3) | 7+: 3/3 (100.0%, L5:3/3) | 8+: 3/3 (100.0%, L5:3/3) | 10+: 2/3 (66.7%, L5:2/3) | 12+: 1/3 (33.3%, L5:1/3) --> Floor80=8, Floor90=8, Floor100=8
+  REB Thresholds: 5+: 3/3 (100.0%, L5:3/3) | 7+: 2/3 (66.7%, L5:2/3) | 8+: 1/3 (33.3%, L5:1/3) | 10+: 1/3 (33.3%, L5:1/3) | 12+: 1/3 (33.3%, L5:1/3) | 15+: 0/3 (0.0%, L5:0/3) --> Floor80=5, Floor90=5, Floor100=5
+  Chronological Game Log:
+    G1 | 2026-11-27 | vs DEN | L 107-120 | Start | MIN:18 | PTS:5 | AST:11 | REB:6(2o/4d) | FG:2-4 | 3PT:1-1 | FT:0-0 | TO:2 PF:2 +/-:-14 | Normal
+    G2 | 2026-11-29 | vs PHX | W 112-105 | Start | MIN:21 | PTS:10 | AST:13 | REB:13(1o/12d) | FG:4-9 | 3PT:2-4 | FT:0-0 | TO:2 PF:4 +/-:+17 | FoulTrbl(4PF)
+    G3 | 2026-12-01 | @ GS | W 114-110 | Start | MIN:20 | PTS:9 | AST:9 | REB:7(0o/7d) | FG:4-6 | 3PT:1-2 | FT:0-0 | TO:4 PF:5 +/-:+9 | FoulTrbl(5PF)
+==========================================================
+TEAM POR DETAILED KEY PLAYERS (UTA @ POR)
+==========================================================
+
+>>> Deni Avdija (POR - F) | Roles: Primary Scorer #1, Primary Assist Leader | Status: Available
+  Sample: L10 Window N=10 (Season 19/21 GP, 10 Starts) | DNPs: [('2026-11-17', 'MIN', 'LEFT FOOT'), ('2026-11-19', 'MIL', 'LEFT FOOT')]
+  Averages: PTS L10=25.0 / L5=23.4 / Sea=23.7 | AST L10=5.5 / L5=5.6 / Sea=5.9 | REB L10=7.6 / L5=8.8 / Sea=7.1 (OREB=1.1/DREB=6.5)
+  Prior-Season Context (Separate): 24.2 PPG, 6.7 APG, 6.9 RPG, 33.3 MPG (66 GP w/ POR)
+  Minutes: Mean=32.3 (L5=30.6), Med=35.0, Min=15.0, Max=37.0, SD=6.2 | 30+m=9/10, 35+m=6/10 | CloseMin=31.2, BlowoutMin=33.7
+  Consistency: PTS[Med=26.5, Min=7, Max=34, SD=7.55] | AST[Med=6.5, Min=0, Max=8, SD=2.25] | REB[Med=7.0, Min=3, Max=15, SD=3.53]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:4/5) | 15+: 9/10 (90.0%, L5:4/5) | 20+: 9/10 (90.0%, L5:4/5) | 25+: 6/10 (60.0%, L5:3/5) | 30+: 3/10 (30.0%, L5:2/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=20, Floor90=20, Floor100=None
+  AST Thresholds: 3+: 9/10 (90.0%, L5:4/5) | 5+: 7/10 (70.0%, L5:4/5) | 7+: 5/10 (50.0%, L5:4/5) | 8+: 1/10 (10.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=None
+  REB Thresholds: 5+: 8/10 (80.0%, L5:4/5) | 7+: 6/10 (60.0%, L5:4/5) | 8+: 4/10 (40.0%, L5:2/5) | 10+: 2/10 (20.0%, L5:2/5) | 12+: 2/10 (20.0%, L5:2/5) | 15+: 1/10 (10.0%, L5:1/5) --> Floor80=5, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-10 | vs OKC | W 123-103 | Start | MIN:34 | PTS:24 | AST:8 | REB:6(0o/6d) | FG:8-15 | 3PT:2-4 | FT:6-8 | TO:3 PF:0 +/-:+21 | Blowout(+20)
+    G2 | 2026-11-11 | vs OKC | W 118-108 | Start | MIN:35 | PTS:28 | AST:6 | REB:3(0o/3d) | FG:9-20 | 3PT:4-13 | FT:6-6 | TO:5 PF:4 +/-:+10 | FoulTrbl(4PF)
+    G3 | 2026-11-13 | @ SAC | W 120-107 | Start | MIN:35 | PTS:34 | AST:4 | REB:6(0o/6d) | FG:11-13 | 3PT:3-5 | FT:9-9 | TO:3 PF:4 +/-:+11 | FoulTrbl(4PF)
+    G4 | 2026-11-16 | @ MIN | L 98-106 | Start | MIN:30 | PTS:27 | AST:4 | REB:8(2o/6d) | FG:11-19 | 3PT:3-3 | FT:2-4 | TO:5 PF:4 +/-:-11 | FoulTrbl(4PF)
+    G5 | 2026-11-21 | @ NY | L 96-97 | Start | MIN:36 | PTS:20 | AST:5 | REB:9(1o/8d) | FG:7-13 | 3PT:2-3 | FT:4-7 | TO:2 PF:0 +/-:+2 | Normal
+    G6 | 2026-11-23 | @ PHI | W 128-111 | Start | MIN:30 | PTS:31 | AST:7 | REB:3(0o/3d) | FG:12-19 | 3PT:5-9 | FT:2-5 | TO:5 PF:2 +/-:+6 | Blowout(+17)
+    G7 | 2026-11-25 | vs SA | W 116-111 | Start | MIN:36 | PTS:33 | AST:7 | REB:12(2o/10d) | FG:11-21 | 3PT:5-8 | FT:6-8 | TO:2 PF:4 +/-:+2 | FoulTrbl(4PF)
+    G8 | 2026-11-27 | vs GS | W 116-94 | Start | MIN:37 | PTS:26 | AST:7 | REB:7(1o/6d) | FG:9-21 | 3PT:0-6 | FT:8-9 | TO:5 PF:3 +/-:+24 | Blowout(+22)
+    G9 | 2026-11-29 | vs NO | W 112-109 | Start | MIN:15 | PTS:7 | AST:0 | REB:7(3o/4d) | FG:2-7 | 3PT:0-3 | FT:3-4 | TO:1 PF:2 +/-:-3 | ShortMin(15)
+    G10 | 2026-12-01 | vs MIN | L 104-113 | Start | MIN:35 | PTS:20 | AST:7 | REB:15(2o/13d) | FG:5-14 | 3PT:0-5 | FT:10-13 | TO:5 PF:4 +/-:0 | FoulTrbl(4PF)
+
+>>> Damian Lillard (POR - G) | Roles: Primary Scorer #2 | Status: Out (Right Calf Injury Management)
+  Sample: L10 Window N=10 (Season 18/21 GP, 10 Starts) | DNPs: [('2026-11-27', 'GS', 'LEFT CALF'), ('2026-12-01', 'MIN', 'SORE RIGHT CALF')]
+  Averages: PTS L10=21.3 / L5=24.0 / Sea=20.9 | AST L10=4.3 / L5=4.0 / Sea=4.2 | REB L10=2.8 / L5=3.6 / Sea=3.2 (OREB=0.3/DREB=2.5)
+  Prior-Season Context (Separate): Rookie / No Prior NBA Regular-Season GP
+  Minutes: Mean=29.5 (L5=32.4), Med=31.5, Min=20.0, Max=35.0, SD=4.84 | 30+m=6/10, 35+m=1/10 | CloseMin=31.5, BlowoutMin=24.3
+  Consistency: PTS[Med=21.5, Min=9, Max=33, SD=7.63] | AST[Med=4.5, Min=0, Max=7, SD=2.05] | REB[Med=3.0, Min=0, Max=6, SD=1.4]
+  PTS Thresholds: 10+: 9/10 (90.0%, L5:5/5) | 15+: 8/10 (80.0%, L5:5/5) | 20+: 5/10 (50.0%, L5:3/5) | 25+: 5/10 (50.0%, L5:3/5) | 30+: 1/10 (10.0%, L5:1/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=15, Floor90=10, Floor100=None
+  AST Thresholds: 3+: 9/10 (90.0%, L5:4/5) | 5+: 5/10 (50.0%, L5:3/5) | 7+: 2/10 (20.0%, L5:1/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=None
+  REB Thresholds: 5+: 1/10 (10.0%, L5:1/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) | 15+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-11-07 | vs SA | L 103-125 | Start | MIN:20 | PTS:12 | AST:7 | REB:0(0o/0d) | FG:4-8 | 3PT:2-3 | FT:2-3 | TO:3 PF:1 +/-:-15 | Blowout(-22), ShortMin(20)
+    G2 | 2026-11-10 | vs OKC | W 123-103 | Start | MIN:24 | PTS:25 | AST:3 | REB:3(0o/3d) | FG:8-15 | 3PT:4-10 | FT:5-5 | TO:0 PF:2 +/-:+20 | Blowout(+20)
+    G3 | 2026-11-11 | vs OKC | W 118-108 | Start | MIN:32 | PTS:18 | AST:3 | REB:3(0o/3d) | FG:5-14 | 3PT:2-10 | FT:6-6 | TO:2 PF:2 +/-:+16 | Normal
+    G4 | 2026-11-13 | @ SAC | W 120-107 | Start | MIN:33 | PTS:29 | AST:6 | REB:2(0o/2d) | FG:6-18 | 3PT:6-13 | FT:11-11 | TO:4 PF:1 +/-:+8 | Normal
+    G5 | 2026-11-16 | @ MIN | L 98-106 | Start | MIN:24 | PTS:9 | AST:4 | REB:2(0o/2d) | FG:2-15 | 3PT:2-8 | FT:3-3 | TO:0 PF:1 +/-:-6 | Normal
+    G6 | 2026-11-17 | @ MIN | L 105-106 | Start | MIN:31 | PTS:25 | AST:5 | REB:3(0o/3d) | FG:8-19 | 3PT:5-11 | FT:4-5 | TO:4 PF:1 +/-:+11 | Normal
+    G7 | 2026-11-19 | @ MIL | W 124-114 | Start | MIN:35 | PTS:33 | AST:0 | REB:6(0o/6d) | FG:10-18 | 3PT:5-12 | FT:8-9 | TO:4 PF:3 +/-:+11 | Normal
+    G8 | 2026-11-21 | @ NY | L 96-97 | Start | MIN:33 | PTS:15 | AST:3 | REB:3(1o/2d) | FG:5-16 | 3PT:1-9 | FT:4-4 | TO:1 PF:0 +/-:+5 | Normal
+    G9 | 2026-11-23 | @ PHI | W 128-111 | Start | MIN:29 | PTS:18 | AST:5 | REB:3(2o/1d) | FG:4-15 | 3PT:1-6 | FT:9-9 | TO:0 PF:1 +/-:+10 | Blowout(+17)
+    G10 | 2026-11-25 | vs SA | W 116-111 | Start | MIN:34 | PTS:29 | AST:7 | REB:3(0o/3d) | FG:7-20 | 3PT:5-12 | FT:10-10 | TO:2 PF:0 +/-:+13 | Normal
+
+>>> Ja Morant (POR - G) | Roles: Replacement/Active Scorer | Status: Available
+  Sample: L10 Window N=6 (Season 6/21 GP, 6 Starts) | DNPs: [('2026-11-21', 'NY', 'LEFT HAMSTRING'), ('2026-11-23', 'PHI', 'LEFT HAMSTRING STRAIN'), ('2026-11-25', 'SA', "COACH'S DECISION"), ('2026-11-27', 'GS', 'LEFT HAMSTRING STRAIN')]
+  Averages: PTS L10=16.5 / L5=17.0 / Sea=16.5 | AST L10=5.8 / L5=5.4 / Sea=5.8 | REB L10=2.8 / L5=2.4 / Sea=2.8 (OREB=1.0/DREB=1.8)
+  Prior-Season Context (Separate): 19.5 PPG, 8.1 APG, 3.3 RPG, 28.5 MPG (20 GP w/ MEM)
+  Minutes: Mean=26.8 (L5=27.6), Med=27.5, Min=23.0, Max=31.0, SD=2.97 | 30+m=1/6, 35+m=0/6 | CloseMin=28.8, BlowoutMin=23.0
+  Consistency: PTS[Med=14.0, Min=12, Max=24, SD=5.02] | AST[Med=5.5, Min=3, Max=10, SD=2.67] | REB[Med=3.0, Min=0, Max=5, SD=1.57]
+  PTS Thresholds: 10+: 6/6 (100.0%, L5:5/5) | 15+: 2/6 (33.3%, L5:2/5) | 20+: 2/6 (33.3%, L5:2/5) | 25+: 0/6 (0.0%, L5:0/5) | 30+: 0/6 (0.0%, L5:0/5) | 35+: 0/6 (0.0%, L5:0/5) --> Floor80=10, Floor90=10, Floor100=10
+  AST Thresholds: 3+: 6/6 (100.0%, L5:5/5) | 5+: 3/6 (50.0%, L5:2/5) | 7+: 3/6 (50.0%, L5:2/5) | 8+: 2/6 (33.3%, L5:1/5) | 10+: 1/6 (16.7%, L5:1/5) | 12+: 0/6 (0.0%, L5:0/5) --> Floor80=3, Floor90=3, Floor100=3
+  REB Thresholds: 5+: 1/6 (16.7%, L5:0/5) | 7+: 0/6 (0.0%, L5:0/5) | 8+: 0/6 (0.0%, L5:0/5) | 10+: 0/6 (0.0%, L5:0/5) | 12+: 0/6 (0.0%, L5:0/5) | 15+: 0/6 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  Chronological Game Log:
+    G1 | 2026-10-21 | vs PHX | W 124-83 | Start | MIN:23 | PTS:14 | AST:8 | REB:5(1o/4d) | FG:6-8 | 3PT:2-3 | FT:0-0 | TO:1 PF:1 +/-:+33 | Blowout(+41)
+    G2 | 2026-10-23 | @ SAC | W 128-120 | Start | MIN:27 | PTS:12 | AST:7 | REB:3(1o/2d) | FG:5-13 | 3PT:1-5 | FT:1-2 | TO:2 PF:2 +/-:+7 | Normal
+    G3 | 2026-10-27 | @ LAL | W 136-129 | Start | MIN:31 | PTS:23 | AST:4 | REB:0(0o/0d) | FG:9-13 | 3PT:1-1 | FT:4-4 | TO:1 PF:4 +/-:+8 | FoulTrbl(4PF)
+    G4 | 2026-10-29 | vs MEM | L 103-124 | Start | MIN:23 | PTS:14 | AST:3 | REB:2(1o/1d) | FG:6-14 | 3PT:2-5 | FT:0-0 | TO:1 PF:1 +/-:-7 | Blowout(-21)
+    G5 | 2026-11-29 | vs NO | W 112-109 | Start | MIN:28 | PTS:24 | AST:10 | REB:3(2o/1d) | FG:9-17 | 3PT:2-6 | FT:4-4 | TO:9 PF:4 +/-:0 | FoulTrbl(4PF)
+    G6 | 2026-12-01 | vs MIN | L 104-113 | Start | MIN:29 | PTS:12 | AST:3 | REB:4(1o/3d) | FG:4-14 | 3PT:1-4 | FT:3-3 | TO:2 PF:1 +/-:+7 | Normal
+
+>>> Donovan Clingan (POR - C) | Roles: Primary Rebound Leader | Status: Available
+  Sample: L10 Window N=10 (Season 21/21 GP, 10 Starts) | DNPs: []
+  Averages: PTS L10=12.2 / L5=11.6 / Sea=11.5 | AST L10=2.8 / L5=2.8 / Sea=2.1 | REB L10=12.3 / L5=12.8 / Sea=11.3 (OREB=3.6/DREB=8.7)
+  Prior-Season Context (Separate): 12.1 PPG, 2.1 APG, 11.6 RPG, 27.2 MPG (77 GP w/ POR)
+  Minutes: Mean=29.0 (L5=30.4), Med=30.0, Min=21.0, Max=36.0, SD=4.77 | 30+m=5/10, 35+m=2/10 | CloseMin=29.0, BlowoutMin=30.0
+  Consistency: PTS[Med=11.5, Min=5, Max=22, SD=4.66] | AST[Med=2.0, Min=1, Max=5, SD=1.33] | REB[Med=12.5, Min=8, Max=18, SD=2.45]
+  PTS Thresholds: 10+: 8/10 (80.0%, L5:4/5) | 15+: 3/10 (30.0%, L5:2/5) | 20+: 1/10 (10.0%, L5:0/5) | 25+: 0/10 (0.0%, L5:0/5) | 30+: 0/10 (0.0%, L5:0/5) | 35+: 0/10 (0.0%, L5:0/5) --> Floor80=10, Floor90=None, Floor100=None
+  AST Thresholds: 3+: 4/10 (40.0%, L5:2/5) | 5+: 2/10 (20.0%, L5:1/5) | 7+: 0/10 (0.0%, L5:0/5) | 8+: 0/10 (0.0%, L5:0/5) | 10+: 0/10 (0.0%, L5:0/5) | 12+: 0/10 (0.0%, L5:0/5) --> Floor80=None, Floor90=None, Floor100=None
+  REB Thresholds: 5+: 10/10 (100.0%, L5:5/5) | 7+: 10/10 (100.0%, L5:5/5) | 8+: 10/10 (100.0%, L5:5/5) | 10+: 9/10 (90.0%, L5:4/5) | 12+: 7/10 (70.0%, L5:4/5) | 15+: 1/10 (10.0%, L5:1/5) --> Floor80=10, Floor90=10, Floor100=8
+  Chronological Game Log:
+    G1 | 2026-11-13 | @ SAC | W 120-107 | Start | MIN:27 | PTS:13 | AST:2 | REB:11(4o/7d) | FG:6-13 | 3PT:1-4 | FT:0-0 | TO:0 PF:4 +/-:-10 | FoulTrbl(4PF)
+    G2 | 2026-11-16 | @ MIN | L 98-106 | Start | MIN:22 | PTS:10 | AST:1 | REB:10(4o/6d) | FG:5-5 | 3PT:0-0 | FT:0-0 | TO:1 PF:4 +/-:+3 | FoulTrbl(4PF)
+    G3 | 2026-11-17 | @ MIN | L 105-106 | Start | MIN:32 | PTS:12 | AST:5 | REB:12(3o/9d) | FG:6-14 | 3PT:0-5 | FT:0-3 | TO:3 PF:3 +/-:+17 | Normal
+    G4 | 2026-11-19 | @ MIL | W 124-114 | Start | MIN:26 | PTS:7 | AST:2 | REB:13(4o/9d) | FG:2-5 | 3PT:0-1 | FT:3-4 | TO:2 PF:5 +/-:+3 | FoulTrbl(5PF)
+    G5 | 2026-11-21 | @ NY | L 96-97 | Start | MIN:31 | PTS:22 | AST:4 | REB:13(4o/9d) | FG:9-11 | 3PT:3-4 | FT:1-1 | TO:1 PF:2 +/-:+4 | Normal
+    G6 | 2026-11-23 | @ PHI | W 128-111 | Start | MIN:29 | PTS:15 | AST:5 | REB:18(5o/13d) | FG:7-8 | 3PT:1-1 | FT:0-2 | TO:1 PF:3 +/-:+16 | Blowout(+17)
+    G7 | 2026-11-25 | vs SA | W 116-111 | Start | MIN:21 | PTS:5 | AST:2 | REB:8(4o/4d) | FG:2-5 | 3PT:0-0 | FT:1-2 | TO:0 PF:6 +/-:+9 | FoulTrbl(6PF), ShortMin(21)
+    G8 | 2026-11-27 | vs GS | W 116-94 | Start | MIN:31 | PTS:10 | AST:2 | REB:12(1o/11d) | FG:3-9 | 3PT:1-5 | FT:3-3 | TO:1 PF:0 +/-:+15 | Blowout(+22)
+    G9 | 2026-11-29 | vs NO | W 112-109 | Start | MIN:36 | PTS:11 | AST:2 | REB:13(3o/10d) | FG:3-8 | 3PT:2-3 | FT:3-6 | TO:3 PF:3 +/-:+15 | Normal
+    G10 | 2026-12-01 | vs MIN | L 104-113 | Start | MIN:35 | PTS:17 | AST:3 | REB:13(4o/9d) | FG:7-12 | 3PT:0-3 | FT:3-5 | TO:0 PF:2 +/-:-13 | Normal
