@@ -1,0 +1,105 @@
+{
+ "owner": "Low risk (max lines)",
+ "slate_date": "2026-12-04",
+ "note": "line = maximum; use the lowest offered line at or below it",
+ "picks": [
+  {
+   "player": "Tyrese Maxey",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 13,
+   "label": "max 13+ Points"
+  },
+  {
+   "player": "Tyrese Maxey",
+   "game": "PHI @ ATL",
+   "stat": "pra",
+   "line": 18,
+   "label": "max 18+ PRA"
+  },
+  {
+   "player": "LeBron James",
+   "game": "PHI @ ATL",
+   "stat": "ast",
+   "line": 3,
+   "label": "max 3+ Assists"
+  },
+  {
+   "player": "VJ Edgecombe",
+   "game": "PHI @ ATL",
+   "stat": "ast",
+   "line": 3,
+   "label": "max 3+ Assists"
+  },
+  {
+   "player": "Jalen Johnson",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Jalen Johnson",
+   "game": "PHI @ ATL",
+   "stat": "reb",
+   "line": 5,
+   "label": "max 5+ Rebounds"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 9,
+   "label": "max 9+ Points"
+  },
+  {
+   "player": "Dyson Daniels",
+   "game": "PHI @ ATL",
+   "stat": "reb",
+   "line": 5,
+   "label": "max 5+ Rebounds"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "game": "SAS @ DAL",
+   "stat": "reb",
+   "line": 7,
+   "label": "max 7+ Rebounds"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "game": "SAS @ DAL",
+   "stat": "pra",
+   "line": 27,
+   "label": "max 27+ PRA"
+  },
+  {
+   "player": "Stephon Castle",
+   "game": "SAS @ DAL",
+   "stat": "ast",
+   "line": 4,
+   "label": "max 4+ Assists"
+  },
+  {
+   "player": "Cooper Flagg",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Kyrie Irving",
+   "game": "SAS @ DAL",
+   "stat": "ast",
+   "line": 2,
+   "label": "max 2+ Assists"
+  }
+ ]
+}

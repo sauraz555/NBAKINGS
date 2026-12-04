@@ -1,0 +1,147 @@
+{
+ "owner": "High risk (max lines)",
+ "slate_date": "2026-12-04",
+ "note": "line = maximum; use the lowest offered line at or below it",
+ "picks": [
+  {
+   "player": "Tyrese Maxey",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 15,
+   "label": "max 15+ Points"
+  },
+  {
+   "player": "Tyrese Maxey",
+   "game": "PHI @ ATL",
+   "stat": "pra",
+   "line": 21,
+   "label": "max 21+ PRA"
+  },
+  {
+   "player": "Tyrese Maxey",
+   "game": "PHI @ ATL",
+   "stat": "ast",
+   "line": 4,
+   "label": "max 4+ Assists"
+  },
+  {
+   "player": "LeBron James",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 11,
+   "label": "max 11+ Points"
+  },
+  {
+   "player": "LeBron James",
+   "game": "PHI @ ATL",
+   "stat": "pra",
+   "line": 21,
+   "label": "max 21+ PRA"
+  },
+  {
+   "player": "VJ Edgecombe",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 10,
+   "label": "max 10+ Points"
+  },
+  {
+   "player": "Jalen Johnson",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Jalen Johnson",
+   "game": "PHI @ ATL",
+   "stat": "reb",
+   "line": 6,
+   "label": "max 6+ Rebounds"
+  },
+  {
+   "player": "Jalen Johnson",
+   "game": "PHI @ ATL",
+   "stat": "pra",
+   "line": 24,
+   "label": "max 24+ PRA"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "game": "PHI @ ATL",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Dyson Daniels",
+   "game": "PHI @ ATL",
+   "stat": "reb",
+   "line": 5,
+   "label": "max 5+ Rebounds"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 21,
+   "label": "max 21+ Points"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "game": "SAS @ DAL",
+   "stat": "reb",
+   "line": 8,
+   "label": "max 8+ Rebounds"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "game": "SAS @ DAL",
+   "stat": "pra",
+   "line": 32,
+   "label": "max 32+ PRA"
+  },
+  {
+   "player": "Stephon Castle",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Stephon Castle",
+   "game": "SAS @ DAL",
+   "stat": "ast",
+   "line": 5,
+   "label": "max 5+ Assists"
+  },
+  {
+   "player": "Dylan Harper",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Cooper Flagg",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 15,
+   "label": "max 15+ Points"
+  },
+  {
+   "player": "Cooper Flagg",
+   "game": "SAS @ DAL",
+   "stat": "pra",
+   "line": 24,
+   "label": "max 24+ PRA"
+  },
+  {
+   "player": "Kyrie Irving",
+   "game": "SAS @ DAL",
+   "stat": "pts",
+   "line": 11,
+   "label": "max 11+ Points"
+  }
+ ]
+}
