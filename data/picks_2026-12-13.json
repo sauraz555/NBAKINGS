@@ -1,0 +1,140 @@
+{
+ "owner": "Low risk (max lines)",
+ "slate_date": "2026-12-13",
+ "note": "line = maximum; use the lowest offered line at or below it",
+ "picks": [
+  {
+   "player": "Jayson Tatum",
+   "game": "BOS @ BKN",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Jayson Tatum",
+   "game": "BOS @ BKN",
+   "stat": "pra",
+   "line": 22,
+   "label": "max 22+ PRA"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "BOS @ BKN",
+   "stat": "pts",
+   "line": 13,
+   "label": "max 13+ Points"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "BOS @ BKN",
+   "stat": "pra",
+   "line": 19,
+   "label": "max 19+ PRA"
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "game": "TOR @ OKC",
+   "stat": "pts",
+   "line": 18,
+   "label": "max 18+ Points"
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "game": "TOR @ OKC",
+   "stat": "pra",
+   "line": 24,
+   "label": "max 24+ PRA"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "TOR @ OKC",
+   "stat": "pts",
+   "line": 17,
+   "label": "max 17+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "TOR @ OKC",
+   "stat": "pra",
+   "line": 25,
+   "label": "max 25+ PRA"
+  },
+  {
+   "player": "Isaiah Hartenstein",
+   "game": "TOR @ OKC",
+   "stat": "reb",
+   "line": 6,
+   "label": "max 6+ Rebounds"
+  },
+  {
+   "player": "Kevin Durant",
+   "game": "HOU @ CHI",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Kevin Durant",
+   "game": "HOU @ CHI",
+   "stat": "pra",
+   "line": 16,
+   "label": "max 16+ PRA"
+  },
+  {
+   "player": "Alperen Sengun",
+   "game": "HOU @ CHI",
+   "stat": "pra",
+   "line": 15,
+   "label": "max 15+ PRA"
+  },
+  {
+   "player": "Josh Giddey",
+   "game": "HOU @ CHI",
+   "stat": "pra",
+   "line": 15,
+   "label": "max 15+ PRA"
+  },
+  {
+   "player": "Amen Thompson",
+   "game": "HOU @ CHI",
+   "stat": "pts",
+   "line": 10,
+   "label": "max 10+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NOP @ SAC",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NOP @ SAC",
+   "stat": "pra",
+   "line": 20,
+   "label": "max 20+ PRA"
+  },
+  {
+   "player": "Darius Acuff Jr.",
+   "game": "NOP @ SAC",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Darius Acuff Jr.",
+   "game": "NOP @ SAC",
+   "stat": "pra",
+   "line": 17,
+   "label": "max 17+ PRA"
+  },
+  {
+   "player": "Domantas Sabonis",
+   "game": "NOP @ SAC",
+   "stat": "reb",
+   "line": 7,
+   "label": "max 7+ Rebounds"
+  }
+ ]
+}

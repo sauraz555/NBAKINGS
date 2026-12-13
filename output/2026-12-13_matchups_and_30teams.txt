@@ -1,0 +1,347 @@
+=== PART A, E & F: 2026-12-13 NBA SLATE MATCHUPS ===
+
+GAME 401910098: BOS (16-8) @ BKN (8-15)
+  Time: 2026-12-13 03:00 PM EST | Sydney: 2026-12-14 07:00 AM AEDT | Notes: []
+  Venue: Barclays Center (Brooklyn, NY)
+  Odds: BOS -7.5 | O/U: 212.5 | Vig-Free Market Win%: BOS 71.4% | BKN 28.6% (ML: BOS -289 / BKN 236)
+  ESPN BPI Predictor: BOS 81.6% | BKN 18.4%
+  Current-Season H2H: [('2026-10-27', 'BKN', 124, '@', 'BOS', 125)]
+  [AWAY: BOS] W-L: 17-8 (L5: 5-0, H: 8-2 [112.1/101.8], A: 9-6 [109.6/102.1])
+    Ratings: ORtg=116.2 DRtg=107.2 NRtg=+9.0 Pace=95.4 SRS=7.23
+    Defense: OppPTS=102.7 (L5=96.8) OppAST=24.7 OppREB=43.0 DRB%=71.9 OppMissedFG=48.7 RimFG%=.668
+    Schedule: RestDays=1 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-11 (vs SAS in Indianapolis, W 94-84) | Next=2026-12-14 (vs WAS in Boston)
+    Injuries: {'Paul George': ['Questionable', 'Rest'], 'Neemias Queta': ['Questionable', 'Rest']}
+  [HOME: BKN] W-L: 8-15 (L5: 4-1, H: 2-7 [109.2/118.9], A: 6-8 [112.6/115.6])
+    Ratings: ORtg=113.4 DRtg=119.1 NRtg=-5.7 Pace=97.2 SRS=-7.05
+    Defense: OppPTS=116.9 (L5=108.6) OppAST=27.2 OppREB=41.3 DRB%=71.9 OppMissedFG=45.2 RimFG%=.696
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-10 (vs NOP in Brooklyn, W 121-116) | Next=2026-12-14 (@ DET in Detroit)
+    Injuries: {'Joshua Jefferson': ['Out', 'G League - On Assignment'], 'Trey Murphy III': ['Available', 'Trade Pending'], 'Grant Nelson': ['Out', 'Right Ankle Sprain'], 'Jordan Poole': ['Available', 'Trade Pending'], 'Drake Powell': ['Out', 'G League - On Assignment'], 'Ben Saraf': ['Out', 'G League - On Assignment'], 'Nolan Traore': ['Out', 'Right Hamstring Strain'], 'Moritz Wagner': ['Out', 'Left Knee Injury Management']}
+
+GAME 401910099: TOR (10-13) @ OKC (12-12)
+  Time: 2026-12-13 03:30 PM EST | Sydney: 2026-12-14 07:30 AM AEDT | Notes: []
+  Venue: Paycom Center (Oklahoma City, OK)
+  Odds: OKC -4.5 | O/U: 223.5 | Vig-Free Market Win%: TOR 37.7% | OKC 62.3% (ML: TOR 155 / OKC -185)
+  ESPN BPI Predictor: TOR 26.1% | OKC 73.9%
+  Current-Season H2H: []
+  [AWAY: TOR] W-L: 10-13 (L5: 3-2, H: 5-7 [112.7/107.2], A: 5-6 [114.2/116.9])
+    Ratings: ORtg=116.9 DRtg=115.3 NRtg=+1.6 Pace=96.6 SRS=0.82
+    Defense: OppPTS=111.8 (L5=114.8) OppAST=24.5 OppREB=41.5 DRB%=72.0 OppMissedFG=41.8 RimFG%=.706
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-10 (@ MIL in Milwaukee, W 130-119) | Next=2026-12-14 (@ CHA in Charlotte)
+    Injuries: {'Jaden Bradley': ['Out', 'G League - On Assignment'], 'Trayce Jackson-Davis': ['Out', 'Left Ankle Sprain'], 'Kawhi Leonard': ['Out', 'Left Knee Injury Management'], 'Kevin McCullar Jr.': ['Out', 'G League - Two-Way'], 'Collin Murray-Boyles': ['Questionable', 'Left Shin / Tibia Contusion'], 'Malachi Smith': ['Out', 'G League - Two-Way']}
+  [HOME: OKC] W-L: 12-12 (L5: 2-3, H: 6-4 [113.5/107.6], A: 6-8 [112.8/112.9])
+    Ratings: ORtg=115.6 DRtg=113.1 NRtg=+2.5 Pace=97.9 SRS=1.94
+    Defense: OppPTS=110.7 (L5=112.0) OppAST=25.8 OppREB=44.6 DRB%=72.9 OppMissedFG=50.4 RimFG%=.619
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=False 3in4=False 4in6=False | Prev=2026-12-10 (@ PHX in Phoenix, W 123-104) | Next=2026-12-16 (vs SAC in Oklahoma City)
+    Injuries: {'Josh Dix': ['Out', 'G League - Two-Way'], 'Chet Holmgren': ['Out', 'Right Knee/ Injury Recovery'], 'Micah Peavy': ['Out', 'G League - Two-Way'], 'Thomas Sorber': ['Out', 'Right Knee Surgery'], 'Cason Wallace': ['Out', 'Left Shoulder Surgery'], 'Jalen Williams': ['Out', 'Left Ankle Surgery']}
+
+GAME 401910100: DET (15-8) @ IND (9-15)
+  Time: 2026-12-13 05:00 PM EST | Sydney: 2026-12-14 09:00 AM AEDT | Notes: []
+  Venue: Gainbridge Fieldhouse (Indianapolis, IN)
+  Odds: IND -1.5 | O/U: 218.5 | Vig-Free Market Win%: DET 48.9% | IND 51.1% (ML: DET -104 / IND -114)
+  ESPN BPI Predictor: DET 52.7% | IND 47.3%
+  Current-Season H2H: []
+  [AWAY: DET] W-L: 15-8 (L5: 3-2, H: 6-5 [108.2/105.6], A: 9-3 [113.7/105.4])
+    Ratings: ORtg=114.3 DRtg=108.6 NRtg=+5.7 Pace=96.3 SRS=4.91
+    Defense: OppPTS=105.5 (L5=101.2) OppAST=23.5 OppREB=46.3 DRB%=69.8 OppMissedFG=47.4 RimFG%=.707
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-10 (@ PHI in Philadelphia, W 110-93) | Next=2026-12-14 (vs BKN in Detroit)
+    Injuries: {'Cade Cunningham': ['Out', 'Right Knee Tendinopathy'], 'Jalen Duren': ['Out', 'Right Hamstring Strain, Left Ankle Sprain'], 'Javonte Green': ['Out', 'Left Adductor Strain'], 'Ugonna Onyenso': ['Out', 'G League - Two-Way'], 'Taurean Prince': ['Out', 'Right Knee Arthroscopy'], 'Paul Reed': ['Out', 'Right Ankle Sprain']}
+  [HOME: IND] W-L: 9-15 (L5: 3-2, H: 4-7 [107.6/110.9], A: 5-8 [117.5/117.2])
+    Ratings: ORtg=113.0 DRtg=114.4 NRtg=-1.4 Pace=99.9 SRS=-2.47
+    Defense: OppPTS=114.3 (L5=110.0) OppAST=26.3 OppREB=45.5 DRB%=74.7 OppMissedFG=48.1 RimFG%=.655
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=False 3in4=False 4in6=False | Prev=2026-12-10 (@ WAS in Washington, L 105-106) | Next=2026-12-16 (vs GSW in Indianapolis)
+    Injuries: {'Johnny Furphy': ['Out', 'Return to Competition Reconditioning'], 'Tyrese Haliburton': ['Questionable', 'Right Calf Tightness / Soreness'], 'Quenton Jackson': ['Out', 'Left 5th Metatarsal Fracture (Jones Fracture)'], 'Ben Sheppard': ['Out', 'Left Meniscus Surgery']}
+
+GAME 401910101: HOU (19-5) @ CHI (9-14)
+  Time: 2026-12-13 06:00 PM EST | Sydney: 2026-12-14 10:00 AM AEDT | Notes: []
+  Venue: United Center (Chicago, IL)
+  Odds: HOU -10.5 | O/U: 226.5 | Vig-Free Market Win%: HOU 78.3% | CHI 21.7% (ML: HOU -440 / CHI 343)
+  ESPN BPI Predictor: HOU 79.8% | CHI 20.2%
+  Current-Season H2H: []
+  [AWAY: HOU] W-L: 19-5 (L5: 5-0, H: 13-1 [117.6/106.0], A: 6-4 [120.4/113.9])
+    Ratings: ORtg=122.8 DRtg=113.0 NRtg=+9.8 Pace=96.7 SRS=9.95
+    Defense: OppPTS=109.3 (L5=107.0) OppAST=24.8 OppREB=39.1 DRB%=73.5 OppMissedFG=47.6 RimFG%=.712
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-10 (@ LAC in Inglewood, W 127-113) | Next=2026-12-14 (vs NYK in Houston)
+    Injuries: {}
+  [HOME: CHI] W-L: 9-14 (L5: 3-2, H: 4-8 [116.6/120.0], A: 5-6 [111.6/120.5])
+    Ratings: ORtg=112.8 DRtg=118.7 NRtg=-5.9 Pace=100.4 SRS=-7.03
+    Defense: OppPTS=120.2 (L5=111.8) OppAST=27.6 OppREB=45.8 DRB%=69.8 OppMissedFG=48.2 RimFG%=.663
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-10 (@ ORL in Orlando, W 106-101) | Next=2026-12-14 (vs MIA in Chicago)
+    Injuries: {'Tobe Awaka': ['Out', 'G League - Two-Way'], 'Leonard Miller': ['Questionable', 'Illness'], 'Norman Powell': ['Out', 'Right Hamstring Injury Management'], 'Jaylin Sellers': ['Out', 'G League - Two-Way'], 'Caleb Wilson': ['Out', 'Right Metacarpal Fracture']}
+
+GAME 401910102: LAC (5-18) @ SAS (20-5)
+  Time: 2026-12-13 07:00 PM EST | Sydney: 2026-12-14 11:00 AM AEDT | Notes: []
+  Venue: Frost Bank Center (San Antonio, TX)
+  Odds: SA -6.5 | O/U: 221.5 | Vig-Free Market Win%: LAC 32.3% | SAS 67.7% (ML: LAC 197 / SAS -238)
+  ESPN BPI Predictor: LAC 19.2% | SAS 80.8%
+  Current-Season H2H: [('2026-11-19', 'LAC', 112, '@', 'SAS', 124)]
+  [AWAY: LAC] W-L: 5-18 (L5: 1-4, H: 4-7 [113.9/115.4], A: 1-11 [105.4/115.5])
+    Ratings: ORtg=110.9 DRtg=116.9 NRtg=-6.0 Pace=98.3 SRS=-3.83
+    Defense: OppPTS=115.4 (L5=111.0) OppAST=27.3 OppREB=44.8 DRB%=71.4 OppMissedFG=45.6 RimFG%=.739
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=False 3in4=False 4in6=False | Prev=2026-12-10 (vs HOU in Inglewood, L 113-127) | Next=2026-12-16 (@ CHA in Charlotte)
+    Injuries: {'Bradley Beal': ['Out', 'Right Knee Injury Management'], 'Cam Christie': ['Out', 'G League - Two-Way'], 'Nick Martinelli': ['Out', 'G League - Two-Way'], 'Jordan Miller': ['Out', 'Left Rotator Cuff Surgery'], 'Yanic Konan Niederhauser': ['Out', 'G League - On Assignment']}
+  [HOME: SAS] W-L: 20-6 (L5: 3-2, H: 10-3 [115.0/104.2], A: 10-3 [117.3/108.3])
+    Ratings: ORtg=119.2 DRtg=108.3 NRtg=+10.9 Pace=98.1 SRS=10.75
+    Defense: OppPTS=106.8 (L5=109.6) OppAST=25.6 OppREB=43.9 DRB%=75.2 OppMissedFG=50.2 RimFG%=.659
+    Schedule: RestDays=1 B2B_2nd=False FrontB2B_Tmrw=False 3in4=False 4in6=False | Prev=2026-12-11 (@ BOS in Indianapolis, L 84-94) | Next=2026-12-15 (@ CLE in Cleveland)
+    Injuries: {"De'Aaron Fox": ['Out', 'Right Hamstring Soreness'], 'Dylan Harper': ['Questionable', 'Right Ankle Soreness'], 'Tobias Harris': ['Questionable', 'Left Calf Strain'], 'Keldon Johnson': ['Out', 'Right Hamstring Strain'], 'Jayden Quaintance': ['Out', 'Right Knee Surgery'], 'Victor Wembanyama': ['Questionable', 'Left Hip Contusion']}
+
+GAME 401910103: NOP (7-18) @ SAC (3-20)
+  Time: 2026-12-13 09:00 PM EST | Sydney: 2026-12-14 01:00 PM AEDT | Notes: []
+  Venue: Golden 1 Center (Sacramento, CA)
+  Odds: NO -4.5 | O/U: 231.5 | Vig-Free Market Win%: NOP 60.0% | SAC 40.0% (ML: NOP -166 / SAC 140)
+  ESPN BPI Predictor: NOP 59% | SAC 41%
+  Current-Season H2H: [('2026-10-29', 'SAC', 120, '@', 'NOP', 132), ('2026-11-30', 'NOP', 113, '@', 'SAC', 105)]
+  [AWAY: NOP] W-L: 7-18 (L5: 1-4, H: 4-10 [114.9/118.9], A: 3-8 [113.9/123.1])
+    Ratings: ORtg=112.3 DRtg=118.5 NRtg=-6.2 Pace=99.8 SRS=-6.15
+    Defense: OppPTS=120.8 (L5=117.4) OppAST=27.5 OppREB=46.0 DRB%=71.5 OppMissedFG=46.4 RimFG%=.736
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=True 3in4=False 4in6=False | Prev=2026-12-10 (@ BKN in Brooklyn, L 116-121) | Next=2026-12-14 (@ LAL in Los Angeles)
+    Injuries: {'Malik Dia': ['Out', 'G League - Two-Way'], 'AJ Johnson': ['Out', 'G League - On Assignment'], 'Bennedict Mathurin': ['Questionable', 'Left Plantar Fasciitis'], 'Karlo Matkovic': ['Questionable', 'Left Achilles Tendinitis'], 'Jaron Pierre Jr.': ['Out', 'G League - Two-Way'], 'Julian Reese': ['Out', 'G League - Two-Way']}
+  [HOME: SAC] W-L: 3-20 (L5: 1-4, H: 2-12 [106.1/117.1], A: 1-8 [106.2/120.6])
+    Ratings: ORtg=107.4 DRtg=119.8 NRtg=-12.4 Pace=98.9 SRS=-9.04
+    Defense: OppPTS=118.4 (L5=113.2) OppAST=26.7 OppREB=44.4 DRB%=72.3 OppMissedFG=44.8 RimFG%=.765
+    Schedule: RestDays=2 B2B_2nd=False FrontB2B_Tmrw=False 3in4=False 4in6=False | Prev=2026-12-10 (vs MIN in Sacramento, W 109-106) | Next=2026-12-16 (@ OKC in Oklahoma City)
+    Injuries: {'Jonathan Mogbo': ['Out', 'G League - Two-Way'], 'Keegan Murray': ['Questionable', 'Left Ankle Injury Management'], 'Sean Pedulla': ['Out', 'G League - Two-Way'], 'Ben Simmons': ['Out', 'Right Achilles Tendon Repair / Surgery']}
+
+
+=== PART B: ALL 30 TEAMS KEY PLAYER DATABASE ===
+
+TEAM ATL (15-9, GP=24)  | SmallOutliers=[]
+  [Scorers] Nickeil Alexander-Walker (G) | 10/24G (10S) | MIN=31.5 | L10: 19.3p/3.0a/3.2r | L5: 18.2p/2.8a/3.2r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(ATL,78G): 20.8p/3.7a/3.4r | Status: Available
+  [Scorers] Jalen Johnson (F) | 10/24G (10S) | MIN=31.6 | L10: 19.9p/5.0a/8.7r | L5: 19.0p/4.6a/6.8r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(ATL,72G): 22.5p/7.9a/10.3r | Status: Out (Left Ankle)
+  [Scorers] CJ McCollum (G) | 10/24G (5S) | MIN=26.2 | L10: 13.4p/4.6a/3.7r | L5: 14.8p/3.6a/3.2r | Floor80%(PTS)=Below base thresh | Prior(2TM,76G): 18.7p/3.9a/3.3r | Status: Out (Left Calf)
+  [Assists] Jalen Johnson (F) | 10/24G (10S) | MIN=31.6 | L10: 19.9p/5.0a/8.7r | L5: 19.0p/4.6a/6.8r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(ATL,72G): 22.5p/7.9a/10.3r | Status: Out (Left Ankle)
+  [Assists] Dyson Daniels (G) | 10/24G (10S) | MIN=34.9 | L10: 9.4p/5.4a/8.7r | L5: 9.2p/4.2a/8.0r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(ATL,76G): 11.9p/5.9a/6.8r | Status: Available
+  [Rebounds] Jalen Johnson (F) | 10/24G (10S) | MIN=31.6 | L10: 19.9p/5.0a/8.7r | L5: 19.0p/4.6a/6.8r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(ATL,72G): 22.5p/7.9a/10.3r | Status: Out (Left Ankle)
+  [Rebounds] Onyeka Okongwu (F) | 10/24G (10S) | MIN=31.4 | L10: 14.2p/2.8a/7.8r | L5: 15.4p/3.2a/7.2r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(ATL,74G): 15.2p/3.1a/7.6r | Status: Available
+TEAM BKN (8-15, GP=23) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Julius Randle (F) | 10/23G (10S) | MIN=35.1 | L10: 24.4p/4.4a/5.7r | L5: 24.4p/4.4a/6.0r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(MIN,79G): 21.1p/5.0a/6.7r | Status: Available
+  [Scorers] Michael Porter Jr. (F) | 10/23G (10S) | MIN=34.7 | L10: 18.5p/2.5a/6.6r | L5: 24.8p/2.6a/8.0r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(BRK,52G): 24.2p/3.0a/7.1r | Status: Available
+  [Scorers] Mikel Brown Jr. (G) | 10/23G (8S) | MIN=27.7 | L10: 16.0p/3.7a/2.1r | L5: 16.6p/4.4a/2.0r | Floor80%(PTS)=Below base thresh | Prior: Rookie/DNP | Status: Available
+  [Assists] Julius Randle (F) | 10/23G (10S) | MIN=35.1 | L10: 24.4p/4.4a/5.7r | L5: 24.4p/4.4a/6.0r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(MIN,79G): 21.1p/5.0a/6.7r | Status: Available
+  [Assists] Day'Ron Sharpe (C) | 10/23G (10S) | MIN=27.2 | L10: 9.5p/3.8a/8.2r | L5: 9.6p/4.2a/8.6r | Floor80%(AST)=Below base thresh | Prior(BRK,62G): 8.7p/2.3a/6.7r | Status: Available
+  [Rebounds] Day'Ron Sharpe (C) | 10/23G (10S) | MIN=27.2 | L10: 9.5p/3.8a/8.2r | L5: 9.6p/4.2a/8.6r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(BRK,62G): 8.7p/2.3a/6.7r | Status: Available
+  [Rebounds] Michael Porter Jr. (F) | 10/23G (10S) | MIN=34.7 | L10: 18.5p/2.5a/6.6r | L5: 24.8p/2.6a/8.0r | Floor80%(REB)=Below base thresh | Prior(BRK,52G): 24.2p/3.0a/7.1r | Status: Available
+TEAM BOS (17-8, GP=25) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Jayson Tatum (F) | 10/25G (10S) | MIN=36.7 | L10: 24.8p/6.2a/9.2r | L5: 22.6p/6.6a/10.4r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(BOS,16G): 21.8p/5.3a/10.0r | Status: Available
+  [Scorers] Paul George (F) | 10/25G (10S) | MIN=32.2 | L10: 16.7p/3.9a/5.2r | L5: 16.0p/4.0a/5.0r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(PHI,37G): 17.3p/3.6a/5.3r | Status: Questionable (Rest)
+  [Scorers] Payton Pritchard (G) | 10/25G (1S) | MIN=29.8 | L10: 13.0p/4.6a/2.4r | L5: 16.6p/3.8a/1.6r | Floor80%(PTS)=Below base thresh | Prior(BOS,79G): 17.0p/5.2a/3.9r | Status: Available
+  [Assists] Jayson Tatum (F) | 10/25G (10S) | MIN=36.7 | L10: 24.8p/6.2a/9.2r | L5: 22.6p/6.6a/10.4r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(BOS,16G): 21.8p/5.3a/10.0r | Status: Available
+  [Assists] Derrick White (G) | 10/25G (10S) | MIN=31.3 | L10: 13.6p/5.0a/3.5r | L5: 15.4p/5.4a/2.8r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(BOS,77G): 16.5p/5.4a/4.4r | Status: Available
+  [Rebounds] Jayson Tatum (F) | 10/25G (10S) | MIN=36.7 | L10: 24.8p/6.2a/9.2r | L5: 22.6p/6.6a/10.4r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(BOS,16G): 21.8p/5.3a/10.0r | Status: Available
+  [Rebounds] Neemias Queta (C) | 10/25G (10S) | MIN=25.2 | L10: 11.4p/2.0a/7.6r | L5: 9.8p/2.0a/5.2r | Floor80%(REB)=5+: 9/10 (90.0%) | Prior(BOS,76G): 10.2p/1.7a/8.4r | Status: Questionable (Rest)
+TEAM CHA (6-17, GP=23)  | SmallOutliers=[]
+  [Scorers] Brandon Miller (F) | 10/23G (10S) | MIN=33.1 | L10: 19.6p/3.1a/4.1r | L5: 18.0p/3.0a/4.8r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(CHO,65G): 20.2p/3.3a/4.9r | Status: Available
+  [Scorers] Naz Reid (C) | 10/23G (10S) | MIN=36.1 | L10: 18.3p/2.3a/8.8r | L5: 15.8p/1.8a/9.8r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(MIN,77G): 13.6p/2.2a/6.2r | Status: Available
+  [Scorers] Coby White (G) | 10/23G (10S) | MIN=29.4 | L10: 21.3p/5.1a/3.2r | L5: 22.8p/5.2a/2.8r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(2TM,50G): 17.4p/4.0a/3.4r | Status: Available
+  [Assists] Coby White (G) | 10/23G (10S) | MIN=29.4 | L10: 21.3p/5.1a/3.2r | L5: 22.8p/5.2a/2.8r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(2TM,50G): 17.4p/4.0a/3.4r | Status: Available
+  [Assists] Dennis Schroder (G) | 10/23G (5S) | MIN=26.7 | L10: 9.0p/4.0a/2.7r | L5: 6.2p/2.0a/2.0r | Floor80%(AST)=Below base thresh | Prior(2TM,70G): 10.8p/4.9a/2.7r | Status: Available
+  [Rebounds] Moussa Diabate (F) | 10/23G (10S) | MIN=32.5 | L10: 12.4p/2.6a/11.3r | L5: 12.4p/3.0a/9.2r | Floor80%(REB)=8+: 9/10 (90.0%) | Prior(CHO,73G): 7.9p/1.9a/8.7r | Status: Available
+  [Rebounds] Naz Reid (C) | 10/23G (10S) | MIN=36.1 | L10: 18.3p/2.3a/8.8r | L5: 15.8p/1.8a/9.8r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(MIN,77G): 13.6p/2.2a/6.2r | Status: Available
+TEAM CHI (9-14, GP=23) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Norman Powell (G) | 10/23G (10S) | MIN=29.8 | L10: 20.7p/2.6a/2.6r | L5: 19.6p/3.6a/2.6r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(MIA,58G): 21.7p/2.5a/3.5r | Status: Out (Right Hamstring Injury Management)
+  [Scorers] Caleb Wilson (F) | 10/23G (10S) | MIN=30.7 | L10: 18.9p/1.9a/6.2r | L5: 17.0p/1.6a/5.4r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior: Rookie/DNP | Status: Out (Right Metacarpal Fracture)
+  [Scorers] Matas Buzelis (F) | 10/23G (10S) | MIN=29.8 | L10: 17.6p/2.2a/4.8r | L5: 16.4p/2.8a/4.4r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(CHI,77G): 16.3p/2.1a/5.8r | Status: Available
+  [Assists] Josh Giddey (G) | 10/23G (10S) | MIN=28.7 | L10: 10.7p/9.0a/7.8r | L5: 10.4p/7.8a/6.4r | Floor80%(AST)=5+: 9/10 (90.0%) | Prior(CHI,54G): 17.0p/9.1a/8.3r | Status: Available
+  [Assists] Tre Jones (G) | 10/23G (2S) | MIN=21.9 | L10: 13.2p/5.7a/3.0r | L5: 15.0p/4.6a/3.4r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(CHI,65G): 14.1p/5.4a/3.1r | Status: Available
+  [Rebounds] Jalen Smith (F) | 10/23G (10S) | MIN=26.9 | L10: 14.7p/2.7a/7.6r | L5: 12.8p/2.6a/7.4r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(CHI,53G): 10.2p/1.2a/6.7r | Status: Available
+  [Rebounds] Josh Giddey (G) | 10/23G (10S) | MIN=28.7 | L10: 10.7p/9.0a/7.8r | L5: 10.4p/7.8a/6.4r | Floor80%(REB)=Below base thresh | Prior(CHI,54G): 17.0p/9.1a/8.3r | Status: Available
+TEAM CLE (10-15, GP=25)  | SmallOutliers=[]
+  [Scorers] Donovan Mitchell (G) | 10/25G (10S) | MIN=34.5 | L10: 27.7p/4.6a/3.9r | L5: 27.6p/4.4a/4.2r | Floor80%(PTS)=20+: 10/10 (100.0%) | Prior(CLE,70G): 27.9p/5.7a/4.5r | Status: Available
+  [Scorers] James Harden (G) | 10/25G (10S) | MIN=34.7 | L10: 21.0p/7.1a/4.5r | L5: 17.4p/7.2a/4.4r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(2TM,70G): 23.6p/8.0a/4.8r | Status: Available
+  [Scorers] Evan Mobley (C) | 10/25G (10S) | MIN=30.7 | L10: 15.0p/3.7a/6.4r | L5: 11.6p/3.2a/6.4r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(CLE,65G): 18.2p/3.6a/9.0r | Status: Available
+  [Assists] James Harden (G) | 10/25G (10S) | MIN=34.7 | L10: 21.0p/7.1a/4.5r | L5: 17.4p/7.2a/4.4r | Floor80%(AST)=5+: 9/10 (90.0%) | Prior(2TM,70G): 23.6p/8.0a/4.8r | Status: Available
+  [Assists] Donovan Mitchell (G) | 10/25G (10S) | MIN=34.5 | L10: 27.7p/4.6a/3.9r | L5: 27.6p/4.4a/4.2r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(CLE,70G): 27.9p/5.7a/4.5r | Status: Available
+  [Rebounds] Jarrett Allen (C) | 10/25G (10S) | MIN=29.9 | L10: 12.8p/2.0a/7.7r | L5: 11.2p/1.8a/8.0r | Floor80%(REB)=Below base thresh | Prior(CLE,56G): 15.4p/1.8a/8.5r | Status: Available
+  [Rebounds] Evan Mobley (C) | 10/25G (10S) | MIN=30.7 | L10: 15.0p/3.7a/6.4r | L5: 11.6p/3.2a/6.4r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(CLE,65G): 18.2p/3.6a/9.0r | Status: Available
+TEAM DAL (13-10, GP=23)  | SmallOutliers=[]
+  [Scorers] Cooper Flagg (F) | 10/23G (10S) | MIN=35.0 | L10: 26.6p/7.8a/6.0r | L5: 28.4p/8.2a/7.4r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(DAL,70G): 21.0p/4.5a/6.7r | Status: Available
+  [Scorers] Kyrie Irving (G) | 10/23G (10S) | MIN=32.0 | L10: 17.7p/5.6a/4.2r | L5: 15.0p/6.0a/4.0r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Day-To-Day (Left Thumb)
+  [Scorers] P.J. Washington (F) | 10/23G (8S) | MIN=27.4 | L10: 13.3p/1.2a/5.6r | L5: 14.0p/1.0a/6.8r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(DAL,56G): 14.2p/1.8a/7.0r | Status: Available
+  [Assists] Cooper Flagg (F) | 10/23G (10S) | MIN=35.0 | L10: 26.6p/7.8a/6.0r | L5: 28.4p/8.2a/7.4r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(DAL,70G): 21.0p/4.5a/6.7r | Status: Available
+  [Assists] Kyrie Irving (G) | 10/23G (10S) | MIN=32.0 | L10: 17.7p/5.6a/4.2r | L5: 15.0p/6.0a/4.0r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior: Rookie/DNP | Status: Day-To-Day (Left Thumb)
+  [Rebounds] P.J. Washington (F) | 10/23G (8S) | MIN=27.4 | L10: 13.3p/1.2a/5.6r | L5: 14.0p/1.0a/6.8r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(DAL,56G): 14.2p/1.8a/7.0r | Status: Available
+  [Rebounds] Cooper Flagg (F) | 10/23G (10S) | MIN=35.0 | L10: 26.6p/7.8a/6.0r | L5: 28.4p/8.2a/7.4r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(DAL,70G): 21.0p/4.5a/6.7r | Status: Available
+TEAM DEN (13-10, GP=23)  | SmallOutliers=[]
+  [Scorers] Jamal Murray (G) | 10/23G (10S) | MIN=36.0 | L10: 25.6p/4.4a/3.7r | L5: 24.0p/4.8a/3.2r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(DEN,75G): 25.4p/7.1a/4.4r | Status: Available
+  [Scorers] Nikola Jokic (C) | 10/23G (10S) | MIN=36.0 | L10: 23.5p/8.9a/10.6r | L5: 22.6p/8.6a/10.6r | Floor80%(PTS)=15+: 10/10 (100.0%) | Prior(DEN,65G): 27.7p/10.7a/12.9r | Status: Available
+  [Scorers] Christian Braun (G) | 10/23G (10S) | MIN=32.3 | L10: 14.4p/3.0a/4.6r | L5: 10.8p/2.8a/3.6r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(DEN,44G): 12.0p/2.7a/4.8r | Status: Available
+  [Assists] Nikola Jokic (C) | 10/23G (10S) | MIN=36.0 | L10: 23.5p/8.9a/10.6r | L5: 22.6p/8.6a/10.6r | Floor80%(AST)=5+: 9/10 (90.0%) | Prior(DEN,65G): 27.7p/10.7a/12.9r | Status: Available
+  [Assists] Jamal Murray (G) | 10/23G (10S) | MIN=36.0 | L10: 25.6p/4.4a/3.7r | L5: 24.0p/4.8a/3.2r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(DEN,75G): 25.4p/7.1a/4.4r | Status: Available
+  [Rebounds] Nikola Jokic (C) | 10/23G (10S) | MIN=36.0 | L10: 23.5p/8.9a/10.6r | L5: 22.6p/8.6a/10.6r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(DEN,65G): 27.7p/10.7a/12.9r | Status: Available
+  [Rebounds] Aaron Gordon (F) | 10/23G (10S) | MIN=27.4 | L10: 9.0p/3.0a/4.9r | L5: 6.4p/2.8a/4.2r | Floor80%(REB)=Below base thresh | Prior(DEN,36G): 16.2p/2.7a/5.8r | Status: Available
+TEAM DET (15-8, GP=23) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Cade Cunningham (G) | 10/23G (10S) | MIN=35.1 | L10: 25.0p/8.6a/4.8r | L5: 28.0p/9.8a/4.8r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(DET,64G): 23.9p/9.9a/5.5r | Status: Out (Right Knee Tendinopathy)
+  [Scorers] Duncan Robinson (F) | 10/23G (10S) | MIN=29.6 | L10: 15.1p/2.0a/1.6r | L5: 10.6p/1.8a/1.4r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(DET,77G): 12.2p/2.1a/2.7r | Status: Available
+  [Scorers] Isaiah Joe (G) | 10/23G (5S) | MIN=28.0 | L10: 17.1p/3.1a/2.6r | L5: 17.8p/4.6a/3.2r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(OKC,71G): 11.1p/1.3a/2.5r | Status: Available
+  [Assists] Cade Cunningham (G) | 10/23G (10S) | MIN=35.1 | L10: 25.0p/8.6a/4.8r | L5: 28.0p/9.8a/4.8r | Floor80%(AST)=7+: 8/10 (80.0%) | Prior(DET,64G): 23.9p/9.9a/5.5r | Status: Out (Right Knee Tendinopathy)
+  [Assists] Ausar Thompson (G) | 10/23G (10S) | MIN=32.4 | L10: 12.1p/5.9a/7.9r | L5: 12.4p/7.2a/7.6r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(DET,73G): 9.9p/3.1a/5.7r | Status: Available
+  [Rebounds] Ausar Thompson (G) | 10/23G (10S) | MIN=32.4 | L10: 12.1p/5.9a/7.9r | L5: 12.4p/7.2a/7.6r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(DET,73G): 9.9p/3.1a/5.7r | Status: Available
+  [Rebounds] Paul Reed (F) | 10/23G (0S) | MIN=23.2 | L10: 11.0p/2.0a/5.9r | L5: 10.0p/1.6a/5.0r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(DET,65G): 7.8p/1.2a/4.5r | Status: Out (Right Ankle Sprain)
+TEAM GSW (14-10, GP=24)  | SmallOutliers=[]
+  [Scorers] Stephen Curry (G) | 10/24G (10S) | MIN=27.5 | L10: 30.1p/4.2a/3.7r | L5: 24.4p/2.6a/2.4r | Floor80%(PTS)=20+: 9/10 (90.0%) | Prior(GSW,43G): 26.6p/4.7a/3.6r | Status: Available
+  [Scorers] Yaxel Lendeborg (F) | 10/24G (10S) | MIN=32.5 | L10: 17.7p/4.8a/7.7r | L5: 21.6p/6.0a/8.2r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior: Rookie/DNP | Status: Available
+  [Scorers] Brandin Podziemski (G) | 10/24G (10S) | MIN=34.3 | L10: 17.6p/3.9a/4.6r | L5: 20.8p/4.2a/5.4r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(GSW,82G): 13.8p/3.7a/5.1r | Status: Available
+  [Assists] Draymond Green (F) | 10/24G (10S) | MIN=24.7 | L10: 5.2p/4.5a/4.7r | L5: 5.4p/5.0a/4.8r | Floor80%(AST)=Below base thresh | Prior(GSW,68G): 8.4p/5.5a/5.5r | Status: Out (Right Shoulder)
+  [Assists] Yaxel Lendeborg (F) | 10/24G (10S) | MIN=32.5 | L10: 17.7p/4.8a/7.7r | L5: 21.6p/6.0a/8.2r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Available
+  [Rebounds] Yaxel Lendeborg (F) | 10/24G (10S) | MIN=32.5 | L10: 17.7p/4.8a/7.7r | L5: 21.6p/6.0a/8.2r | Floor80%(REB)=7+: 9/10 (90.0%) | Prior: Rookie/DNP | Status: Available
+  [Rebounds] Charles Bassey (C) | 10/24G (9S) | MIN=22.6 | L10: 12.5p/1.4a/8.7r | L5: 12.8p/1.4a/9.0r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(4TM,13G): 5.8p/0.5a/4.4r | Status: Available
+TEAM HOU (19-5, GP=24) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Alperen Sengun (C) | 10/24G (10S) | MIN=31.9 | L10: 22.4p/7.0a/8.6r | L5: 24.6p/7.8a/8.4r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(HOU,72G): 20.4p/6.2a/8.9r | Status: Available
+  [Scorers] Kevin Durant (F) | 10/24G (10S) | MIN=32.2 | L10: 21.3p/4.0a/4.3r | L5: 20.4p/4.8a/3.2r | Floor80%(PTS)=15+: 10/10 (100.0%) | Prior(HOU,78G): 26.0p/4.8a/5.5r | Status: Available
+  [Scorers] Amen Thompson (G) | 10/24G (10S) | MIN=30.9 | L10: 18.4p/3.2a/6.4r | L5: 16.6p/2.6a/5.6r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(HOU,79G): 18.3p/5.3a/7.8r | Status: Available
+  [Assists] Alperen Sengun (C) | 10/24G (10S) | MIN=31.9 | L10: 22.4p/7.0a/8.6r | L5: 24.6p/7.8a/8.4r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(HOU,72G): 20.4p/6.2a/8.9r | Status: Available
+  [Assists] Fred VanVleet (G) | 10/24G (10S) | MIN=29.3 | L10: 12.3p/6.1a/2.4r | L5: 10.4p/6.6a/2.4r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior: Rookie/DNP | Status: Available
+  [Rebounds] Alperen Sengun (C) | 10/24G (10S) | MIN=31.9 | L10: 22.4p/7.0a/8.6r | L5: 24.6p/7.8a/8.4r | Floor80%(REB)=7+: 9/10 (90.0%) | Prior(HOU,72G): 20.4p/6.2a/8.9r | Status: Available
+  [Rebounds] Amen Thompson (G) | 10/24G (10S) | MIN=30.9 | L10: 18.4p/3.2a/6.4r | L5: 16.6p/2.6a/5.6r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(HOU,79G): 18.3p/5.3a/7.8r | Status: Available
+TEAM IND (9-15, GP=24) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Pascal Siakam (F) | 10/24G (10S) | MIN=30.5 | L10: 21.9p/3.0a/4.9r | L5: 23.6p/3.4a/4.4r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(IND,62G): 24.0p/3.8a/6.6r | Status: Available
+  [Scorers] Tyrese Haliburton (G) | 7/24G (7S) | MIN=27.9 | L10: 20.9p/8.0a/3.6r | L5: 21.0p/7.4a/3.4r | Floor80%(PTS)=10+: 7/7 (100.0%) | Prior: Rookie/DNP | Status: Questionable (Right Calf Tightness / Soreness)
+  [Scorers] Andrew Nembhard (G) | 10/24G (10S) | MIN=31.1 | L10: 10.2p/6.7a/2.6r | L5: 6.6p/7.2a/2.2r | Floor80%(PTS)=Below base thresh | Prior(IND,57G): 16.9p/7.7a/2.8r | Status: Available
+  [Assists] Tyrese Haliburton (G) | 7/24G (7S) | MIN=27.9 | L10: 20.9p/8.0a/3.6r | L5: 21.0p/7.4a/3.4r | Floor80%(AST)=5+: 6/7 (85.7%) | Prior: Rookie/DNP | Status: Questionable (Right Calf Tightness / Soreness)
+  [Assists] Andrew Nembhard (G) | 10/24G (10S) | MIN=31.1 | L10: 10.2p/6.7a/2.6r | L5: 6.6p/7.2a/2.2r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(IND,57G): 16.9p/7.7a/2.8r | Status: Available
+  [Rebounds] Ivica Zubac (C) | 10/24G (10S) | MIN=27.1 | L10: 11.5p/2.2a/11.4r | L5: 12.2p/2.4a/11.2r | Floor80%(REB)=10+: 8/10 (80.0%) | Prior(2TM,48G): 14.1p/2.2a/10.6r | Status: Available
+  [Rebounds] Pascal Siakam (F) | 10/24G (10S) | MIN=30.5 | L10: 21.9p/3.0a/4.9r | L5: 23.6p/3.4a/4.4r | Floor80%(REB)=Below base thresh | Prior(IND,62G): 24.0p/3.8a/6.6r | Status: Available
+TEAM LAC (5-18, GP=23) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Darius Garland (G) | 10/23G (10S) | MIN=31.5 | L10: 18.0p/6.5a/1.6r | L5: 16.8p/7.4a/1.6r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(2TM,45G): 18.8p/6.7a/2.4r | Status: Available
+  [Scorers] Brandon Ingram (F) | 7/23G (7S) | MIN=31.6 | L10: 18.3p/5.1a/5.4r | L5: 18.8p/5.6a/5.2r | Floor80%(PTS)=15+: 6/7 (85.7%) | Prior(TOR,77G): 21.5p/3.7a/5.6r | Status: Available
+  [Scorers] Rui Hachimura (F) | 10/23G (10S) | MIN=31.1 | L10: 16.2p/1.9a/6.4r | L5: 14.6p/1.4a/5.8r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(LAL,68G): 11.5p/0.8a/3.3r | Status: Available
+  [Assists] Darius Garland (G) | 10/23G (10S) | MIN=31.5 | L10: 18.0p/6.5a/1.6r | L5: 16.8p/7.4a/1.6r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(2TM,45G): 18.8p/6.7a/2.4r | Status: Available
+  [Assists] Brandon Ingram (F) | 7/23G (7S) | MIN=31.6 | L10: 18.3p/5.1a/5.4r | L5: 18.8p/5.6a/5.2r | Floor80%(AST)=3+: 7/7 (100.0%) | Prior(TOR,77G): 21.5p/3.7a/5.6r | Status: Available
+  [Rebounds] Rui Hachimura (F) | 10/23G (10S) | MIN=31.1 | L10: 16.2p/1.9a/6.4r | L5: 14.6p/1.4a/5.8r | Floor80%(REB)=Below base thresh | Prior(LAL,68G): 11.5p/0.8a/3.3r | Status: Available
+  [Rebounds] Brandon Ingram (F) | 7/23G (7S) | MIN=31.6 | L10: 18.3p/5.1a/5.4r | L5: 18.8p/5.6a/5.2r | Floor80%(REB)=Below base thresh | Prior(TOR,77G): 21.5p/3.7a/5.6r | Status: Available
+TEAM LAL (18-6, GP=24)  | SmallOutliers=[]
+  [Scorers] Luka Doncic (G) | 10/24G (10S) | MIN=37.1 | L10: 32.8p/8.1a/5.9r | L5: 33.4p/8.4a/7.2r | Floor80%(PTS)=25+: 10/10 (100.0%) | Prior(LAL,64G): 33.5p/8.3a/7.7r | Status: Day-To-Day (Right Calf)
+  [Scorers] Austin Reaves (G) | 10/24G (10S) | MIN=36.2 | L10: 25.2p/4.3a/4.2r | L5: 24.8p/5.4a/4.0r | Floor80%(PTS)=15+: 10/10 (100.0%) | Prior(LAL,51G): 23.3p/5.5a/4.7r | Status: Available
+  [Scorers] Walker Kessler (C) | 10/24G (10S) | MIN=33.1 | L10: 10.9p/2.3a/11.6r | L5: 10.0p/2.6a/12.2r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(UTA,5G): 14.4p/3.0a/10.8r | Status: Available
+  [Assists] Luka Doncic (G) | 10/24G (10S) | MIN=37.1 | L10: 32.8p/8.1a/5.9r | L5: 33.4p/8.4a/7.2r | Floor80%(AST)=7+: 9/10 (90.0%) | Prior(LAL,64G): 33.5p/8.3a/7.7r | Status: Day-To-Day (Right Calf)
+  [Assists] Austin Reaves (G) | 10/24G (10S) | MIN=36.2 | L10: 25.2p/4.3a/4.2r | L5: 24.8p/5.4a/4.0r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(LAL,51G): 23.3p/5.5a/4.7r | Status: Available
+  [Rebounds] Walker Kessler (C) | 10/24G (10S) | MIN=33.1 | L10: 10.9p/2.3a/11.6r | L5: 10.0p/2.6a/12.2r | Floor80%(REB)=10+: 9/10 (90.0%) | Prior(UTA,5G): 14.4p/3.0a/10.8r | Status: Available
+  [Rebounds] Luka Doncic (G) | 10/24G (10S) | MIN=37.1 | L10: 32.8p/8.1a/5.9r | L5: 33.4p/8.4a/7.2r | Floor80%(REB)=Below base thresh | Prior(LAL,64G): 33.5p/8.3a/7.7r | Status: Day-To-Day (Right Calf)
+TEAM MEM (17-9, GP=26)  | SmallOutliers=[]
+  [Scorers] Ty Jerome (G) | 10/26G (10S) | MIN=27.8 | L10: 17.6p/4.8a/3.2r | L5: 14.6p/3.6a/3.0r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(MEM,15G): 19.7p/5.7a/2.8r | Status: Out (Right Hamstring)
+  [Scorers] Cameron Boozer (F) | 10/26G (10S) | MIN=30.6 | L10: 16.1p/5.1a/8.4r | L5: 18.0p/5.0a/7.8r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior: Rookie/DNP | Status: Out (Right Ankle)
+  [Scorers] Cedric Coward (F) | 10/26G (10S) | MIN=29.8 | L10: 17.8p/3.3a/8.2r | L5: 17.4p/4.0a/8.0r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(MEM,62G): 13.6p/2.8a/5.9r | Status: Available
+  [Assists] Cam Spencer (G) | 10/26G (2S) | MIN=28.2 | L10: 16.6p/5.7a/3.7r | L5: 19.0p/6.6a/4.2r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(MEM,72G): 11.1p/5.6a/2.5r | Status: Available
+  [Assists] Cameron Boozer (F) | 10/26G (10S) | MIN=30.6 | L10: 16.1p/5.1a/8.4r | L5: 18.0p/5.0a/7.8r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior: Rookie/DNP | Status: Out (Right Ankle)
+  [Rebounds] Cameron Boozer (F) | 10/26G (10S) | MIN=30.6 | L10: 16.1p/5.1a/8.4r | L5: 18.0p/5.0a/7.8r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Out (Right Ankle)
+  [Rebounds] Cedric Coward (F) | 10/26G (10S) | MIN=29.8 | L10: 17.8p/3.3a/8.2r | L5: 17.4p/4.0a/8.0r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(MEM,62G): 13.6p/2.8a/5.9r | Status: Available
+TEAM MIA (16-8, GP=24)  | SmallOutliers=[]
+  [Scorers] Giannis Antetokounmpo (F) | 10/24G (9S) | MIN=31.8 | L10: 27.1p/5.6a/12.9r | L5: 27.2p/5.2a/10.2r | Floor80%(PTS)=20+: 10/10 (100.0%) | Prior(MIL,36G): 27.6p/5.4a/9.8r | Status: Available
+  [Scorers] Bam Adebayo (C) | 10/24G (10S) | MIN=33.6 | L10: 19.3p/4.3a/9.5r | L5: 16.4p/4.6a/9.8r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(MIA,73G): 20.1p/3.2a/10.0r | Status: Available
+  [Scorers] Davion Mitchell (G) | 10/24G (10S) | MIN=35.3 | L10: 14.9p/7.8a/2.2r | L5: 13.0p/8.2a/2.0r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(MIA,70G): 9.3p/6.5a/2.7r | Status: Available
+  [Assists] Davion Mitchell (G) | 10/24G (10S) | MIN=35.3 | L10: 14.9p/7.8a/2.2r | L5: 13.0p/8.2a/2.0r | Floor80%(AST)=5+: 9/10 (90.0%) | Prior(MIA,70G): 9.3p/6.5a/2.7r | Status: Available
+  [Assists] Giannis Antetokounmpo (F) | 10/24G (9S) | MIN=31.8 | L10: 27.1p/5.6a/12.9r | L5: 27.2p/5.2a/10.2r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(MIL,36G): 27.6p/5.4a/9.8r | Status: Available
+  [Rebounds] Giannis Antetokounmpo (F) | 10/24G (9S) | MIN=31.8 | L10: 27.1p/5.6a/12.9r | L5: 27.2p/5.2a/10.2r | Floor80%(REB)=8+: 9/10 (90.0%) | Prior(MIL,36G): 27.6p/5.4a/9.8r | Status: Available
+  [Rebounds] Bam Adebayo (C) | 10/24G (10S) | MIN=33.6 | L10: 19.3p/4.3a/9.5r | L5: 16.4p/4.6a/9.8r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(MIA,73G): 20.1p/3.2a/10.0r | Status: Available
+TEAM MIL (5-21, GP=26)  | SmallOutliers=[]
+  [Scorers] Tyler Herro (G) | 10/26G (10S) | MIN=34.7 | L10: 24.9p/5.4a/4.5r | L5: 20.0p/5.4a/3.8r | Floor80%(PTS)=15+: 10/10 (100.0%) | Prior(MIA,33G): 20.5p/4.1a/4.8r | Status: Available
+  [Scorers] Jaime Jaquez Jr. (F) | 10/26G (8S) | MIN=27.4 | L10: 13.3p/3.1a/4.1r | L5: 16.2p/3.4a/5.8r | Floor80%(PTS)=Below base thresh | Prior(MIA,75G): 15.4p/4.7a/5.0r | Status: Available
+  [Scorers] Kyle Kuzma (F) | 10/26G (10S) | MIN=27.6 | L10: 14.9p/2.0a/4.6r | L5: 13.2p/2.2a/4.4r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(MIL,69G): 13.0p/2.7a/4.5r | Status: Out (Not Specified Groin)
+  [Assists] Tyler Herro (G) | 10/26G (10S) | MIN=34.7 | L10: 24.9p/5.4a/4.5r | L5: 20.0p/5.4a/3.8r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(MIA,33G): 20.5p/4.1a/4.8r | Status: Available
+  [Assists] Ryan Rollins (G) | 10/26G (10S) | MIN=27.0 | L10: 11.1p/4.2a/3.3r | L5: 11.0p/4.6a/3.0r | Floor80%(AST)=Below base thresh | Prior(MIL,74G): 17.3p/5.6a/4.6r | Status: Available
+  [Rebounds] Kel'el Ware (C) | 10/26G (5S) | MIN=26.4 | L10: 13.3p/1.7a/9.7r | L5: 13.6p/1.8a/10.4r | Floor80%(REB)=8+: 8/10 (80.0%) | Prior(MIA,77G): 11.1p/0.7a/9.0r | Status: Available
+  [Rebounds] Myles Turner (C) | 10/26G (10S) | MIN=25.0 | L10: 8.2p/2.7a/7.0r | L5: 10.0p/2.0a/7.6r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(MIL,71G): 11.9p/1.5a/5.3r | Status: Out (Right Knee)
+TEAM MIN (19-7, GP=26)  | SmallOutliers=[]
+  [Scorers] Anthony Edwards (G) | 4/26G (4S) | MIN=33.8 | L10: 33.2p/3.5a/4.8r | L5: 33.2p/3.5a/4.8r | Floor80%(PTS)=15+: 4/4 (100.0%) | Prior(MIN,61G): 28.8p/3.7a/5.0r | Status: Out (Right Knee)
+  [Scorers] Ayo Dosunmu (G) | 10/26G (10S) | MIN=34.5 | L10: 18.9p/4.0a/3.3r | L5: 14.0p/3.0a/3.0r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(2TM,69G): 14.8p/3.6a/3.4r | Status: Available
+  [Scorers] LaMelo Ball (G) | 10/26G (10S) | MIN=30.1 | L10: 17.4p/5.6a/5.2r | L5: 16.2p/5.6a/6.2r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(CHO,72G): 20.1p/7.1a/4.8r | Status: Out (Left Ankle)
+  [Assists] LaMelo Ball (G) | 10/26G (10S) | MIN=30.1 | L10: 17.4p/5.6a/5.2r | L5: 16.2p/5.6a/6.2r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(CHO,72G): 20.1p/7.1a/4.8r | Status: Out (Left Ankle)
+  [Assists] Jaden McDaniels (F) | 10/26G (10S) | MIN=34.0 | L10: 17.3p/4.0a/6.8r | L5: 10.4p/4.4a/6.2r | Floor80%(AST)=Below base thresh | Prior(MIN,73G): 14.8p/2.7a/4.2r | Status: Available
+  [Rebounds] Rudy Gobert (C) | 10/26G (10S) | MIN=31.9 | L10: 10.5p/2.5a/8.8r | L5: 12.0p/2.8a/10.4r | Floor80%(REB)=7+: 8/10 (80.0%) | Prior(MIN,76G): 10.9p/1.7a/11.5r | Status: Available
+  [Rebounds] Jaden McDaniels (F) | 10/26G (10S) | MIN=34.0 | L10: 17.3p/4.0a/6.8r | L5: 10.4p/4.4a/6.2r | Floor80%(REB)=Below base thresh | Prior(MIN,73G): 14.8p/2.7a/4.2r | Status: Available
+TEAM NOP (7-18, GP=25) [PLAYING TODAY] | SmallOutliers=[('Jalen Green', 2, 15.5, 'Available')]
+  [Scorers] Zion Williamson (F) | 10/25G (10S) | MIN=34.0 | L10: 24.8p/3.6a/6.7r | L5: 27.4p/4.8a/7.6r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(NOP,62G): 21.0p/3.2a/5.7r | Status: Available
+  [Scorers] Trey Murphy III (F) | 10/25G (9S) | MIN=33.6 | L10: 19.0p/2.6a/4.9r | L5: 22.0p/2.0a/4.0r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(NOP,66G): 21.5p/3.8a/5.7r | Status: Available
+  [Scorers] Jeremiah Fears (G) | 10/25G (10S) | MIN=32.8 | L10: 15.5p/5.4a/4.2r | L5: 14.0p/5.2a/3.6r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(NOP,82G): 14.3p/3.4a/3.7r | Status: Available
+  [Assists] Jeremiah Fears (G) | 10/25G (10S) | MIN=32.8 | L10: 15.5p/5.4a/4.2r | L5: 14.0p/5.2a/3.6r | Floor80%(AST)=3+: 9/10 (90.0%) | Prior(NOP,82G): 14.3p/3.4a/3.7r | Status: Available
+  [Assists] Zion Williamson (F) | 10/25G (10S) | MIN=34.0 | L10: 24.8p/3.6a/6.7r | L5: 27.4p/4.8a/7.6r | Floor80%(AST)=Below base thresh | Prior(NOP,62G): 21.0p/3.2a/5.7r | Status: Available
+  [Rebounds] Yves Missi (C) | 10/25G (10S) | MIN=21.3 | L10: 4.2p/0.9a/8.5r | L5: 3.0p/1.0a/7.2r | Floor80%(REB)=5+: 10/10 (100.0%) | Prior(NOP,66G): 5.7p/1.3a/5.8r | Status: Available
+  [Rebounds] Derik Queen (C) | 10/25G (1S) | MIN=21.8 | L10: 11.9p/1.5a/7.9r | L5: 12.4p/1.6a/7.0r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(NOP,81G): 11.7p/3.7a/7.1r | Status: Available
+TEAM NYK (13-12, GP=25)  | SmallOutliers=[]
+  [Scorers] Jalen Brunson (G) | 10/25G (10S) | MIN=36.0 | L10: 24.1p/6.1a/3.2r | L5: 24.6p/6.6a/2.8r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(NYK,74G): 26.0p/6.8a/3.3r | Status: Available
+  [Scorers] Karl-Anthony Towns (C) | 10/25G (10S) | MIN=33.2 | L10: 21.7p/4.8a/12.3r | L5: 23.6p/4.0a/12.4r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(NYK,75G): 20.1p/3.0a/11.9r | Status: Available
+  [Scorers] OG Anunoby (F) | 10/25G (10S) | MIN=34.2 | L10: 16.4p/1.8a/5.7r | L5: 16.6p/2.4a/6.6r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(NYK,67G): 16.7p/2.2a/5.2r | Status: Available
+  [Assists] Jalen Brunson (G) | 10/25G (10S) | MIN=36.0 | L10: 24.1p/6.1a/3.2r | L5: 24.6p/6.6a/2.8r | Floor80%(AST)=5+: 9/10 (90.0%) | Prior(NYK,74G): 26.0p/6.8a/3.3r | Status: Available
+  [Assists] Josh Hart (G) | 10/25G (10S) | MIN=32.9 | L10: 9.2p/5.2a/6.5r | L5: 10.2p/4.2a/5.8r | Floor80%(AST)=Below base thresh | Prior(NYK,66G): 12.0p/4.8a/7.4r | Status: Available
+  [Rebounds] Karl-Anthony Towns (C) | 10/25G (10S) | MIN=33.2 | L10: 21.7p/4.8a/12.3r | L5: 23.6p/4.0a/12.4r | Floor80%(REB)=10+: 10/10 (100.0%) | Prior(NYK,75G): 20.1p/3.0a/11.9r | Status: Available
+  [Rebounds] Josh Hart (G) | 10/25G (10S) | MIN=32.9 | L10: 9.2p/5.2a/6.5r | L5: 10.2p/4.2a/5.8r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(NYK,66G): 12.0p/4.8a/7.4r | Status: Available
+TEAM OKC (12-12, GP=24) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Shai Gilgeous-Alexander (G) | 10/24G (10S) | MIN=35.6 | L10: 32.4p/6.2a/4.5r | L5: 28.6p/7.4a/5.4r | Floor80%(PTS)=30+: 8/10 (80.0%) | Prior(OKC,68G): 31.1p/6.6a/4.3r | Status: Available
+  [Scorers] Ajay Mitchell (G) | 10/24G (10S) | MIN=32.0 | L10: 17.0p/4.6a/3.5r | L5: 19.0p/5.4a/3.4r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(OKC,57G): 13.6p/3.6a/3.3r | Status: Available
+  [Scorers] Jared McCain (G) | 10/24G (6S) | MIN=30.6 | L10: 16.0p/1.2a/2.6r | L5: 16.4p/1.4a/2.4r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(2TM,67G): 8.3p/1.3a/2.0r | Status: Available
+  [Assists] Shai Gilgeous-Alexander (G) | 10/24G (10S) | MIN=35.6 | L10: 32.4p/6.2a/4.5r | L5: 28.6p/7.4a/5.4r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(OKC,68G): 31.1p/6.6a/4.3r | Status: Available
+  [Assists] Ajay Mitchell (G) | 10/24G (10S) | MIN=32.0 | L10: 17.0p/4.6a/3.5r | L5: 19.0p/5.4a/3.4r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(OKC,57G): 13.6p/3.6a/3.3r | Status: Available
+  [Rebounds] Isaiah Hartenstein (C) | 10/24G (10S) | MIN=28.9 | L10: 6.7p/3.3a/11.9r | L5: 5.6p/2.0a/12.2r | Floor80%(REB)=8+: 10/10 (100.0%) | Prior(OKC,47G): 9.2p/3.5a/9.4r | Status: Available
+  [Rebounds] Chet Holmgren (C) | 3/24G (3S) | MIN=30.0 | L10: 12.0p/1.3a/9.3r | L5: 12.0p/1.3a/9.3r | Floor80%(REB)=Below base thresh | Prior(OKC,69G): 17.1p/1.7a/8.9r | Status: Out (Right Knee/ Injury Recovery)
+TEAM ORL (12-11, GP=23)  | SmallOutliers=[('Paolo Banchero', 2, 24.5, 'Out (Right Ankle)')]
+  [Scorers] Franz Wagner (F) | 10/23G (10S) | MIN=33.9 | L10: 25.4p/6.9a/6.6r | L5: 26.6p/6.6a/6.4r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(ORL,34G): 20.6p/3.3a/5.2r | Status: Out (Left Ankle)
+  [Scorers] Desmond Bane (G) | 10/23G (10S) | MIN=34.0 | L10: 18.9p/3.4a/2.7r | L5: 21.6p/2.6a/3.4r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(ORL,82G): 20.1p/4.1a/4.1r | Status: Available
+  [Scorers] Tristan da Silva (F) | 10/23G (0S) | MIN=28.8 | L10: 14.0p/1.1a/3.2r | L5: 13.2p/1.2a/3.8r | Floor80%(PTS)=Below base thresh | Prior(ORL,77G): 9.9p/1.6a/3.7r | Status: Available
+  [Assists] Franz Wagner (F) | 10/23G (10S) | MIN=33.9 | L10: 25.4p/6.9a/6.6r | L5: 26.6p/6.6a/6.4r | Floor80%(AST)=5+: 10/10 (100.0%) | Prior(ORL,34G): 20.6p/3.3a/5.2r | Status: Out (Left Ankle)
+  [Assists] Anthony Black (G) | 10/23G (5S) | MIN=30.6 | L10: 10.8p/5.1a/5.0r | L5: 8.2p/5.6a/6.0r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(ORL,64G): 15.0p/3.7a/3.8r | Status: Available
+  [Rebounds] Wendell Carter Jr. (C) | 10/23G (10S) | MIN=32.0 | L10: 11.3p/2.1a/8.9r | L5: 11.0p/1.4a/9.4r | Floor80%(REB)=7+: 9/10 (90.0%) | Prior(ORL,78G): 11.8p/2.0a/7.4r | Status: Available
+  [Rebounds] Franz Wagner (F) | 10/23G (10S) | MIN=33.9 | L10: 25.4p/6.9a/6.6r | L5: 26.6p/6.6a/6.4r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(ORL,34G): 20.6p/3.3a/5.2r | Status: Out (Left Ankle)
+TEAM PHI (18-8, GP=26)  | SmallOutliers=[]
+  [Scorers] Tyrese Maxey (G) | 10/26G (10S) | MIN=34.1 | L10: 21.8p/4.9a/3.5r | L5: 23.6p/4.2a/4.4r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(PHI,70G): 28.3p/6.6a/4.1r | Status: Available
+  [Scorers] Jaylen Brown (G) | 10/26G (10S) | MIN=31.2 | L10: 22.3p/3.0a/5.9r | L5: 21.2p/2.6a/4.8r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(BOS,71G): 28.7p/5.1a/6.9r | Status: Out (Left Hamstring)
+  [Scorers] Joel Embiid (C) | 10/26G (10S) | MIN=32.1 | L10: 20.5p/4.9a/8.6r | L5: 16.0p/5.6a/9.6r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(PHI,38G): 26.9p/3.9a/7.7r | Status: Available
+  [Assists] LeBron James (F) | 10/26G (10S) | MIN=33.0 | L10: 20.3p/6.4a/6.2r | L5: 19.4p/5.2a/6.0r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(LAL,60G): 20.9p/7.2a/6.1r | Status: Available
+  [Assists] Tyrese Maxey (G) | 10/26G (10S) | MIN=34.1 | L10: 21.8p/4.9a/3.5r | L5: 23.6p/4.2a/4.4r | Floor80%(AST)=3+: 9/10 (90.0%) | Prior(PHI,70G): 28.3p/6.6a/4.1r | Status: Available
+  [Rebounds] Joel Embiid (C) | 10/26G (10S) | MIN=32.1 | L10: 20.5p/4.9a/8.6r | L5: 16.0p/5.6a/9.6r | Floor80%(REB)=5+: 9/10 (90.0%) | Prior(PHI,38G): 26.9p/3.9a/7.7r | Status: Available
+  [Rebounds] LeBron James (F) | 10/26G (10S) | MIN=33.0 | L10: 20.3p/6.4a/6.2r | L5: 19.4p/5.2a/6.0r | Floor80%(REB)=Below base thresh | Prior(LAL,60G): 20.9p/7.2a/6.1r | Status: Available
+TEAM PHX (10-14, GP=24)  | SmallOutliers=[]
+  [Scorers] Devin Booker (G) | 10/24G (10S) | MIN=37.0 | L10: 24.0p/4.8a/2.6r | L5: 23.2p/5.0a/2.0r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior(PHO,64G): 26.1p/6.0a/3.9r | Status: Available
+  [Scorers] Dillon Brooks (F) | 10/24G (10S) | MIN=30.7 | L10: 20.9p/2.3a/3.5r | L5: 27.6p/1.0a/3.2r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(PHO,56G): 20.2p/1.8a/3.6r | Status: Available
+  [Scorers] Miles Bridges (F) | 10/24G (10S) | MIN=28.7 | L10: 14.2p/2.8a/6.7r | L5: 16.2p/2.8a/5.4r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(CHO,77G): 17.1p/3.2a/5.8r | Status: Available
+  [Assists] Devin Booker (G) | 10/24G (10S) | MIN=37.0 | L10: 24.0p/4.8a/2.6r | L5: 23.2p/5.0a/2.0r | Floor80%(AST)=3+: 9/10 (90.0%) | Prior(PHO,64G): 26.1p/6.0a/3.9r | Status: Available
+  [Assists] Collin Gillespie (G) | 10/24G (4S) | MIN=27.0 | L10: 10.6p/4.1a/4.4r | L5: 8.6p/4.6a/3.6r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(PHO,80G): 12.7p/4.6a/4.1r | Status: Available
+  [Rebounds] Miles Bridges (F) | 10/24G (10S) | MIN=28.7 | L10: 14.2p/2.8a/6.7r | L5: 16.2p/2.8a/5.4r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(CHO,77G): 17.1p/3.2a/5.8r | Status: Available
+  [Rebounds] Khaman Maluach (C) | 10/24G (4S) | MIN=20.6 | L10: 7.2p/0.4a/7.0r | L5: 6.0p/0.6a/8.2r | Floor80%(REB)=5+: 9/10 (90.0%) | Prior(PHO,46G): 3.0p/0.1a/2.9r | Status: Available
+TEAM POR (15-10, GP=25)  | SmallOutliers=[]
+  [Scorers] Deni Avdija (F) | 10/25G (10S) | MIN=32.9 | L10: 23.9p/6.3a/8.7r | L5: 24.4p/7.4a/9.8r | Floor80%(PTS)=20+: 9/10 (90.0%) | Prior(POR,66G): 24.2p/6.7a/6.9r | Status: Available
+  [Scorers] Damian Lillard (G) | 10/25G (10S) | MIN=29.5 | L10: 21.3p/4.3a/2.8r | L5: 24.0p/4.0a/3.6r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Out (Right Calf)
+  [Scorers] Ja Morant (G) | 10/25G (10S) | MIN=29.1 | L10: 17.1p/4.7a/2.5r | L5: 16.8p/3.0a/2.4r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(MEM,20G): 19.5p/8.1a/3.3r | Status: Available
+  [Assists] Deni Avdija (F) | 10/25G (10S) | MIN=32.9 | L10: 23.9p/6.3a/8.7r | L5: 24.4p/7.4a/9.8r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(POR,66G): 24.2p/6.7a/6.9r | Status: Available
+  [Assists] Ja Morant (G) | 10/25G (10S) | MIN=29.1 | L10: 17.1p/4.7a/2.5r | L5: 16.8p/3.0a/2.4r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(MEM,20G): 19.5p/8.1a/3.3r | Status: Available
+  [Rebounds] Donovan Clingan (C) | 10/25G (10S) | MIN=30.0 | L10: 12.1p/2.7a/11.9r | L5: 11.6p/2.4a/11.0r | Floor80%(REB)=10+: 8/10 (80.0%) | Prior(POR,77G): 12.1p/2.1a/11.6r | Status: Available
+  [Rebounds] Deni Avdija (F) | 10/25G (10S) | MIN=32.9 | L10: 23.9p/6.3a/8.7r | L5: 24.4p/7.4a/9.8r | Floor80%(REB)=7+: 9/10 (90.0%) | Prior(POR,66G): 24.2p/6.7a/6.9r | Status: Available
+TEAM SAC (3-20, GP=23) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Darius Acuff Jr. (G) | 10/23G (10S) | MIN=37.1 | L10: 24.6p/6.7a/3.8r | L5: 27.4p/5.6a/4.4r | Floor80%(PTS)=20+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Available
+  [Scorers] Zach LaVine (G) | 10/23G (10S) | MIN=32.3 | L10: 18.4p/2.3a/4.3r | L5: 16.0p/2.8a/4.8r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(SAC,39G): 19.2p/2.3a/2.8r | Status: Available
+  [Scorers] De'Andre Hunter (F) | 10/23G (10S) | MIN=36.5 | L10: 15.8p/3.0a/4.7r | L5: 14.2p/2.2a/4.0r | Floor80%(PTS)=Below base thresh | Prior(2TM,45G): 13.7p/2.0a/4.1r | Status: Available
+  [Assists] Darius Acuff Jr. (G) | 10/23G (10S) | MIN=37.1 | L10: 24.6p/6.7a/3.8r | L5: 27.4p/5.6a/4.4r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Available
+  [Assists] Domantas Sabonis (F) | 10/23G (10S) | MIN=30.0 | L10: 14.3p/4.3a/13.1r | L5: 10.8p/3.2a/12.6r | Floor80%(AST)=Below base thresh | Prior(SAC,19G): 15.8p/4.1a/11.4r | Status: Available
+  [Rebounds] Domantas Sabonis (F) | 10/23G (10S) | MIN=30.0 | L10: 14.3p/4.3a/13.1r | L5: 10.8p/3.2a/12.6r | Floor80%(REB)=10+: 9/10 (90.0%) | Prior(SAC,19G): 15.8p/4.1a/11.4r | Status: Available
+  [Rebounds] Precious Achiuwa (F) | 10/23G (3S) | MIN=18.3 | L10: 8.7p/1.1a/4.3r | L5: 10.4p/1.6a/5.2r | Floor80%(REB)=Below base thresh | Prior(SAC,73G): 10.1p/1.4a/6.7r | Status: Available
+TEAM SAS (20-6, GP=26) [PLAYING TODAY] | SmallOutliers=[]
+  [Scorers] Victor Wembanyama (F) | 10/26G (10S) | MIN=34.5 | L10: 35.5p/2.5a/13.4r | L5: 35.8p/2.4a/11.0r | Floor80%(PTS)=30+: 8/10 (80.0%) | Prior(SAS,64G): 25.0p/3.1a/11.5r | Status: Questionable (Left Hip Contusion)
+  [Scorers] Dylan Harper (G) | 10/26G (8S) | MIN=28.7 | L10: 19.1p/4.4a/4.3r | L5: 19.8p/4.2a/3.4r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(SAS,69G): 11.8p/3.9a/3.4r | Status: Questionable (Right Ankle Soreness)
+  [Scorers] Stephon Castle (G) | 10/26G (10S) | MIN=33.8 | L10: 20.7p/7.7a/6.0r | L5: 18.6p/6.0a/6.6r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(SAS,68G): 16.7p/7.4a/5.3r | Status: Available
+  [Assists] Stephon Castle (G) | 10/26G (10S) | MIN=33.8 | L10: 20.7p/7.7a/6.0r | L5: 18.6p/6.0a/6.6r | Floor80%(AST)=5+: 8/10 (80.0%) | Prior(SAS,68G): 16.7p/7.4a/5.3r | Status: Available
+  [Assists] De'Aaron Fox (G) | 10/26G (10S) | MIN=30.1 | L10: 10.6p/5.7a/3.7r | L5: 14.2p/7.0a/5.2r | Floor80%(AST)=3+: 8/10 (80.0%) | Prior(SAS,72G): 18.6p/6.2a/3.8r | Status: Out (Right Hamstring Soreness)
+  [Rebounds] Victor Wembanyama (F) | 10/26G (10S) | MIN=34.5 | L10: 35.5p/2.5a/13.4r | L5: 35.8p/2.4a/11.0r | Floor80%(REB)=10+: 9/10 (90.0%) | Prior(SAS,64G): 25.0p/3.1a/11.5r | Status: Questionable (Left Hip Contusion)
+  [Rebounds] Stephon Castle (G) | 10/26G (10S) | MIN=33.8 | L10: 20.7p/7.7a/6.0r | L5: 18.6p/6.0a/6.6r | Floor80%(REB)=Below base thresh | Prior(SAS,68G): 16.7p/7.4a/5.3r | Status: Available
+TEAM TOR (10-13, GP=23) [PLAYING TODAY] | SmallOutliers=[('Kawhi Leonard', 2, 19.5, 'Out (Left Knee Injury Management)')]
+  [Scorers] Scottie Barnes (F) | 10/23G (10S) | MIN=36.6 | L10: 32.2p/6.1a/5.7r | L5: 39.0p/7.2a/5.6r | Floor80%(PTS)=25+: 8/10 (80.0%) | Prior(TOR,80G): 18.1p/5.9a/7.5r | Status: Available
+  [Scorers] RJ Barrett (F) | 10/23G (10S) | MIN=34.2 | L10: 21.2p/4.3a/6.6r | L5: 19.2p/5.2a/7.0r | Floor80%(PTS)=15+: 8/10 (80.0%) | Prior(TOR,57G): 19.3p/3.3a/5.3r | Status: Available
+  [Scorers] Immanuel Quickley (G) | 10/23G (10S) | MIN=34.2 | L10: 16.7p/9.2a/4.1r | L5: 16.2p/11.6a/5.0r | Floor80%(PTS)=10+: 9/10 (90.0%) | Prior(TOR,70G): 16.4p/5.9a/4.0r | Status: Available
+  [Assists] Immanuel Quickley (G) | 10/23G (10S) | MIN=34.2 | L10: 16.7p/9.2a/4.1r | L5: 16.2p/11.6a/5.0r | Floor80%(AST)=5+: 10/10 (100.0%) | Prior(TOR,70G): 16.4p/5.9a/4.0r | Status: Available
+  [Assists] Jamal Shead (G) | 10/23G (1S) | MIN=22.6 | L10: 8.7p/5.9a/1.5r | L5: 10.0p/6.0a/1.8r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(TOR,82G): 6.6p/5.4a/1.7r | Status: Available
+  [Rebounds] Jakob Poeltl (C) | 10/23G (9S) | MIN=28.4 | L10: 11.4p/2.6a/8.7r | L5: 12.2p/2.4a/8.8r | Floor80%(REB)=8+: 8/10 (80.0%) | Prior(TOR,46G): 10.7p/2.0a/7.0r | Status: Available
+  [Rebounds] Scottie Barnes (F) | 10/23G (10S) | MIN=36.6 | L10: 32.2p/6.1a/5.7r | L5: 39.0p/7.2a/5.6r | Floor80%(REB)=Below base thresh | Prior(TOR,80G): 18.1p/5.9a/7.5r | Status: Available
+TEAM UTA (7-19, GP=26)  | SmallOutliers=[]
+  [Scorers] Keyonte George (G) | 10/26G (10S) | MIN=35.6 | L10: 19.7p/6.0a/3.6r | L5: 19.4p/7.2a/3.6r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(UTA,54G): 23.6p/6.1a/3.7r | Status: Available
+  [Scorers] Lauri Markkanen (F) | 10/26G (10S) | MIN=29.9 | L10: 17.7p/1.8a/6.3r | L5: 20.0p/2.0a/7.0r | Floor80%(PTS)=10+: 8/10 (80.0%) | Prior(UTA,42G): 26.7p/2.1a/6.9r | Status: Available
+  [Scorers] Jaren Jackson Jr. (F) | 4/26G (4S) | MIN=26.0 | L10: 16.2p/2.0a/5.0r | L5: 16.2p/2.0a/5.0r | Floor80%(PTS)=Below base thresh | Prior(2TM,48G): 19.4p/2.0a/5.7r | Status: Out (Right Knee)
+  [Assists] Jusuf Nurkic (C) | 7/26G (7S) | MIN=21.0 | L10: 8.3p/7.7a/8.6r | L5: 8.6p/6.0a/8.2r | Floor80%(AST)=5+: 6/7 (85.7%) | Prior(UTA,41G): 10.9p/4.8a/10.4r | Status: Available
+  [Assists] Keyonte George (G) | 10/26G (10S) | MIN=35.6 | L10: 19.7p/6.0a/3.6r | L5: 19.4p/7.2a/3.6r | Floor80%(AST)=3+: 9/10 (90.0%) | Prior(UTA,54G): 23.6p/6.1a/3.7r | Status: Available
+  [Rebounds] Jusuf Nurkic (C) | 7/26G (7S) | MIN=21.0 | L10: 8.3p/7.7a/8.6r | L5: 8.6p/6.0a/8.2r | Floor80%(REB)=5+: 6/7 (85.7%) | Prior(UTA,41G): 10.9p/4.8a/10.4r | Status: Available
+  [Rebounds] Jaxson Hayes (C) | 10/26G (2S) | MIN=23.1 | L10: 10.9p/1.9a/7.5r | L5: 12.8p/2.6a/8.0r | Floor80%(REB)=5+: 8/10 (80.0%) | Prior(LAL,66G): 7.5p/0.9a/4.1r | Status: Available
+TEAM WAS (9-16, GP=25)  | SmallOutliers=[]
+  [Scorers] Anthony Davis (F) | 10/25G (10S) | MIN=35.3 | L10: 24.2p/3.0a/11.4r | L5: 20.6p/4.6a/13.0r | Floor80%(PTS)=15+: 9/10 (90.0%) | Prior(DAL,20G): 20.4p/2.8a/11.1r | Status: Available
+  [Scorers] Kyshawn George (F) | 10/25G (10S) | MIN=34.9 | L10: 18.1p/4.5a/5.4r | L5: 17.8p/5.0a/5.6r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(WAS,48G): 14.8p/4.5a/5.1r | Status: Available
+  [Scorers] Trae Young (G) | 10/25G (10S) | MIN=32.4 | L10: 16.9p/8.8a/2.2r | L5: 19.0p/9.0a/2.4r | Floor80%(PTS)=10+: 10/10 (100.0%) | Prior(2TM,15G): 17.9p/8.0a/2.0r | Status: Available
+  [Assists] Trae Young (G) | 10/25G (10S) | MIN=32.4 | L10: 16.9p/8.8a/2.2r | L5: 19.0p/9.0a/2.4r | Floor80%(AST)=7+: 8/10 (80.0%) | Prior(2TM,15G): 17.9p/8.0a/2.0r | Status: Available
+  [Assists] Kyshawn George (F) | 10/25G (10S) | MIN=34.9 | L10: 18.1p/4.5a/5.4r | L5: 17.8p/5.0a/5.6r | Floor80%(AST)=3+: 10/10 (100.0%) | Prior(WAS,48G): 14.8p/4.5a/5.1r | Status: Available
+  [Rebounds] Anthony Davis (F) | 10/25G (10S) | MIN=35.3 | L10: 24.2p/3.0a/11.4r | L5: 20.6p/4.6a/13.0r | Floor80%(REB)=10+: 8/10 (80.0%) | Prior(DAL,20G): 20.4p/2.8a/11.1r | Status: Available
+  [Rebounds] AJ Dybantsa (F) | 10/25G (10S) | MIN=35.8 | L10: 18.7p/3.6a/9.5r | L5: 18.4p/2.4a/9.6r | Floor80%(REB)=8+: 8/10 (80.0%) | Prior: Rookie/DNP | Status: Available

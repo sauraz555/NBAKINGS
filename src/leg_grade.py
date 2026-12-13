@@ -18,7 +18,7 @@ import statistics
 
 from src.bref_parser import norm_team
 
-GRADE_RATE = {"A": 0.97, "B": 0.94, "C": 0.89}
+GRADE_RATE = {"A": 0.965, "B": 0.92, "C": 0.88}  # updated with 3-12 Dec results
 LINES = {"pts": [10, 15, 18, 20, 25, 30, 35], "reb": [4, 5, 6, 8, 10, 12], "ast": [2, 4, 5, 6, 8, 10],
          "pra": [20, 25, 30, 35, 40, 45, 50]}
 NAMES = {"pts": "Points", "reb": "Rebounds", "ast": "Assists", "pra": "PRA"}

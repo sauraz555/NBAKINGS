@@ -1,0 +1,256 @@
+{
+  "BOS": {
+    "Paul George": [
+      "Questionable",
+      "Rest"
+    ],
+    "Neemias Queta": [
+      "Questionable",
+      "Rest"
+    ]
+  },
+  "BKN": {
+    "Joshua Jefferson": [
+      "Out",
+      "G League - On Assignment"
+    ],
+    "Trey Murphy III": [
+      "Available",
+      "Trade Pending"
+    ],
+    "Grant Nelson": [
+      "Out",
+      "Right Ankle Sprain"
+    ],
+    "Jordan Poole": [
+      "Available",
+      "Trade Pending"
+    ],
+    "Drake Powell": [
+      "Out",
+      "G League - On Assignment"
+    ],
+    "Ben Saraf": [
+      "Out",
+      "G League - On Assignment"
+    ],
+    "Nolan Traore": [
+      "Out",
+      "Right Hamstring Strain"
+    ],
+    "Moritz Wagner": [
+      "Out",
+      "Left Knee Injury Management"
+    ]
+  },
+  "TOR": {
+    "Jaden Bradley": [
+      "Out",
+      "G League - On Assignment"
+    ],
+    "Trayce Jackson-Davis": [
+      "Out",
+      "Left Ankle Sprain"
+    ],
+    "Kawhi Leonard": [
+      "Out",
+      "Left Knee Injury Management"
+    ],
+    "Kevin McCullar Jr.": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Collin Murray-Boyles": [
+      "Questionable",
+      "Left Shin / Tibia Contusion"
+    ],
+    "Malachi Smith": [
+      "Out",
+      "G League - Two-Way"
+    ]
+  },
+  "OKC": {
+    "Josh Dix": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Chet Holmgren": [
+      "Out",
+      "Right Knee/ Injury Recovery"
+    ],
+    "Micah Peavy": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Thomas Sorber": [
+      "Out",
+      "Right Knee Surgery"
+    ],
+    "Cason Wallace": [
+      "Out",
+      "Left Shoulder Surgery"
+    ],
+    "Jalen Williams": [
+      "Out",
+      "Left Ankle Surgery"
+    ]
+  },
+  "DET": {
+    "Cade Cunningham": [
+      "Out",
+      "Right Knee Tendinopathy"
+    ],
+    "Jalen Duren": [
+      "Out",
+      "Right Hamstring Strain, Left Ankle Sprain"
+    ],
+    "Javonte Green": [
+      "Out",
+      "Left Adductor Strain"
+    ],
+    "Ugonna Onyenso": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Taurean Prince": [
+      "Out",
+      "Right Knee Arthroscopy"
+    ],
+    "Paul Reed": [
+      "Out",
+      "Right Ankle Sprain"
+    ]
+  },
+  "IND": {
+    "Johnny Furphy": [
+      "Out",
+      "Return to Competition Reconditioning"
+    ],
+    "Tyrese Haliburton": [
+      "Questionable",
+      "Right Calf Tightness / Soreness"
+    ],
+    "Quenton Jackson": [
+      "Out",
+      "Left 5th Metatarsal Fracture (Jones Fracture)"
+    ],
+    "Ben Sheppard": [
+      "Out",
+      "Left Meniscus Surgery"
+    ]
+  },
+  "CHI": {
+    "Tobe Awaka": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Leonard Miller": [
+      "Questionable",
+      "Illness"
+    ],
+    "Norman Powell": [
+      "Out",
+      "Right Hamstring Injury Management"
+    ],
+    "Jaylin Sellers": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Caleb Wilson": [
+      "Out",
+      "Right Metacarpal Fracture"
+    ]
+  },
+  "LAC": {
+    "Bradley Beal": [
+      "Out",
+      "Right Knee Injury Management"
+    ],
+    "Cam Christie": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Nick Martinelli": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Jordan Miller": [
+      "Out",
+      "Left Rotator Cuff Surgery"
+    ],
+    "Yanic Konan Niederhauser": [
+      "Out",
+      "G League - On Assignment"
+    ]
+  },
+  "SAS": {
+    "De'Aaron Fox": [
+      "Out",
+      "Right Hamstring Soreness"
+    ],
+    "Dylan Harper": [
+      "Questionable",
+      "Right Ankle Soreness"
+    ],
+    "Tobias Harris": [
+      "Questionable",
+      "Left Calf Strain"
+    ],
+    "Keldon Johnson": [
+      "Out",
+      "Right Hamstring Strain"
+    ],
+    "Jayden Quaintance": [
+      "Out",
+      "Right Knee Surgery"
+    ],
+    "Victor Wembanyama": [
+      "Questionable",
+      "Left Hip Contusion"
+    ]
+  },
+  "NOP": {
+    "Malik Dia": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "AJ Johnson": [
+      "Out",
+      "G League - On Assignment"
+    ],
+    "Bennedict Mathurin": [
+      "Questionable",
+      "Left Plantar Fasciitis"
+    ],
+    "Karlo Matkovic": [
+      "Questionable",
+      "Left Achilles Tendinitis"
+    ],
+    "Jaron Pierre Jr.": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Julian Reese": [
+      "Out",
+      "G League - Two-Way"
+    ]
+  },
+  "SAC": {
+    "Jonathan Mogbo": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Keegan Murray": [
+      "Questionable",
+      "Left Ankle Injury Management"
+    ],
+    "Sean Pedulla": [
+      "Out",
+      "G League - Two-Way"
+    ],
+    "Ben Simmons": [
+      "Out",
+      "Right Achilles Tendon Repair / Surgery"
+    ]
+  }
+}

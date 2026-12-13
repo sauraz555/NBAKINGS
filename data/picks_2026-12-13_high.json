@@ -1,0 +1,189 @@
+{
+ "owner": "High risk (max lines)",
+ "slate_date": "2026-12-13",
+ "note": "line = maximum; use the lowest offered line at or below it",
+ "picks": [
+  {
+   "player": "Jayson Tatum",
+   "game": "BOS @ BKN",
+   "stat": "pts",
+   "line": 16,
+   "label": "max 16+ Points"
+  },
+  {
+   "player": "Jayson Tatum",
+   "game": "BOS @ BKN",
+   "stat": "pra",
+   "line": 26,
+   "label": "max 26+ PRA"
+  },
+  {
+   "player": "Jayson Tatum",
+   "game": "BOS @ BKN",
+   "stat": "reb",
+   "line": 6,
+   "label": "max 6+ Rebounds"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "BOS @ BKN",
+   "stat": "pts",
+   "line": 16,
+   "label": "max 16+ Points"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "BOS @ BKN",
+   "stat": "pra",
+   "line": 23,
+   "label": "max 23+ PRA"
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "game": "BOS @ BKN",
+   "stat": "pra",
+   "line": 18,
+   "label": "max 18+ PRA"
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "game": "TOR @ OKC",
+   "stat": "pts",
+   "line": 21,
+   "label": "max 21+ Points"
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "game": "TOR @ OKC",
+   "stat": "pra",
+   "line": 28,
+   "label": "max 28+ PRA"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "TOR @ OKC",
+   "stat": "pts",
+   "line": 20,
+   "label": "max 20+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "TOR @ OKC",
+   "stat": "pra",
+   "line": 29,
+   "label": "max 29+ PRA"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "game": "TOR @ OKC",
+   "stat": "ast",
+   "line": 6,
+   "label": "max 6+ Assists"
+  },
+  {
+   "player": "Isaiah Hartenstein",
+   "game": "TOR @ OKC",
+   "stat": "reb",
+   "line": 7,
+   "label": "max 7+ Rebounds"
+  },
+  {
+   "player": "Ausar Thompson",
+   "game": "DET @ IND",
+   "stat": "pra",
+   "line": 17,
+   "label": "max 17+ PRA"
+  },
+  {
+   "player": "Isaiah Joe",
+   "game": "DET @ IND",
+   "stat": "pts",
+   "line": 11,
+   "label": "max 11+ Points"
+  },
+  {
+   "player": "Kevin Durant",
+   "game": "HOU @ CHI",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Kevin Durant",
+   "game": "HOU @ CHI",
+   "stat": "pra",
+   "line": 19,
+   "label": "max 19+ PRA"
+  },
+  {
+   "player": "Alperen Sengun",
+   "game": "HOU @ CHI",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Alperen Sengun",
+   "game": "HOU @ CHI",
+   "stat": "pra",
+   "line": 25,
+   "label": "max 25+ PRA"
+  },
+  {
+   "player": "Josh Giddey",
+   "game": "HOU @ CHI",
+   "stat": "ast",
+   "line": 5,
+   "label": "max 5+ Assists"
+  },
+  {
+   "player": "Matas Buzelis",
+   "game": "HOU @ CHI",
+   "stat": "pts",
+   "line": 9,
+   "label": "max 9+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NOP @ SAC",
+   "stat": "pts",
+   "line": 16,
+   "label": "max 16+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NOP @ SAC",
+   "stat": "pra",
+   "line": 23,
+   "label": "max 23+ PRA"
+  },
+  {
+   "player": "Darius Acuff Jr.",
+   "game": "NOP @ SAC",
+   "stat": "pts",
+   "line": 16,
+   "label": "max 16+ Points"
+  },
+  {
+   "player": "Darius Acuff Jr.",
+   "game": "NOP @ SAC",
+   "stat": "pra",
+   "line": 23,
+   "label": "max 23+ PRA"
+  },
+  {
+   "player": "Domantas Sabonis",
+   "game": "NOP @ SAC",
+   "stat": "reb",
+   "line": 8,
+   "label": "max 8+ Rebounds"
+  },
+  {
+   "player": "Trey Murphy III",
+   "game": "NOP @ SAC",
+   "stat": "pts",
+   "line": 10,
+   "label": "max 10+ Points"
+  }
+ ]
+}
