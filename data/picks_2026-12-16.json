@@ -1,0 +1,133 @@
+{
+ "owner": "Low risk (max lines)",
+ "slate_date": "2026-12-16",
+ "note": "line = maximum; use the lowest offered line at or below it",
+ "picks": [
+  {
+   "player": "Devin Booker",
+   "game": "PHX @ DET",
+   "stat": "pts",
+   "line": 13,
+   "label": "max 13+ Points"
+  },
+  {
+   "player": "Devin Booker",
+   "game": "PHX @ DET",
+   "stat": "pra",
+   "line": 18,
+   "label": "max 18+ PRA"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "SAS @ TOR",
+   "stat": "pts",
+   "line": 18,
+   "label": "max 18+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "SAS @ TOR",
+   "stat": "pra",
+   "line": 25,
+   "label": "max 25+ PRA"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "DAL @ BKN",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "DAL @ BKN",
+   "stat": "pra",
+   "line": 20,
+   "label": "max 20+ PRA"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "NYK @ NOP",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "NYK @ NOP",
+   "stat": "reb",
+   "line": 6,
+   "label": "max 6+ Rebounds"
+  },
+  {
+   "player": "Jalen Brunson",
+   "game": "NYK @ NOP",
+   "stat": "pts",
+   "line": 13,
+   "label": "max 13+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NYK @ NOP",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "MIA @ MEM",
+   "stat": "pts",
+   "line": 15,
+   "label": "max 15+ Points"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "MIA @ MEM",
+   "stat": "pra",
+   "line": 25,
+   "label": "max 25+ PRA"
+  },
+  {
+   "player": "Bam Adebayo",
+   "game": "MIA @ MEM",
+   "stat": "pra",
+   "line": 19,
+   "label": "max 19+ PRA"
+  },
+  {
+   "player": "Norman Powell",
+   "game": "UTA @ CHI",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Josh Giddey",
+   "game": "UTA @ CHI",
+   "stat": "pra",
+   "line": 15,
+   "label": "max 15+ PRA"
+  },
+  {
+   "player": "Keyonte George",
+   "game": "UTA @ CHI",
+   "stat": "pra",
+   "line": 17,
+   "label": "max 17+ PRA"
+  },
+  {
+   "player": "Rudy Gobert",
+   "game": "LAL @ MIN",
+   "stat": "reb",
+   "line": 5,
+   "label": "max 5+ Rebounds"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "game": "LAL @ MIN",
+   "stat": "pra",
+   "line": 11,
+   "label": "max 11+ PRA"
+  }
+ ]
+}

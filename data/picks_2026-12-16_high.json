@@ -1,0 +1,175 @@
+{
+ "owner": "High risk (max lines)",
+ "slate_date": "2026-12-16",
+ "note": "line = maximum; use the lowest offered line at or below it",
+ "picks": [
+  {
+   "player": "Devin Booker",
+   "game": "PHX @ DET",
+   "stat": "pts",
+   "line": 16,
+   "label": "max 16+ Points"
+  },
+  {
+   "player": "Devin Booker",
+   "game": "PHX @ DET",
+   "stat": "pra",
+   "line": 21,
+   "label": "max 21+ PRA"
+  },
+  {
+   "player": "Dillon Brooks",
+   "game": "PHX @ DET",
+   "stat": "pts",
+   "line": 12,
+   "label": "max 12+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "SAS @ TOR",
+   "stat": "pts",
+   "line": 21,
+   "label": "max 21+ Points"
+  },
+  {
+   "player": "Scottie Barnes",
+   "game": "SAS @ TOR",
+   "stat": "pra",
+   "line": 30,
+   "label": "max 30+ PRA"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "game": "SAS @ TOR",
+   "stat": "pra",
+   "line": 20,
+   "label": "max 20+ PRA"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "DAL @ BKN",
+   "stat": "pts",
+   "line": 16,
+   "label": "max 16+ Points"
+  },
+  {
+   "player": "Julius Randle",
+   "game": "DAL @ BKN",
+   "stat": "pra",
+   "line": 23,
+   "label": "max 23+ PRA"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "NYK @ NOP",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "game": "NYK @ NOP",
+   "stat": "reb",
+   "line": 8,
+   "label": "max 8+ Rebounds"
+  },
+  {
+   "player": "Jalen Brunson",
+   "game": "NYK @ NOP",
+   "stat": "pts",
+   "line": 15,
+   "label": "max 15+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NYK @ NOP",
+   "stat": "pts",
+   "line": 17,
+   "label": "max 17+ Points"
+  },
+  {
+   "player": "Zion Williamson",
+   "game": "NYK @ NOP",
+   "stat": "pra",
+   "line": 23,
+   "label": "max 23+ PRA"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "MIA @ MEM",
+   "stat": "pts",
+   "line": 17,
+   "label": "max 17+ Points"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "game": "MIA @ MEM",
+   "stat": "pra",
+   "line": 30,
+   "label": "max 30+ PRA"
+  },
+  {
+   "player": "Bam Adebayo",
+   "game": "MIA @ MEM",
+   "stat": "pra",
+   "line": 22,
+   "label": "max 22+ PRA"
+  },
+  {
+   "player": "Cedric Coward",
+   "game": "MIA @ MEM",
+   "stat": "pra",
+   "line": 21,
+   "label": "max 21+ PRA"
+  },
+  {
+   "player": "Norman Powell",
+   "game": "UTA @ CHI",
+   "stat": "pts",
+   "line": 14,
+   "label": "max 14+ Points"
+  },
+  {
+   "player": "Josh Giddey",
+   "game": "UTA @ CHI",
+   "stat": "ast",
+   "line": 5,
+   "label": "max 5+ Assists"
+  },
+  {
+   "player": "Keyonte George",
+   "game": "UTA @ CHI",
+   "stat": "pts",
+   "line": 13,
+   "label": "max 13+ Points"
+  },
+  {
+   "player": "Rudy Gobert",
+   "game": "LAL @ MIN",
+   "stat": "reb",
+   "line": 6,
+   "label": "max 6+ Rebounds"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "game": "LAL @ MIN",
+   "stat": "pra",
+   "line": 19,
+   "label": "max 19+ PRA"
+  },
+  {
+   "player": "Coby White",
+   "game": "LAC @ CHA",
+   "stat": "pts",
+   "line": 11,
+   "label": "max 11+ Points"
+  },
+  {
+   "player": "Brandon Ingram",
+   "game": "LAC @ CHA",
+   "stat": "pra",
+   "line": 19,
+   "label": "max 19+ PRA"
+  }
+ ]
+}
