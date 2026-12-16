@@ -265,3 +265,48 @@ slate_et,slip,owner,player,game,stat,line,result,actual,minutes,game_margin
 2026-12-04,high,High risk (max lines),Cooper Flagg,SAS @ DAL,pts,15,hit,38,41,7
 2026-12-04,high,High risk (max lines),Cooper Flagg,SAS @ DAL,pra,24,hit,53,41,7
 2026-12-04,high,High risk (max lines),Kyrie Irving,SAS @ DAL,pts,11,hit,16,30,7
+2026-12-13,main,Low risk (max lines),Jayson Tatum,BOS @ BKN,pts,14,hit,36,38,10
+2026-12-13,main,Low risk (max lines),Jayson Tatum,BOS @ BKN,pra,22,hit,53,38,10
+2026-12-13,main,Low risk (max lines),Julius Randle,BOS @ BKN,pts,13,hit,26,32,10
+2026-12-13,main,Low risk (max lines),Julius Randle,BOS @ BKN,pra,19,hit,38,32,10
+2026-12-13,main,Low risk (max lines),Shai Gilgeous-Alexander,TOR @ OKC,pts,18,hit,32,36,6
+2026-12-13,main,Low risk (max lines),Shai Gilgeous-Alexander,TOR @ OKC,pra,24,hit,37,36,6
+2026-12-13,main,Low risk (max lines),Scottie Barnes,TOR @ OKC,pts,17,hit,24,35,6
+2026-12-13,main,Low risk (max lines),Scottie Barnes,TOR @ OKC,pra,25,hit,44,35,6
+2026-12-13,main,Low risk (max lines),Isaiah Hartenstein,TOR @ OKC,reb,6,void,,,6
+2026-12-13,main,Low risk (max lines),Kevin Durant,HOU @ CHI,pts,12,hit,26,38,8
+2026-12-13,main,Low risk (max lines),Kevin Durant,HOU @ CHI,pra,16,hit,35,38,8
+2026-12-13,main,Low risk (max lines),Alperen Sengun,HOU @ CHI,pra,15,hit,37,33,8
+2026-12-13,main,Low risk (max lines),Josh Giddey,HOU @ CHI,pra,15,hit,23,26,8
+2026-12-13,main,Low risk (max lines),Amen Thompson,HOU @ CHI,pts,10,hit,31,38,8
+2026-12-13,main,Low risk (max lines),Zion Williamson,NOP @ SAC,pts,14,hit,23,35,12
+2026-12-13,main,Low risk (max lines),Zion Williamson,NOP @ SAC,pra,20,hit,29,35,12
+2026-12-13,main,Low risk (max lines),Darius Acuff Jr.,NOP @ SAC,pts,12,hit,36,38,12
+2026-12-13,main,Low risk (max lines),Darius Acuff Jr.,NOP @ SAC,pra,17,hit,46,38,12
+2026-12-13,main,Low risk (max lines),Domantas Sabonis,NOP @ SAC,reb,7,hit,7,19,12
+2026-12-13,high,High risk (max lines),Jayson Tatum,BOS @ BKN,pts,16,hit,36,38,10
+2026-12-13,high,High risk (max lines),Jayson Tatum,BOS @ BKN,pra,26,hit,53,38,10
+2026-12-13,high,High risk (max lines),Jayson Tatum,BOS @ BKN,reb,6,hit,6,38,10
+2026-12-13,high,High risk (max lines),Julius Randle,BOS @ BKN,pts,16,hit,26,32,10
+2026-12-13,high,High risk (max lines),Julius Randle,BOS @ BKN,pra,23,hit,38,32,10
+2026-12-13,high,High risk (max lines),Michael Porter Jr.,BOS @ BKN,pra,18,hit,36,34,12
+2026-12-13,high,High risk (max lines),Shai Gilgeous-Alexander,TOR @ OKC,pts,21,hit,32,36,6
+2026-12-13,high,High risk (max lines),Shai Gilgeous-Alexander,TOR @ OKC,pra,28,hit,37,36,6
+2026-12-13,high,High risk (max lines),Scottie Barnes,TOR @ OKC,pts,20,hit,24,35,6
+2026-12-13,high,High risk (max lines),Scottie Barnes,TOR @ OKC,pra,29,hit,44,35,6
+2026-12-13,high,High risk (max lines),Immanuel Quickley,TOR @ OKC,ast,6,hit,11,33,6
+2026-12-13,high,High risk (max lines),Isaiah Hartenstein,TOR @ OKC,reb,7,void,,,6
+2026-12-13,high,High risk (max lines),Ausar Thompson,DET @ IND,pra,17,hit,19,30,14
+2026-12-13,high,High risk (max lines),Isaiah Joe,DET @ IND,pts,11,miss,5,32,14
+2026-12-13,high,High risk (max lines),Kevin Durant,HOU @ CHI,pts,14,hit,26,38,8
+2026-12-13,high,High risk (max lines),Kevin Durant,HOU @ CHI,pra,19,hit,35,38,8
+2026-12-13,high,High risk (max lines),Alperen Sengun,HOU @ CHI,pts,14,hit,18,33,8
+2026-12-13,high,High risk (max lines),Alperen Sengun,HOU @ CHI,pra,25,hit,37,33,8
+2026-12-13,high,High risk (max lines),Josh Giddey,HOU @ CHI,ast,5,hit,11,26,8
+2026-12-13,high,High risk (max lines),Matas Buzelis,HOU @ CHI,pts,9,hit,18,37,8
+2026-12-13,high,High risk (max lines),Zion Williamson,NOP @ SAC,pts,16,hit,23,35,12
+2026-12-13,high,High risk (max lines),Zion Williamson,NOP @ SAC,pra,23,hit,29,35,12
+2026-12-13,high,High risk (max lines),Darius Acuff Jr.,NOP @ SAC,pts,16,hit,36,38,12
+2026-12-13,high,High risk (max lines),Darius Acuff Jr.,NOP @ SAC,pra,23,hit,46,38,12
+2026-12-13,high,High risk (max lines),Domantas Sabonis,NOP @ SAC,reb,8,miss,7,19,12
+2026-12-13,high,High risk (max lines),Trey Murphy III,NOP @ SAC,pts,10,hit,12,34,10
